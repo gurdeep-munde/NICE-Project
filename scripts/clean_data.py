@@ -326,7 +326,7 @@ def save_cleaned(df: pd.DataFrame, path: str | Path) -> None:
 # Master cleaning orchestrator
 # ---------------------------------------------------------------------------
 
-def clean_all_datasets(datasets: dict) -> dict:
+def clean_all_datasets(datasets: dict, project_root: Path | None = None) -> dict:
     """
     Clean every sub-dataset and return a cleaned copy.
 
@@ -337,37 +337,41 @@ def clean_all_datasets(datasets: dict) -> dict:
       processed_datasets/daar_combined_cleaned.csv
       processed_datasets/qof_conditions_summary.csv
     """
+    # Resolve output directory against project root so paths are always absolute
+    if project_root is None:
+        project_root = Path(__file__).parent.parent
+    out = project_root / "processed_datasets"
+
     cleaned = {}
 
     # --- DAAR ---
     if "daar" in datasets:
         cleaned["daar"] = clean_daar_files(datasets["daar"])
-        # Combine all DAAR frames into one for saving
         frames = [df.assign(source_file=name) for name, df in cleaned["daar"].items() if not df.empty]
         if frames:
             combined_daar = pd.concat(frames, ignore_index=True)
-            save_cleaned(combined_daar, "processed_datasets/daar_combined_cleaned.csv")
+            save_cleaned(combined_daar, out / "daar_combined_cleaned.csv")
 
     # --- PCD ---
     if "pcd" in datasets:
         cleaned["pcd"] = clean_pcd_refset(datasets["pcd"])
         main_refset = cleaned["pcd"].get("Refset_Content")
         if main_refset is not None and not main_refset.empty:
-            save_cleaned(main_refset, "processed_datasets/pcd_refset_cleaned.csv")
+            save_cleaned(main_refset, out / "pcd_refset_cleaned.csv")
 
     # --- OPCS ---
     if "opcs" in datasets:
         cleaned["opcs"] = clean_opcs_datasets(datasets["opcs"])
         opcs_codes = cleaned["opcs"].get("opcs_codes")
         if opcs_codes is not None and not opcs_codes.empty:
-            save_cleaned(opcs_codes, "processed_datasets/opcs_codes_cleaned.csv")
+            save_cleaned(opcs_codes, out / "opcs_codes_cleaned.csv")
 
     # --- SNOMED (primary output) ---
     if "snomed" in datasets:
         cleaned["snomed"] = clean_snomed_excel(datasets["snomed"])
         primary = cleaned["snomed"].get("_primary")
         if primary is not None and not primary.empty:
-            save_cleaned(primary, "processed_datasets/snomed_cleaned.csv")
+            save_cleaned(primary, out / "snomed_cleaned.csv")
 
     # --- Business Rules ---
     if "business_rules" in datasets:
@@ -377,7 +381,7 @@ def clean_all_datasets(datasets: dict) -> dict:
     if "qof" in datasets:
         qof_summary = clean_qof_to_summary(datasets["qof"])
         cleaned["qof_summary"] = qof_summary
-        save_cleaned(qof_summary, "processed_datasets/qof_conditions_summary.csv")
+        save_cleaned(qof_summary, out / "qof_conditions_summary.csv")
 
-    logger.info("Cleaning complete. All cleaned files saved to processed_datasets/")
+    logger.info(f"Cleaning complete. All cleaned files saved to {out}")
     return cleaned

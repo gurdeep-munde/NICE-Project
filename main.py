@@ -18,6 +18,7 @@ Output directories:
 import argparse
 import logging
 import sys
+import textwrap
 from pathlib import Path
 
 # ---------------------------------------------------------------------------
@@ -29,7 +30,7 @@ logging.basicConfig(
     datefmt="%H:%M:%S",
     handlers=[
         logging.StreamHandler(sys.stdout),
-        logging.FileHandler("pipeline.log", mode="a", encoding="utf-8"),
+        logging.FileHandler(Path(__file__).parent / "pipeline.log", mode="a", encoding="utf-8"),
     ],
 )
 logger = logging.getLogger(__name__)
@@ -87,7 +88,7 @@ def step_clean(datasets: dict | None = None) -> dict:
     # Make sure the processed output directory exists
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
 
-    cleaned = clean_all_datasets(datasets)
+    cleaned = clean_all_datasets(datasets, project_root=PROJECT_ROOT)
 
     logger.info("Clean step complete.")
     return cleaned
@@ -157,8 +158,6 @@ def parse_args() -> argparse.Namespace:
 
 
 if __name__ == "__main__":
-    import textwrap
-
     args = parse_args()
 
     STEP_MAP = {

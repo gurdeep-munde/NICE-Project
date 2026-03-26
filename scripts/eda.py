@@ -19,6 +19,7 @@ Entry point:
 """
 
 import logging
+import re
 import textwrap
 from datetime import datetime
 from pathlib import Path
@@ -268,7 +269,6 @@ def detect_anomalies(df: pd.DataFrame, name: str) -> list[str]:
 # Dataset-level EDA runners
 # ---------------------------------------------------------------------------
 
-import re   # needed for safe_col filename generation
 
 
 def _run_eda_on_dataframe(df: pd.DataFrame, name: str, output_dir: Path) -> dict:
