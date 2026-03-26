@@ -1,3 +1,15 @@
+# Generated outputs — keep folder structure but ignore data files
+processed_datasets/**/*.csv
+processed_datasets/**/*.png
+processed_datasets/**/*.md
+!processed_datasets/**/.gitkeep
+
+# Raw datasets — large files, do not commit to Git
+raw_datasets/
+
+# Pipeline log
+pipeline.log
+
 # Python
 __pycache__/
 *.py[cod]
