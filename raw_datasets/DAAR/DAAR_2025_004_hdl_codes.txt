@@ -1,0 +1,10 @@
+MedCodeId	Term
+259232010	Serum high density lipoprotein cholesterol level
+458313013	Plasma HDL (high density lipoprotein) cholesterol level
+259242012	Serum fasting HDL (high density lipoprotein) cholesterol level
+259243019	Serum random HDL (high density lipoprotein) cholesterol level
+259567011	Plasma fasting HDL (high density lipoprotein) cholesterol level
+259564016	Plasma random HDL (high density lipoprotein) cholesterol level
+8385731000006118	Serum HDL (high density lipoprotein) cholesterol level
+12622321000006118	HDL (high density lipoprotein) cholesterol substance concentration in serum
+12622291000006110	HDL (high density lipoprotein) cholesterol substance concentration in plasma

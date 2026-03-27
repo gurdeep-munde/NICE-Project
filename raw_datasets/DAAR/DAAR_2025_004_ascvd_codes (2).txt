@@ -1,0 +1,2180 @@
+MedCodeId	Term
+2534664018	Ischaemic heart disease
+299757012	Angina pectoris
+94884017	Acute myocardial infarction
+2537480011	IHD - Ischaemic heart disease
+139475013	Heart failure
+395783012	Transient ischaemic attack
+405339016	Cerebrovascular accident
+70653017	Congestive heart failure
+395788015	Transient cerebral ischaemia
+141306010	Left ventricular failure
+104563015	Cerebrovascular disease
+235911000006116	Peripheral vascular disease
+1780501013	Acute non-ST segment elevation myocardial infarction
+105536013	Intermittent claudication
+493287011	Congestive cardiac failure
+605501000006117	CVA unspecified
+348644016	Coronary artery bypass graft operations
+1780304018	CVA annual review
+216207010	Left ventricular systolic dysfunction
+219531000000117	MI - acute myocardial infarction
+2536395017	Coronary artery disease
+1780491019	Acute ST segment elevation myocardial infarction
+2159197017	Echocardiogram shows left ventricular systolic dysfunction
+605491000006113	CVA - Cerebrovascular accident
+395780010	Cerebral infarction
+1488382011	Acute coronary syndrome
+809421000006116	History of cerebrovascular accident
+481028017	Subarachnoid haemorrhage
+2536354015	Insertion of coronary artery stent
+299835014	Ischaemic heart disease NOS
+605461000006117	CVA - cerebrovascular accident due to cerebral artery occlusion
+2616471011	New York Heart Association Classification - Class II
+50693015	Ventricular septal defect
+784191000006110	Impaired left ventricular function
+1222398015	Cerebral arterial occlusion
+89711000006118	Percutaneous transluminal coronary angioplasty
+300515011	Peripheral vascular disease NOS
+5010981000006119	Stroke
+299714019	Acute myocardial infarction of inferior wall
+7845011	Unstable angina
+122401000006115	Stroke unspecified
+2616470012	New York Heart Association Classification - Class I
+350348018	Stable angina
+395791015	Other peripheral vascular disease
+744901000006114	Intracerebral haemorrhage (ICH)
+251692018	H/O: TIA
+400800019	Atrial septal defect
+300370010	Left sided CVA
+72571000006115	Unstable angina
+300371014	Right sided CVA
+4031011	Old myocardial infarction
+411512011	Claudication
+2616472016	New York Heart Association Classification - Class III
+1130181000000113	Small vessel cerebrovascular disease
+299721019	Acute myocardial infarction NOS
+482941000006119	Angina pectoris NOS
+497559016	Arteriosclerotic dementia
+411506018	Impaired left ventricular function
+271534013	Carotid endarterectomy
+605471000006112	Cerebral hemorrhage
+299765010	Angina pectoris NOS
+350346019	Triple vessel disease of the heart
+595731000006114	Coronary atherosclerosis
+411518010	H/O: CVA
+271169016	Coronary artery bypass graft
+313317014	Patent foramen ovale
+1228282017	Saphenous vein graft replacement of coronary artery
+158118014	Cerebellar infarction
+120221015	Bicuspid aortic valve
+272052017	Percutaneous transluminal angioplasty of femoral artery
+139482012	Cardiac failure
+395772015	Heart failure NOS
+107545013	Hypertensive heart disease
+2476091017	H/O: stroke
+451133011	Left sided cerebral infarction
+696161000006115	Multi-infarct dementia
+1647701000000118	Heart failure with normal ejection fraction
+3886041000006118	Left heart failure
+300179017	Decompensated cardiac failure
+451134017	Right sided cerebral infarction
+122371000006118	Cerebral haemorrhage
+742481000006118	Ischaemic leg
+122361000006113	Stroke due to cerebral arterial occlusion
+7573171000006116	Heart failure with reduced ejection fraction
+299782012	Single coronary vessel disease
+238641000006117	Percutaneous transluminal balloon angioplasty of one coronary artery
+908801000006114	[RFC] Stroke
+397829016	H/O: cardiovascular disease
+1547631000006117	Percutaneous transluminal balloon angioplasty with insertion of stent into coronary artery
+299709018	Anterior myocardial infarction NOS
+13062015	Coarctation of aorta
+118689010	Cerebral thrombosis
+1221061012	Open angioplasty of coronary artery
+147247018	Chronic congestive heart failure
+13944841000006117	Peripheral arterial disease
+299342019	Lacunar infarction
+271900018	Percutaneous transluminal angioplasty of iliac artery
+132655012	Chronic cor pulmonale
+143123019	Tetralogy of Fallot
+510016018	Biventricular congestive heart failure
+161481000006112	Aortocoronary artery bypass graft with saphenous vein graft
+394339014	Arterial bypass of lower limb artery
+299783019	Double coronary vessel disease
+884521000006115	Stroke/CVA - undefined
+7519441000006112	Cerebrovascular accident annual review
+1227591017	[V]Personal history of stroke
+395778016	Carotid artery occlusion
+300419019	Cerebrovascular disease NOS
+300298011	Intracranial haemorrhage
+206703015	Right heart failure
+299796018	Ischaemic cardiomyopathy
+67511000006117	Vertebro-basilar insufficiency
+455641000006112	Acute anterolateral myocardial infarction
+299776014	Chronic ischaemic heart disease
+95931000006111	Transient cerebral ischaemia NOS
+238821000006111	Percutaneous balloon coronary angioplasty
+810811000006116	H/O: myocardial infarct at less than 60
+272013012	Femoral endarterectomy
+442204010	Angina on effort
+580501000006119	Congenital stenosis of aortic valve
+810821000006112	H/O: myocardial infarct at greater than 60
+311461000000116	Insertion of drug-eluting coronary artery stent
+218511000000117	Infarction - cerebral
+1227364015	History of coronary artery bypass grafting
+443199013	Ischaemic foot
+300190010	Acute left ventricular failure
+450665015	Ischaemic toe
+350535018	Peripheral ischaemic vascular disease
+270769019	Transplantation of heart
+299741012	Preinfarction syndrome
+271105012	Revision of bypass for coronary artery
+116992017	Acute subendocardial infarction
+457531000006110	Acute inferolateral myocardial infarction
+833381000006119	New York Heart Association Classification class
+37443015	Heart attack
+22613011	Congenital heart disease
+399031000006111	[X]Multi-infarct dementia
+502878012	Cerebellar haemorrhage
+2474651019	Infarction of basal ganglia
+584801000006111	PV - Congenital pulmonary valve stenosis
+239491000006117	Percutaneous angioplasty of popliteal artery
+1547641000006110	Percutaneous transluminal balloon angioplasty and insertion of drug eluting stent into coronary artery
+299745015	Acute coronary insufficiency
+350533013	Peripheral ischaemia
+884531000006117	Stroke
+3414251000006112	VAD - Vascular dementia
+7847015	Crescendo angina
+300366019	Cerebellar stroke syndrome
+18472010	Acute congestive heart failure
+271075010	Aortocoronary artery bypass of three coronary arteries with saphenous vein graft
+5058071000006110	Lower limb ischaemia
+2227501000000110	Heart failure with preserved ejection fraction
+524511000006116	Brainstem stroke syndrome
+3371421000006117	Coronary heart disease
+582721000006116	Congenital heart anomaly NOS
+4778181000006119	Left sided cerebral hemisphere cerebrovascular accident
+2126181000000114	Stroke annual review
+7025691000006110	Decompensated chronic heart failure
+40351000006119	Secundum atrial septal defect
+299707016	Acute anterior myocardial infarction
+451132018	[V]Presence of coronary artery bypass graft
+145328019	Chronic rheumatic heart disease
+6990981000006114	Ischaemic stroke
+494261017	Worsening angina
+2160096015	Coronary artery bypass graft occlusion
+363791000006112	[X]Arteriosclerotic dementia
+300362017	Middle cerebral artery syndrome
+459859010	Asymptomatic coronary heart disease
+338974012	Ischaemic chest pain
+106394016	Vertebrobasilar insufficiency
+230021000006115	Personal history of myocardial infarction
+300349016	Transient cerebral ischaemia NOS
+4778201000006118	Right sided cerebral hemisphere cerebrovascular accident
+3371361000006117	Coronary arteriosclerosis
+2855301000006112	Myocardial infarction
+271905011	Insertion of iliac artery stent
+125470015	Cerebral embolism
+126311000006111	Pulmonary artery stenosis
+271148018	Transluminal balloon angioplasty of coronary artery NOS
+349663013	Femoral artery bypass
+238571000006114	Percutaneous transluminal balloon angioplasty of multiple coronary arteries
+46258015	Dextrocardia
+884151000006119	Myocardial Infarction
+2616473014	New York Heart Association Classification - Class IV
+271533019	Carotid endarterectomy and patch
+7844010	Preinfarction syndrome
+865291000006117	Coronary Angioplasty
+103185010	Hypoplastic left heart syndrome
+1235225010	Prinzmetal's angina
+460645013	[V]Heart transplanted
+865181000006111	Coronary artery venous graft
+224121000000118	Aortic bifurcation bypass graft
+1847121000006114	Peripheral arterial disease
+313344016	Other congenital heart anomalies
+1160471000000111	Stroke 6 month review
+451368019	H/O: cerebrovascular disease
+299710011	Acute posterior myocardial infarction
+94251011	Acute heart failure
+543141000006110	Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs
+455651000006114	Acute anteroseptal myocardial infarction
+271171016	Other bypass of coronary artery NOS
+498328016	Angina at rest
+530141000006115	Bypass of femoral artery by anastomosis of femoral artery to popliteal artery using vein graft
+161491000006110	Aortocoronary artery bypass of four or more coronary arteries with saphenous vein graft
+1232445010	William syndrome
+300514010	Other specified peripheral vascular disease NOS
+300277011	"Intracerebral haemorrhage, intraventricular"
+524541000006117	Brain stem infarction
+313273015	Transposition of great vessels
+299834013	Other specified ischaemic heart disease
+411508017	Cardiomegaly - hypertensive
+4005601000006116	Calcific coronary arteriosclerosis
+1234005010	Acute inferoposterior infarction
+161451000006116	Saphenous vein graft replacement of coronary artery
+300321011	Cerebral infarction due to thrombosis of cerebral arteries
+5011091000006110	Partial anterior cerebral circulation infarction
+1816101000006113	Right ventricular failure
+6632221000006112	Peripheral arterial occlusive disease
+530131000006113	Bypass of femoral artery by anastomosis of femoral artery to popliteal artery using prosthesis
+5058111000006119	Critical lower limb ischaemia
+300287010	Intracerebral haemorrhage NOS
+4776121000006117	Generalised ischaemic myocardial dysfunction
+909171000006115	[RFC] CVA
+350350014	New onset angina
+450322013	Acute non-Q wave infarction
+302011	Diabetic peripheral angiopathy
+3371411000006113	CHD - Coronary heart disease
+503791000006114	Basal ganglia haemorrhage
+313369016	Ebstein's anomaly of tricuspid valve
+3600701000006114	Coronary artery atheroma
+641681000006116	Endarterectomy of femoral artery and patch repair of femoral artery
+5040181000006110	Coronary artery bypass grafts x 3
+299851018	Other chronic pulmonary heart disease
+8453031000006117	Haemorrhagic stroke
+271074014	Aortocoronary artery bypass of two coronary arteries with saphenous vein graft
+313336016	Common atrioventricular-type ventricular septal defect
+350376014	Silent myocardial infarction
+300364016	Posterior cerebral artery syndrome
+313356015	Congenital stenosis of pulmonary valve
+299711010	Acute lateral myocardial infarction
+484402013	Percutaneous transluminal laser coronary angioplasty
+2534674015	Chronic myocardial ischaemia
+272003016	Other bypass of femoral artery or popliteal artery NOS
+1786197015	Coronary thrombosis
+1738171000006114	History of myocardial infarction
+5011131000006112	Posterior cerebral circulation infarction
+25897016	Subclavian steal syndrome
+7321121000006119	Heart failure with preserved ejection fraction
+300312010	Cerebral infarct due to thrombosis of precerebral arteries
+313448017	Congenital heart anomaly NOS
+313386010	Pulmonary infundibular stenosis
+490972013	Right ventricular failure
+349662015	Popliteal-distal bypass
+884511000006111	Transient Ischaemic Attacks
+300374018	Other cerebrovascular disease
+300257016	Subarachnoid haemorrhage NOS
+809431000006118	H/O: CVS disease NOS
+223981000000118	Cardiac failure NOS
+300943012	Cerebral artery occlusion
+313302010	Ventricular septal defect NOS
+67501000006115	Vertebrobasilar artery syndrome
+300941014	[X]Other cerebral infarction
+499739014	Insufficiency - basilar artery
+39111000006114	Other acute and subacute ischaemic heart disease
+5582311000006110	Occipital cerebral infarction
+1547661000006114	Perc translum balloon angioplasty insert 1-2 stents cor art
+503469016	Pontine haemorrhage
+270770018	Allotransplantation of heart NEC
+137888010	Eisenmenger's complex
+5058231000006119	Coronary artery stenosis
+641561000006113	Endarterectomy of carotid artery and patch repair of carotid artery
+3095621000006113	Placement of stent in coronary artery
+395756011	Chronic pulmonary heart disease NOS
+271128013	Connection of mammary artery to coronary artery NOS
+106392017	Basilar artery syndrome
+313382012	Subaortic stenosis
+400805012	Cyanotic congenital heart disease
+98087016	Angina decubitus
+300363010	Anterior cerebral artery syndrome
+3182541000006117	Congestive cardiac failure
+865191000006114	Insertn coronary artery stent
+451369010	H/O: Myocardial infarction in last year
+294656010	Arteriosclerotic dementia NOS
+1547691000006118	Perc translum balloon angioplasty stenting coronary art NOS
+299805019	Other chronic ischaemic heart disease NOS
+299718016	Other acute myocardial infarction
+313296015	"Ventricular septal defect, unspecified"
+90421000006112	Transplantation of heart and lung
+350354017	Silent myocardial ischaemia
+3182551000006115	CCF - Congestive cardiac failure
+313351013	Congenital atresia of the pulmonary valve
+6651391000006114	NSTEMI - Non-ST segment elevation MI
+394541000006112	[X]Ischaemic heart diseases
+907591000006116	[RFC] Stroke
+907581000006119	[RFC] Stroke/CVA
+2118011000000114	Stroke self-management plan agreed
+2115821000000118	Stroke self-management plan review
+371641000000112	Delivery of rehabilitation for stroke
+449935012	Admission to stroke unit
+800691000006113	Diffuse cerebrovascular disease
+395777014	Precerebral arterial occlusion
+300309012	Vertebral artery occlusion
+114794013	Moyamoya disease
+123511000006114	Subarachnoid haemorrhage from middle cerebral artery
+13910671000006110	Heart failure with mid range ejection fraction
+2115181000000110	Coronary microvascular disease
+89731000006112	Transluminal balloon angioplasty of coronary artery OS
+345655015	Pure motor lacunar syndrome
+271080018	Other autograft replacement of coronary artery
+1785743019	Rotary blade coronary angioplasty
+501011000006118	Axillofemoral bypass graft
+377305014	Other specified atrial septal defect
+300180019	Compensated cardiac failure
+5887611000006117	Exercise-induced angina
+271546012	Percutaneous transluminal angioplasty of carotid artery
+1654891000000110	Coronary angioplasty planned
+400798014	Discordant ventriculoarterial connection
+345684012	Carotid territory transient ischaemic attack
+9912271000006112	Cerebellar stroke
+8044481000006118	Ischaemic stroke without coma
+300322016	Cerebral infarction due to embolism of cerebral arteries
+1550991000000116	Coronary artery bypass graft operation planned
+5011051000006116	Total anterior cerebral circulation infarction
+89332015	Atherosclerotic heart disease
+313492015	Pulmonary artery atresia
+13930051000006117	Dressler's syndrome
+588751000006110	Tricuspid atresia
+530061000006115	Bypass of bifurcation of aorta by anastomosis of aorta to femoral artery
+1548341000006118	Percutaneous transluminal insertion of stent into femoral artery
+5040161000006117	Coronary artery bypass grafts x 2
+299634010	Rheumatic heart disease unspecified
+313301015	Other specified ventricular septal defect
+316833010	Congenital cardiac failure
+300939013	Cerebral haemorrhage
+455901014	Percutaneous transluminal insertion of iliac artery stent
+271162013	Endarterectomy of coronary artery
+542261000006114	Cerebral infarction due to occlusion of precerebral artery
+458410010	Post infarct angina
+2609111000000119	Non-obstructive coronary atherosclerosis
+483917014	Coronary artery anomaly
+459487012	Refractory angina
+145620019	Chronic pulmonary heart disease
+1715241000006112	Vascular claudication
+313505013	Atresia of pulmonary artery with septal defect
+496232015	Internal capsule haemorrhage
+300348012	Other transient cerebral ischaemia
+271073015	Saphenous vein graft replacement of one coronary artery
+4775971000006114	Angina
+755691000006114	Kartageners syndrome
+3166201000006119	Coronary angioplasty
+1908831000006118	Left ventricular outflow tract obstruction
+313343010	Heart bulb or septal closure defects NOS
+1548281000006119	Percutaneous transluminal insertion of stent into carotid artery
+6360391000006118	Atypical angina
+130375018	Lateral medullary syndrome
+313454016	Coarctation of aorta NOS
+2675255018	Congestive heart failure due to valvular disease
+865281000006115	Angioplasty of coronary artery
+13341010	Double outlet right ventricle
+482811000006113	Angina at rest
+416991000006112	Transient cerebral ischemia
+11927011000006113	New York Heart Association Classification
+5040211000006114	Coronary artery bypass grafts x 4
+300313017	Cerebral infarction due to embolism of precerebral arteries
+865201000006112	Coronary A revasc. by-pass
+748941000006115	"Left sided intracerebral haemorrhage, unspecified"
+315547010	Complete situs inversus with dextrocardia
+459488019	Transient myocardial ischaemia
+219521000000119	Attack - heart
+345675012	Lobar cerebral haemorrhage
+313327015	Ostium secundum atrial septal defect NOS
+2377871000000112	Ischaemic foot pain at rest
+2664351000006113	Chronic right-sided heart failure
+596141000006112	Congenitally corrected transposition of great arteries
+299637015	Chronic rheumatic heart disease NOS
+271079016	Saphenous vein graft replacement coronary artery NOS
+400806013	Other anomalies of aorta
+58046010	Vertebral artery syndrome
+271083016	Autograft replacement of three coronary arteries NEC
+530161000006116	Bypass of femoral artery by anastomosis of femoral artery to tibial artery using vein graft
+5492171000006112	TIA
+884421000006119	Cerebral haemorrhage
+270912013	Revascularisation of wall of heart
+377267018	Isomerism of atrial appendages
+163261000006119	"Right sided intracerebral haemorrhage, unspecified"
+300510018	Other specified peripheral vascular disease
+313450013	Congenital hypoplasia of aortic arch
+7571581000006113	Acute anterior ST segment elevation myocardial infarction
+1773371000006117	Cerebrovascular accident care plan
+2127781000000110	Stroke initial post discharge review
+1148331000000111	Transient ischaemic attack clinical management plan
+451371010	H/O: Stroke in last year
+300379011	Generalised ischaemic cerebrovascular disease NOS
+413750011	Central post-stroke pain
+1227592012	[V]Personal history of cerebrovascular accident (CVA)
+300290016	Other and unspecified intracranial haemorrhage
+123481000006118	Subarachnoid haemorrhage from anterior communicating artery
+460286014	[V]Personal history of circulatory system disease
+2536393012	Arteriosclerotic heart disease
+271087015	Allograft bypass of coronary artery
+1547651000006112	Perc tran ball angio ins 3 or more drug elut stents cor art
+7251291000006119	Chronic diastolic heart failure
+313458018	Congenital anomaly of aorta
+7056281000006118	Congestive heart failure due to left ventricular systolic dysfunction
+7054171000006115	Acute lacunar infarction
+345650013	Brainstem infarction NOS
+530171000006111	Femoral-femoral artery vascular bypass
+39771016	Rheumatic carditis
+5011471000006116	Posterior circulation stroke of uncertain pathology
+8231151000006110	Personal history of transient ischaemic attack
+251924010	H/O: heart recipient
+3283871000006117	Chronic heart failure
+300303013	Basilar artery occlusion
+417171000006111	[X]Other vascular syndroms/brain in cerebrovasculr diseases
+542251000006112	"Cerebral infarction due to cerebral venous thrombosis, non-pyogenic"
+39767019	Rheumatic heart disease
+6360351000006112	Multi vessel coronary artery disease
+14068071000006114	History of transient ischaemic attack
+271416011	Axillo-unifemoral PTFE bypass graft
+299808017	Subsequent myocardial infarction
+116861000006111	Supravalvar aortic stenosis
+6348301000006119	Embolic stroke
+208365015	Postoperative myocardial infarction
+1235125018	Fallot's tetralogy
+1667741000000110	[V]Personal history of transient ischaemic attack
+2537483013	Chronic coronary insufficiency
+59952018	Nocturnal angina
+5011411000006113	Thalamic haemorrhage
+300061018	Chronic myocardial disorder due to chemical or external agent
+495394013	Cortical haemorrhage
+2675253013	Chronic atrial fibrillation
+270778013	Other transplantation of heart NOS
+238651000006115	Percutaneous transluminal coronary thrombolysis using streptokinase
+1221554018	Other autograft bypass of coronary artery
+75422012	Congenital dilatation of aorta
+300344014	Carotid artery syndrome hemispheric
+12223101000006118	Intracerebral haemorrhage
+966981000006112	Referral to multidisciplinary stroke function improvement service
+345658018	Pure sensory lacunar syndrome
+2321014	Chronic rheumatic myopericarditis
+4032016	Healed myocardial infarction
+6651221000006117	STEMI - ST elevation myocardial infarction
+36061000006118	Other bypass of femoral artery or popliteal artery OS
+394323019	Iliac artery bypass
+11131000006110	Other specified heart anomalies
+14130101000006118	Stenosis of anterior descending branch of left coronary artery
+400796013	Bulbus cordis and cardiac septal closure anomalies
+1234306015	Acute septal infarction
+7572321000006112	Acute ST segment elevation myocardial infarction of inferior wall
+5011041000006118	Anterior cerebral circulation infarction
+271170015	Other specified other bypass of coronary artery
+741681000006111	Hypertensive heart disease NOS with CCF
+313294017	Tetralogy of Fallot NOS
+884471000006118	Carotid artery occluded
+123521000006118	Subarachnoid haemorrhage from posterior communicating artery
+66470013	Scimitar syndrome
+827091000006113	Holt - Oram syndrome
+377524013	Right ventricular outflow tract obstruction
+1661371000000112	HFNEF - heart failure with normal ejection fraction
+452187019	Truncus arteriosus
+5050031000006110	Femorodistal bypass
+488631000006116	Aorto biiliac graft
+5967391000006111	Multiple lacunar infarcts
+530151000006118	Bypass femoral artery by fem/tib art anast c prosthesis NEC
+1495417010	Cardiac asthma
+300353019	Intermittent cerebral ischaemia
+530791000006113	Bypass popliteal artery by pop/fem artery anastomosis NEC
+313439010	Congenital anomaly of heart valve
+143003017	Hypertensive heart AND renal disease
+744921000006116	"Intracerebral haemorrhage in hemisphere, unspecified"
+5886711000006111	Ischaemia of feet
+377499014	Ventricular septal defect in Fallot's tetralogy
+18184019	Double aortic arch
+447324018	Acute Q-wave infarct
+884141000006116	Coronary thrombosis
+741661000006118	Hypertensive heart disease NOS
+6021731000006115	Critical ischaemia of foot
+1573101000006112	Cerebral infarction with haemorrhagic transformation
+300314011	Precerebral artery occlusion NOS
+300411016	Sequelae of cerebral infarction
+300403014	Late effects of cerebrovascular disease
+300395011	Occlusion and stenosis of middle cerebral artery
+300418010	Other specified cerebrovascular disease
+123441000006112	"Subarachnoid haemorrh from intracranial artery, unspecif"
+299720018	Other acute myocardial infarction NOS
+7105241000006116	Typical angina
+60444016	Benign hypertensive heart disease
+31287015	Congenital aortic stenosis
+504901000006118	Benign hypertensive heart disease with congestive cardiac failure
+349667014	Other emergency bypass of femoral artery
+460681000006116	Acute transmural myocardial infarction of unspecif site
+299719012	Acute atrial infarction
+299712015	True posterior myocardial infarction
+96991000006117	Total anomalous pulmonary venous connection
+271084010	Autograft replacement of four of more coronary arteries NEC
+1212072018	Occlusive stroke
+6864781000006110	Myocardial ischaemia
+377172018	"Congenital heart disease, septal and bulbar anomalies"
+394329015	Endarterectomy of iliac artery
+193971000006119	Pulmonary valve anomalies
+90135019	Malignant hypertensive heart disease
+193441000006115	Pulmonary artery anomalies
+400802010	Right hypoplastic heart syndrome
+530121000006110	Bypass of femoral artery by anastomosis of femoral artery to peroneal artery using vein graft
+530201000006110	Bypass of iliac artery by anastomosis of iliac artery to femoral artery
+1786198013	Thrombosis - coronary
+149571000006118	"Sequelae of stroke,not specfd as h'morrhage or infarction"
+300402016	Other cerebrovascular disease NOS
+299655012	Hypertensive heart disease NOS
+144819018	Variant angina pectoris
+238561000006119	Percutaneous transluminal balloon angioplasty of bypass graft of coronary artery
+400801015	Other specified ostium secundum atrial septal defect
+313353011	Congenital atresia of pulmonary valve
+299723016	Other acute and subacute ischaemic heart disease
+313322014	Persistent ostium secundum
+300956017	"[X]Intracerebral haemorrhage in hemisphere, unspecified"
+3381601000006117	Acute myocardial infarction of anterior wall
+14132941000006118	Myocardial infarction with non-obstructive coronary artery
+1547681000006116	OS perc translumina balloon angioplast stenting coronary art
+850841000006111	Truncus arteriosus
+741691000006114	Hypertensive heart disease NOS without CCF
+5011291000006119	Haemorrhagic cerebral infarction
+271093011	Allograft replacement of three coronary arteries
+892941000006112	Bicuspid aortic valve - congen
+361057012	Persistent right aortic arch
+2645983015	Myocardial bridge of coronary artery
+494438016	Subendocardial ischaemia
+313515019	Total anomalous pulmonary venous return
+50694014	Interventricular septal defect
+5011461000006111	Anterior circulation stroke of uncertain pathology
+142361000006111	Single anastomosis of mammary artery to left anterior descending coronary artery
+5011491000006115	Anterior circulation transient ischaemic attack
+682481000006118	Myocardial infarction aborted
+370701000006118	[X]Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs
+149551000006111	Sequelae of other nontraumatic intracranial haemorrhage
+123491000006115	Subarachnoid haemorrhage from basilar artery
+100771000006112	Carotid artery thrombosis
+581341000006116	Congenital coronary arterio-venous fistula
+3515794015	Acute cerebral ischaemia
+530111000006119	Bypass femoral artery by fem/peron a anast c prosthesis NEC
+299630018	Other specified chronic rheumatic heart disease
+113349011	PAPVR - Partial anomalous pulmonary venous return
+271088013	Allograft replacement of coronary artery
+4193361000006119	Chronic left-sided heart failure
+7573201000006117	Heart failure with reduced ejection fraction due to cardiomyopathy
+5492221000006118	Transient ischemic attack
+271114019	Connection of mammary artery to coronary artery
+542831000006116	Cerebral embolus
+423221000006117	[X]Predominantly cortical dementia
+109915012	Post-myocardial infarction syndrome
+271531017	Bypass of carotid artery
+377639017	Anomalies of the aorta excluding coarction
+400799018	"Tetralogy of Fallot, unspecified"
+313398017	Coronary artery anomaly NOS
+313365010	Congenital tricuspid atresia and stenosis
+6850801000006111	Disorder of coronary artery
+482711000006116	Aneurysm of sinus of Valsalva
+216351000006118	Post infarction pericarditis
+29949011	Ostium primum defect
+57341000006119	Wallenberg's syndrome
+967931000006114	Acute myocardial infarction of posterolateral wall
+92274014	Cor triatriatum
+4824461000006111	ASD2 - Secundum atrial septal defect
+2476647018	Vertebral artery compression syndrome
+4354151000006115	Right coronary artery occlusion
+14130061000006116	Stenosis of right coronary artery
+313472010	Aortic arch anomalies NOS
+639421000006116	Emerg bypass femoral art by fem/pop a anast c vein graft NEC
+300874013	[X]Other forms of angina pectoris
+271431019	Other bypass of bifurcation of aorta
+299800012	Other specified chronic ischaemic heart disease
+459308015	Type 2 diabetes mellitus with peripheral angiopathy
+3610141000006114	Partial anomalous pulmonary venous connection
+37921000006114	Other anomaly of aorta NOS
+221871000000110	Interrupted aortic arch
+1547671000006119	Percutaneous cor balloon angiop 3 more stents cor art NEC
+315681012	Congenital pulmonary valve abnormality
+8036721000006118	Chronic total occlusion of coronary artery
+299708014	Acute anteroapical infarction
+788771000006118	Hypoplasia of the pulmonary artery
+530051000006117	Bypass aorta by anastomosis axillary to femoral artery NEC
+28030016	Mesocardia
+271082014	Autograft replacement of two coronary arteries NEC
+371021000006118	[X]Chronic rheumatic heart disease
+72934016	Rheumatic left ventricular failure
+3371381000006110	CAD - Coronary artery disease
+299804015	Other specified chronic ischaemic heart disease NOS
+271098019	Prosthetic replacement of coronary artery
+313425010	Atresia of heart valve NEC
+405146019	Anomalous coronary artery communication
+129848018	Ectopic heart
+455900010	Open insertion of iliac artery stent
+7285511000006116	Cerebral small vessel disease
+300406018	Sequelae of subarachnoid haemorrhage
+300936018	[X]Other subarachnoid haemorrhage
+1547311000006116	Percutaneous transluminal cutting balloon angioplasty of coronary artery
+530191000006112	Bypass iliac artery by femoral/femoral art anastomosis NEC
+75863013	Common ventricle
+580471000006114	Congenital insufficiency of aortic valve
+377307018	Interatrial septal defect NEC
+639431000006118	Emerg bypass femoral art by fem/pop art anast c prosth NEC
+497741000006115	Atresia of pulmonary vein
+271097012	Prosthetic bypass of coronary artery
+530071000006110	Bypass of bifurcation of aorta by anastomosis of aorta to iliac artery
+271095016	Other specified allograft replacement of coronary artery
+299742017	Coronary thrombosis not resulting in myocardial infarction
+400807016	Hypoplasia of aorta
+300963017	[X]Other specified peripheral vascular diseases
+2478795011	Vascular ring
+6860251000006115	Ischemic heart disease
+4164071000006111	Perimembranous ventricular septal defect
+3614141000006115	"Removal of coronary artery obstruction by percutaneous transluminal balloon, single vessel"
+315688018	Congenital anomaly of pulmonary artery
+510302016	Stenosis of aortic arch
+130494012	Postcardiotomy syndrome
+313444015	Acyanotic congenital heart disease NOS
+537751000006115	Cardiac rupture after acute myocardial infarction
+129567014	Chronic rheumatic pericarditis
+313506014	Other specified anomaly of pulmonary artery
+530821000006116	Bypass popliteal artery by pop/pop a anast c vein graft NEC
+3807431000006116	Small ventricular septal defect
+14492731000006117	Cerebrovascular accident of thalamus
+5887631000006111	Exertional angina
+7573181000006118	Heart failure with reduced ejection fraction due to coronary artery disease
+377171013	Hypoplasia of heart NOS
+80189019	Congenital cardiomegaly
+5048471000006115	Angioplasty of superficial femoral artery
+2724981000006116	Coronary angioplasty by open chest approach
+315686019	[X]Other specified congenital malformations of the heart
+3508964014	Cerebrovascular accident due to thrombus of left middle cerebral artery
+271108014	Revision of bypass for three coronary arteries
+6546111000006118	ACS - Acute coronary syndrome
+299763015	Angina decubitus NOS
+313349014	"Pulmonary valve anomaly, unspecified"
+65931000006114	Vascular ring of aorta
+136773016	Congenital mitral stenosis
+100681000006116	"Thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction"
+6846141000006118	Cardioembolic stroke
+641691000006118	Endarterectomy of iliac artery and patch repair of iliac artery
+4825241000006110	Pulmonary vein atresia
+55971000006117	Xenotransplantation of heart
+126391000006118	Stenosis of superior vena cava
+3920021000006112	Coronary artery spasm angina
+370661000006114	[X]Cereb infarct due unsp occlus/stenos precerebr arteries
+299812011	Subsequent myocardial infarction of inferior wall
+583661000006114	"Congenital malformation of great arteries, unspecified"
+6960931000006110	NYHA - New York Heart Association Classification
+4777881000006112	"Intracerebral haemorrhage, multiple localised"
+5011161000006115	Lacunar stroke
+313362013	Fallot's trilogy
+271081019	Autograft replacement of one coronary artery NEC
+272014018	Endarterectomy of popliteal artery
+1548291000006116	Percutaneous transluminal insertion of stent into cerebral artery
+865301000006116	Percut angiopl coronary artery
+931961000006117	Acute coronary syndrome
+313486014	Other anomalies of aorta NOS
+6360361000006114	Left main coronary artery disease
+5011191000006111	Pure motor lacunar infarction
+7571601000006115	Acute STEMI (ST elevation myocardial infarction) of anterior wall
+299750014	Other acute and subacute ischaemic heart disease NOS
+6601121000006118	Coronary artery thrombosis
+7572331000006110	Acute STEMI (ST elevation myocardial infarction) of inferior wall
+1900651000006110	Surveillance of Cerebral Palsy in Europe classification - predominant pattern C.3 - infarct of the middle cerebral artery
+884451000006111	Cerebral haemorrhage NOS
+300311015	Other precerebral artery occlusion
+300399017	Occlusion and stenosis of cerebellar arteries
+300401011	Other cerebrovascular disease OS
+370711000006115	[X]Cerebrovascular diseases
+300380014	Acute cerebrovascular insufficiency
+428181000006115	Subarachnoid hemorrhage
+271445013	Other bypass of bifurcation of aorta NOS
+8278561000006114	Ischaemic lower limb pain at rest
+133392011	Roger's disease
+313277019	Total great vessel transposition
+400797016	Other specified transposition of great vessels
+460686018	[V]Presence of aortocoronary bypass graft
+14130081000006114	Stenosis of left coronary artery main stem
+1767701000006110	Bypass of aorta by anastomosis of axillary artery to bilateral femoral arteries
+13941171000006115	Occlusion of mid left anterior descending coronary artery
+5492201000006111	TIA - Transient ischaemic attack
+410965018	Endarterectomy of common iliac artery
+5056201000006111	Triple vessel coronary artery disease
+299636012	Other rheumatic heart disease NOS
+787901000006111	Hypoplastic aortic orifice or valve
+478039018	Aortopulmonary window
+271104011	Prosthetic replacement of coronary artery NOS
+271094017	Allograft replacement of four or more coronary arteries
+9868571000006116	Mural thrombus of left ventricle following acute myocardial infarction
+7289121000006119	Recurrent transient cerebral ischaemic attack
+931881000006115	Angioplasty of femoral artery
+349661010	Other bypass of superficial femoral artery
+530841000006111	Bypass popliteal artery by pop/tib a anast c vein graft NEC
+2478440016	Ohdo blepharophimosis syndrome
+746571000006116	"Intracerebral haemorrhage, multiple localized"
+349665018	Other bypass of common femoral artery
+5331151000006110	Arrhythmogenic right ventricular dysplasia
+13148012	Double outlet left ventricle
+3508961018	Cerebrovascular accident due to thrombus of right middle cerebral artery
+5011451000006114	Stroke of uncertain pathology
+377219011	Transposition of aorta
+2987731000006110	VSD - Ventricular septal defect
+865321000006114	Aorto-coronary by-pass anastam
+315698012	Congenital anomaly of tricuspid valve
+605481000006110	CVA - cerebrovascular accident in the puerperium
+13909901000006119	Cerebral ischaemic stroke co-occurrent with subarachnoid haemorrhage
+641961000006119	Endocardial cushion defect
+2478825010	Atresia of aorta
+36036010	Syncope anginosa
+139481017	Weak heart
+313507017	Pulmonary artery anomaly NOS
+350484012	Heart failure as a complication of care
+3505637014	Occlusion of left middle cerebral artery
+3378561000006116	Sinus of Valsalva aneurysm
+313352018	Hypoplasia of pulmonary valve
+300352012	Impending cerebral ischaemia
+530781000006110	Bypass popliteal art by pop/peron art anast c vein graft NEC
+4824331000006114	Transposition of great arteries
+394337011	Other replacement of aneurysmal femoral artery
+299811016	Subsequent myocardial infarction of anterior wall
+270777015	Other specified other transplantation of heart
+313485013	Atresia or stenosis of aorta NOS
+3509794017	Cerebrovascular accident due to occlusion of left middle cerebral artery
+5051731000006116	Revascularisation of toe
+883981000006111	Chronic rheumatic heart diseas
+271096015	Allograft replacement of coronary artery NOS
+3640351000006119	ASD - Atrial septal defect
+2729671000000118	Acute transmural myocardial infarction
+892881000006113	Septal defect NOS
+299673010	Hypertensive heart and renal disease with renal failure
+14130091000006112	Stenosis of circumflex branch of left coronary artery
+271107016	Revision of bypass for two coronary arteries
+300276019	External capsule haemorrhage
+5043981000006115	Allotransplant of heart
+313510012	"Anomaly of the pulmonary veins, unspecified"
+3166141000006114	"Angina, class II"
+354901000000117	Percutaneous transluminal atherectomy of coronary artery
+639451000006113	Emerg bypass femoral art by fem/tib art anast c prosth NEC
+313511011	"Anomaly of the vena cava, unspecified"
+36882018	Single coronary artery
+5040111000006115	Coronary artery bypass grafting
+13343013	Taussig-Bing syndrome
+3508955016	Cerebrovascular accident due to thrombus of basilar artery
+892921000006117	Congenital pulmonary atresia
+13941121000006116	Occlusion of proximal left anterior descending coronary artery
+5049951000006113	Axillobifemoral bypass graft
+412682010	Transient myocardial ischaemia of newborn
+455422014	Postoperative subendocardial myocardial infarction
+3387281000006117	Pulmonary artery hypoplasia
+7855631000006111	Cerebral ischaemic stroke due to small artery occlusion
+4824551000006110	PFO - Patent foramen ovale
+5056421000006119	Old inferior myocardial infarction
+3589241000006116	Chronic right-sided congestive heart failure
+313381017	Other specified heart anomalies
+504911000006115	Benign hypertensive heart disease without CCF
+6348291000006115	Thrombotic stroke
+126241000006115	Stenosis of inferior vena cava
+745331000006115	Levocardia
+271168012	Replacement of coronary artery NOS
+4776071000006117	Two coronary vessel disease
+574801000006118	Common aorto-pulmonary trunk
+120034011	Postductal coarctation of aorta
+5011141000006119	Posterior cerebral circulation stroke
+37702016	Chronic bacterial endocarditis
+7475751000006117	Ischaemic dilated cardiomyopathy due to coronary artery disease
+13930031000006112	Delayed postmyocardial infarction pericarditis
+5040091000006112	CABG - Coronary artery bypass graft
+5011211000006112	Pure sensory lacunar infarction
+14014251000006116	Cerebrovascular accident due to occlusion of bilateral pontine arteries
+394286010	Double anastomosis of mammary arteries to coronary arteries
+813961000006116	Haemopericardium as current complication following acute myocardial infarction
+5011111000006118	Partial anterior cerebral circulation stroke
+14194801000006111	Acute cerebrovascular accident due to ischaemia
+4214791000006113	Femoral-popliteal artery bypass graft
+313360017	Other pulmonary valve anomalies
+3641641000006116	Acute myocardial infarction of anterolateral wall
+2901571000006113	Completed stroke
+4824451000006114	Ostium secundum type atrial septal defect
+362461000006119	[X]Acute transmural myocardial infarction of unspecif site
+315687011	[X]Other congenital malformations of aorta
+7839991000006115	Silent cerebral infarct
+377308011	Auricular septal defect NOS
+3528631000006110	Williams syndrome
+129847011	Ectopia cordis
+741701000006114	Hypertensive heart and renal disease with (congestive) heart failure
+313508010	Anomalies of great veins
+7119751000006110	Chronic systolic dysfunction of left ventricle
+345639010	Infarction - precerebral
+3505639012	Occlusion of right middle cerebral artery
+5050061000006118	BK - Below knee femoral popliteal bypass graft
+3511959014	Thrombosis of left middle cerebral artery
+3511955015	Thrombosis of right middle cerebral artery
+6990991000006112	Ischemic stroke
+405092018	Single anastomosis of mammary artery to coronary artery NEC
+748971000006111	Left ventricle to right atrial communication
+3509810017	Cerebrovascular accident due to occlusion of right middle cerebral artery
+3536581000006113	Coronary occlusion
+6860261000006118	IHD - Ischemic heart disease
+28815012	Aortic septal defect
+271092018	Allograft replacement of two coronary arteries
+299615010	Other chronic rheumatic endocardial disease
+498031000006112	Atrial septal defect as current complication following acute myocardial infarction
+110659019	Malignant hypertensive heart AND renal disease
+12223121000006111	ICH - intracerebral haemorrhage
+313368012	Congenital tricuspid atresia or stenosis NOS
+313473017	Atresia and stenosis of aorta
+7573211000006119	Heart failure with reduced ejection fraction due to heart valve disease
+641701000006118	Endarterectomy of popliteal artery and patch repair of popliteal artery
+7067291000006113	Infarction of medulla oblongata
+5040141000006116	Coronary artery bypass graft x 1
+455423016	"Postoperative myocardial infarction, unspecified"
+300407010	Sequelae of intracerebral haemorrhage
+149701000006118	Sequelae/other + unspecified cerebrovascular diseases
+300398013	Occlusion and stenosis of posterior cerebral artery
+300935019	[X]Subarachnoid haemorrhage from other intracranial arteries
+12761901000006117	Subarachnoid hemorrhage
+884561000006114	Cerebrovasc. dis. late effects
+299650019	Malignant hypertensive heart disease NOS
+13919651000006113	Ulcer of heel due to atherosclerosis of artery of lower limb
+394328011	Iliac endarterectomy and patch
+571261000006119	Coarctation of pulmonary artery
+6648681000006111	Angioplasty of femoral artery
+2622631000006114	Intrapontine haemorrhage
+12122331000006116	Acute ST segment elevation myocardial infarction of inferolateral wall
+12122341000006114	Acute ST segment elevation myocardial infarction of inferoposterior wall
+583621000006115	Congenital malformation of aortic and mitral valves unsp
+5040201000006111	CABG x 3 - Coronary artery bypass grafts x 3
+109916013	Dressler's syndrome
+4056931000006116	Brain stem haemorrhage
+5048591000006115	Angioplasty of popliteal artery
+5048911000006115	Endarterectomy of common femoral artery
+2475972010	Common atrium
+637121000000110	Congenital dextroposition of heart
+5048261000006114	Angioplasty of common iliac artery
+271101015	Prosthetic replacement of three coronary arteries
+4042761000006111	Muscular ventricular septum defect
+7510321000006115	Asymptomatic left ventricular systolic dysfunction
+5011121000006114	PACS - Partial anterior cerebral circulation stroke
+530811000006112	Bypass popliteal artery by pop/pop a anast c prosthesis NEC
+50085019	Congenital mitral insufficiency
+426321000006116	"[X]Sequelae of stroke,not specfd as h'morrhage or infarction"
+728681000006116	Malignant hypertensive heart disease without congestive heart failure
+229851000006112	Persistent truncus arteriosus
+2803051000006118	Holt-Oram syndrome
+313491010	"Pulmonary artery anomaly, unspecified"
+13909881000006116	Cerebral ischaemic stroke due to global hypoperfusion with watershed infarct
+2729551000000111	Cerebral infarction due to occlusion of cerebral artery
+14015031000006119	Myocardial infarction due to demand ischaemia
+280561000006111	Non-insulin-dependent diabetes mellitus with peripheral angiopathy
+313364014	Other pulmonary valve anomaly NOS
+801451000006114	Gerbode's defect
+5573991000006118	Impaired left ventricular func
+583691000006118	"Congenital malformation of tricuspid valve, unspecified"
+14015051000006114	Acute on chronic right-sided congestive heart failure
+6841231000006113	Acute ischaemic heart disease
+884481000006115	Vertebral artery occluded
+271106013	Revision of bypass for one coronary artery
+14182621000006113	Cryptogenic stroke
+315700015	"[X]Congenital malformation of great arteries, unspecified"
+14518501000006113	Cerebrovascular accident of brainstem
+2619484018	MI - Myocardial infarction aborted
+3919991000006112	Prinzmetal angina
+271109018	Revision of bypass for four or more coronary arteries
+410964019	Endarterectomy and patch repair of common iliac artery
+4824881000006116	Infundibular pulmonic stenosis
+300879015	[X]Other forms of chronic ischaemic heart disease
+7250571000006113	Chronic systolic heart failure
+9843961000006118	Acute ST segment elevation myocardial infarction of anterolateral wall
+3959581000006110	Right ventricular hypertrophy
+5056411000006110	Old anterior myocardial infarction
+3507383012	Spontaneous haemorrhage of cortical intracerebral hemisphere
+270768010	Transplantation of heart and lung NOS
+2729571000000119	Cerebral infarction due to stenosis of cerebral artery
+300511019	Peripheral angiopathic disease EC NOS
+488481000006118	Aortic septal defect
+5058121000006110	Critical lower limb ischemia
+1228441015	Congenital tricuspid stenosis
+67081000006119	Ventricular septal defect as current complication following acute myocardial infarction
+300396012	Occlusion and stenosis of anterior cerebral artery
+300253017	Subarachnoid haemorrhage from vertebral artery
+4540691000006112	History of subarachnoid haemorrhage
+313280018	Incomplete great vessel transposition
+4354131000006110	Left coronary artery occlusion
+313524011	Absence of inferior vena cava
+14194811000006114	Acute ischaemic stroke
+377247010	Anomalous termination of right pulmonary vein
+3023081000006113	Heart and lung transplant
+371601000006119	[X]Congenital malformation of aortic and mitral valves unsp
+7510331000006117	History of non-ST segment elevation myocardial infarction
+173641000006113	Replace aneurysm popliteal artery by pop/fem anastomosis NEC
+313396018	Congenital coronary aneurysm
+3509790014	Cerebrovascular accident due to occlusion of right posterior cerebral artery
+13941191000006119	Occlusion of distal left anterior descending coronary artery
+2980341000006117	Laser coronary angioplasty
+28728012	Congenital aneurysm of aorta
+14130111000006115	LAD (left anterior descending) coronary artery stenosis
+459306016	Type II diabetes mellitus with peripheral angiopathy
+865311000006118	Coronary endarterectomy
+639341000006115	Emergency bypass of aorta by anastomosis of axillary artery to femoral artery
+300876010	[X]Other forms of acute ischaemic heart disease
+530231000006119	Bypass leg artery by aorta/deep femoral art anastomosis NEC
+118831000006118	Subsequent myocardial infarction of unspecified site
+5056941000006119	Post-infarction pericarditis
+299633016	Other and unspecified rheumatic heart disease
+6546751000006118	First myocardial infarction
+14518481000006115	Cerebrovascular accident of basal ganglia
+315548017	Situs inversus with levocardia
+476311019	Common atrioventricular canal
+13945191000006117	Occlusion of anterior descending branch of left coronary artery
+13718621000006117	History of cerebrovascular accident due to ischaemia
+2855351000006111	Myocardial infarct
+8087751000006116	Acute ST segment elevation myocardial infarction involving left anterior descending coronary artery
+102980010	Persistent truncus arteriosus
+14639941000006112	Cardiomegaly due to hypertension
+7502661000006117	Microvascular ischaemia of myocardium
+143042017	Congenital absence of pulmonary artery
+13909861000006114	Cerebral ischaemic stroke due to dissection of artery
+3883421000006114	"Percutaneous transluminal coronary angioplasty, multiple vessels"
+3565871000006113	Acute myocardial infarction of inferolateral wall
+271089017	Allograft replacement of one coronary artery
+6841391000006118	Acute myocardial ischaemia
+3920011000006116	Variant angina
+271165010	Other replacement of coronary artery
+3807401000006112	Roger's disease
+543291000006110	Myocardial infarction with complication
+512130019	Congenital stricture of pulmonary artery
+5011071000006114	Total anterior cerebral circulation stroke
+2676631000006114	PTCA - Percutaneous transluminal coronary angioplasty
+271115018	Creation of bypass from mammary artery to coronary artery
+5589641000006112	Intracerebellar and posterior fossa haemorrhage
+7574481000006111	Subsequent non-ST segment elevation myocardial infarction
+313442016	Anomalous ventricular bands
+5011521000006118	Vertebrobasilar territory transient ischaemic attack
+1233859018	Congenital left ventricular diverticulum
+250411000006119	Parachute deformity of the mitral valve
+7848701000006116	Acute occlusion of artery of lower limb co-occurrent and due to thromboembolus
+1235117015	Percutaneous transluminal angioplasty of vertebral artery
+14741971000006110	Acute inferior non-ST segment elevation myocardial infarction
+2959001000006118	Congenital anomaly of coronary artery
+7572351000006115	Silent coronary vasospastic disease
+313435016	Other specified heart anomalies NOS
+271102010	Prosthetic replacement of four or more coronary arteries
+7065281000006117	Ischaemic congestive cardiomyopathy
+355549012	Congenital heart disease in pregnancy
+5011241000006111	Lacunar ataxic hemiparesis
+530831000006118	Bypass popliteal artery by pop/tib a anast c prosthesis NEC
+271113013	Revision of bypass for coronary artery NOS
+32122016	Status anginosus
+4776141000006112	Ischemic cardiomyopathy
+4824781000006114	Ebstein's anomaly
+313342017	Other heart bulb and septal closure defect
+3886071000006114	LVF - Left ventricular failure
+884461000006113	Basilar artery occluded
+300244012	Subarachnoid haemorrhage from carotid siphon and bifurcation
+271509013	Open embolectomy of bifurcation of aorta
+639441000006111	Emerg bypass femoral art by fem/tib a anast c vein graft NEC
+349664019	Other bypass of deep femoral artery
+9844011000006119	Acute ST segment elevation myocardial infarction of posterior wall
+9868461000006110	Unstable angina co-occurrent and due to coronary arteriosclerosis
+2918401000006110	Complete transposition of great vessels
+5011351000006119	Posterior cerebral circulation haemorrhagic infarction
+173611000006114	Replace aneurysm pop art by pop/pop art anastom c prosth NEC
+5040221000006118	CABG x 4 - Coronary artery bypass grafts x 4
+313373018	"Congenital aortic valve insufficiency, unspecified"
+728671000006119	Malignant hypertensive heart disease with congestive cardiac failure
+168651000006113	"Rheumatic valvulitis, chronic NOS"
+2535810014	Congenital insufficiency of the pulmonary valve
+14145381000006119	Occlusion of circumflex branch of left coronary artery
+3512176011	Embolus of left middle cerebral artery
+4392221000006118	Peripheral angiopathy due to diabetes mellitus
+271100019	Prosthetic replacement of two coronary arteries
+238581000006112	Percutaneous transluminal coronary thrombolytic using streptokinase
+595691000006118	Anomalous origin of coronary artery from aorta
+4776031000006115	Ischaemic heart disease - angina
+483988011	Bulbar haemorrhage
+5050341000006115	Insertion of carotid artery stent
+23643015	Preductal coarctation of aorta
+377498018	Dextraposition of aorta in Fallot's tetralogy
+60777016	Transposition of pulmonary veins
+217551000006112	Postcardiotomy syndrome - post-operative
+789941000006117	Hypertensive heart and renal disease with both (congestive) heart failure and renal failure
+123842010	Kommerell's diverticulum
+884131000006114	Hypertensive renal + heart dis
+299758019	Stenocardia
+300867015	[X]Other specified rheumatic heart diseases
+1229885017	Microinfarction of heart
+106259013	Overriding aorta
+6633851000006110	PVD-peripheral vascular disease
+5040171000006112	CABG x 2 - Coronary artery bypass grafts x 2
+3886751000006118	"Angina, class III"
+12223111000006115	Intracerebral hemorrhage
+271086012	Other autograft replacement of coronary artery NOS
+173601000006111	Replace aneurysm pop art by pop/pop a anast c vein graft NEC
+5049821000006113	ABF - Aortobifemoral graft
+313293011	Pentalogy of Fallot
+2832651000006111	Subcortical haemorrhage
+3507370011	Spontaneous haemorrhage of cerebral hemisphere
+11998421000006119	NYHA (New York Heart Association) Classification class
+5040231000006115	Coronary artery bypass grafts x 5
+13941141000006111	Acute ST segment elevation myocardial infarction due to mid left anterior descending coronary artery occlusion
+14492571000006113	Cerebrovascular accident due to occlusion of right anterior cerebral artery
+3511086012	Thrombosis of right vertebral artery
+5011081000006112	TACS - Total anterior cerebral circulation stroke
+3777981000006119	Posterior inferior cerebellar artery syndrome
+267311000006118	Occlusion and stenosis of multiple and bilateral cerebral arteries
+300944018	[X]Other specified cerebrovascular diseases
+173501000006110	Replace aneurysm fem art by fem/pop a anast c vein graft NEC
+2673881000006115	Congenital atresia of pulmonary artery
+313387018	Obstructive heart anomaly NEC
+11920121000006117	Transient cerebral ischemia
+271444012	Other specified other bypass of bifurcation of aorta
+818401000006115	Heart and cardiac apex malposition
+4824471000006116	Atrial septal defect within oval fossa
+5777016	Uhl's disease
+5294511000006117	Coronary graft stenosis
+2515471000006117	Septal infarction by electrocardiogram
+271167019	Other specified replacement of coronary artery
+3452181000006112	Acute myocardial infarction of lateral wall
+135999014	Cor biloculare
+300345010	Multiple and bilateral precerebral artery syndromes
+315691018	[X]Other congenital malformations of great veins
+3863421000006112	Corrected transposition of great vessels
+313320018	Patent ostium secundum
+324975010	Heart-lung transplant failure and rejection
+5333731000006118	Congenital coronary artery calcification
+5967911000006119	Trash foot
+5647291000006110	Ischaemic myocardial dysfunction
+439931000006111	Absent septum between aorta and pulmonary artery
+315680013	[X]Other congenital malformations of cardiac septa
+313460016	Anomalous origin of the aortic arch
+2616351000006116	Aortic coarctation
+7508021000006119	CABG (coronary artery bypass graft) operation planned
+3512178012	Embolus of right middle cerebral artery
+3778021000006116	LMS - Lateral medullary syndrome
+5050371000006111	Insertion common iliac artery stent
+639471000006115	Emerg bypass iliac art by iliac/femoral art anastomosis NEC
+173511000006113	Replace aneurysm fem art by fem/pop art anastom c prosth NEC
+324974014	Heart transplant failure and rejection
+313374012	Congenital aortic valve insufficiency NOS
+3499001000006116	"Angina, class I"
+13944861000006118	Peripheral artery disease
+5011501000006111	Anterior circulation transient ischemic attack
+238621000006112	Percutaneous transluminal thrombolysis of femoral graft using streptokinase
+6019221000006118	Angioplasty of anterior tibial artery
+313397010	Congenital stricture of coronary artery
+299853015	Other chronic pulmonary heart disease NOS
+4824831000006117	Parachute malformation of mitral valve
+6043771000006118	Non-Q wave myocardial infarction
+313282014	Double outlet right ventricle NOS
+5011101000006116	PACI - Partial anterior cerebral circulation infarction
+14493231000006118	Cerebrovascular accident due to embolism of bilateral middle cerebral arteries
+478111000006114	Allotransplantation of heart and lung
+247141000006114	Overriding aorta
+232881000006113	Percutaneous transluminal embolectomy of bifurcation of aorta
+639491000006119	Emerg bypass iliac artery by femoral/femoral art anast NEC
+639561000006111	Emerg bypass pop art by pop/tib art anast c vein graft NEC
+377306010	Interauricular septal defect
+14802151000006119	Cerebrovascular accident with intracranial haemorrhage
+238601000006119	Percut translum inject therap subst to coronary artery NEC
+14752451000006117	Ventricular thrombus following acute myocardial infarction
+3706511000006111	Anomalous origin of coronary artery from pulmonary trunk
+7093091000006111	Recent myocardial infarction
+14194611000006113	Acute cerebrovascular accident of basal ganglia
+426231000006114	[X]Sequelae of other nontraumatic intracranial haemorrhage
+300942019	[X]Occlusion and stenosis of other precerebral arteries
+3522701000006112	CVD - Cerebrovascular disease
+126301000006113	Stenosis of precerebral artery
+530801000006114	Bypass popliteal artery by pop/peron art anast c prosth NEC
+2980331000006110	Coronary atherectomy by laser
+271099010	Prosthetic replacement of one coronary artery
+892891000006111	Bulbus/septum heart anomalies
+407821000006118	[X]Other cong malformatn of cardiac chambers & connections
+406233012	Dextrotransposition of aorta
+5040281000006119	Percutaneous endarterectomy of coronary artery
+639371000006111	Emergency bypass of bifurcation of aorta by anastomosis of aorta to femoral artery
+4824431000006119	Ventricular septal defect between left ventricle and right atrium
+313423015	Congenital anomaly of myocardium
+377798017	Congenital absence of pericardium
+913931000006116	Type 1 diabetes mellitus with peripheral angiopathy
+2845481000006110	Removal of thrombus from intracranial artery
+313509019	"Anomaly of great veins, unspecified"
+2585431000006117	Chronic left-sided congestive heart failure
+3610161000006113	PAPVD - Partial anomalous pulmonary venous drainage
+4776051000006110	Single vessel coronary artery disease
+8011041000006111	Acute myocardial infarction due to right coronary artery occlusion
+13935211000006117	Acute myocardial infarction of inferolateral wall with posterior extension
+3508962013	Stroke due to thrombus of right middle cerebral artery
+5011171000006110	LACI - Lacunar infarction
+5048491000006119	SFA - Balloon angioplasty of superficial femoral artery
+639551000006114	Emerg bypass pop art by pop/pop art anast c vein graft NEC
+313424014	Congenital aneurysm of heart
+3745741000006117	Acute myocardial infarction of inferoposterior wall
+377218015	Transposition of arterial trunk NEC
+5935321000006111	Acute Q wave myocardial infarction
+14130071000006111	RCA (right coronary artery) stenosis
+616081000006113	Diabetes mellitus insulin-glucose infusion in acute myocardial infarction
+5011431000006119	Lacunar haemorrhage
+300970017	[X]Peripheral angiopathy in diseases classified elsewhere
+313513014	Subdiaphragmatic total anomalous pulmonary venous return
+4193641000006111	Nonparalytic stroke
+639581000006118	Emerg bypass popliteal art by pop/pop art anast c prosth NEC
+212071000006114	Postoperative transmural myocardial infarction of inferior wall
+7574491000006114	Subsequent NSTEMI (non-ST segment elevation myocardial infarction)
+4824341000006116	TGA - Transposition of great arteries
+3183581000006119	Kartagener syndrome
+3459561000006119	Acute myocardial infarction of apical-lateral wall
+3699921000006110	Acute inferior myocardial infarction
+3508965010	Stroke due to thrombus of left middle cerebral artery
+639591000006115	Emerg bypass popliteal art by pop/tib art anast c prosth NEC
+12276271000006112	Progressive angina
+109700019	Benign hypertensive heart AND renal disease
+299675015	Hypertensive heart and renal disease NOS
+4042771000006116	Muscular ventricular septal defect
+4194101000006115	TAPVD - Total anomalous pulmonary venous drainage
+14742011000006111	Acute anterior non-ST segment elevation myocardial infarction
+5327821000006115	Double inlet left ventricle
+15020811000006110	Stenosis of mid portion of anterior descending branch of left coronary artery
+9875951000006117	Cerebrovascular accident due to right carotid artery stenosis
+5011551000006110	Posterior circulation transient ischaemic attack
+3322941000006110	Femoral-popliteal artery bypass graft with vein
+8048061000006111	Chronic combined systolic and diastolic heart failure
+400812015	Other great vein anomalies
+377194014	Cor triloculare biventriculare
+313427019	Congenital epicardial cyst
+14071701000006118	Situs inversus with laevocardia
+5331991000006118	Pulmonary atresia with ventricular septal defect
+315690017	[X]Other congenital malformations of great arteries
+7360241000006116	Double outlet right ventricle with subpulmonary ventricular septal defect
+13655201000006115	Mitral valve posterior leaflet prolapse
+3509799010	Cerebrovascular accident due to occlusion of left posterior cerebral artery
+14492751000006112	Thalamic stroke
+14492861000006116	Cerebrovascular accident due to thrombosis of left posterior cerebral artery
+13717171000006112	Cerebrovascular accident due to stenosis of bilateral carotid arteries
+4317901000006119	Internal mammary-coronary artery bypass graft
+271112015	Other specified revision of bypass for coronary artery
+14742661000006115	Left ventricular failure with normal ejection fraction due to valvular heart disease
+313525012	Absence of superior vena cava
+212061000006119	Postoperative transmural myocardial infarction of anterior wall
+884211000006114	Other pulmonary heart disease
+5331461000006116	LVOTO - Left ventricular outflow tract obstruction
+299654011	Benign hypertensive heart disease NOS
+315682017	[X]Other congenital malformations of tricuspid valve
+15020781000006113	Stenosis of proximal portion of anterior descending branch of left coronary artery
+299813018	Subsequent myocardial infarction of other sites
+7572341000006117	Acute inferior ST segment elevation myocardial infarction
+14457701000006115	Left posterior cerebral artery thrombosis
+3505651014	Occlusion of left posterior cerebral artery
+14194211000006110	Acute cerebrovascular accident due to occlusion of left middle cerebral artery
+7573191000006115	Heart failure with reduced ejection fraction due to myocarditis
+1726581000006116	Central post-stroke pain
+2841141000006111	SAH - Subarachnoid haemorrhage
+271489013	Revision of prosthesis of bifurcation of aorta
+377727015	Postductal aortic stenosis
+377170014	Congenital insufficiency of heart valve NEC
+889831000006115	Acute/subacute carditis
+3024781000006112	"Past myocardial infarction diagnosed on ECG AND/OR other special investigation, but currently presenting no symptoms"
+3387271000006115	Congenital hypoplasia of pulmonary artery
+3524871000006115	Congenital atresia of tricuspid valve
+408041000006117	[X]Other congenital malformations of aortic & mitral valves
+3711951000006112	Diverticulum of Kommerell
+8041051000006118	History of placement of stent in coronary artery bypass graft
+3505653012	Occlusion of right posterior cerebral artery
+5048481000006117	Balloon angioplasty of the superficial femoral artery
+300882013	[X]Subsequent myocardial infarction of unspecified site
+884191000006113	Chronic pulmonary heart dis.
+4019101000006113	Congenital malposition of subclavian artery
+574911000006110	Common truncus
+5329511000006116	Atrioventricular septal defect: atrial and ventricular components
+377722014	Preductal aortic stenosis
+5526281000006117	Congenital abnormality of thoracic aorta and pulmonary arteries
+595701000006118	Coronary artery from pulmonary trunk
+1235697018	Fused commissure of the mitral valve
+15024921000006119	Stenosis of ostium of left main coronary artery
+14790901000006117	Malignant middle cerebral artery syndrome
+9875961000006115	Cerebrovascular accident due to left carotid artery stenosis
+14492741000006110	Stroke of thalamus
+5011061000006119	TACI - Total anterior cerebral circulation infarction
+84961000006116	Type II diabetes mellitus with peripheral angiopathy
+3441831000006111	Progressing stroke
+8031281000006118	Cerebral infarction due to stenosis of carotid artery
+5048311000006119	Angioplasty of internal iliac artery
+5048771000006110	Endarterectomy of internal carotid artery
+5050411000006112	Insertion of superficial femoral artery stent
+410970013	Other replacement of aneurysmal common femoral artery
+2717201000006115	Congenital anomaly of aortic valve
+4776081000006119	Double vessel coronary artery disease
+313323016	Lutembacher's syndrome
+585311000006117	Congenital stenosis of ascending aorta
+15055891000006113	Anterior myocardial ischaemia
+3536601000006115	Coronary artery occluded
+3576371000006117	Postmyocardial infarction syndrome
+4014091000006115	Congenital dilatation of pulmonary artery
+4663791000006113	Allotransplant of heart and lung
+4663821000006116	Heterotopic allotransplant of heart
+14194191000006114	Acute cerebrovascular accident due to stenosis of left carotid artery
+3510963013	Lacunar ataxic hemiparesis of left dominant side
+14194641000006112	Acute cerebrovascular accident of brainstem
+5049971000006115	Femorofemoral crossover bypass graft
+6583131000006110	Percutaneous rotational coronary endarterectomy
+3234161000006110	Congenital superior vena cava stenosis
+313378010	Congenital mitral stenosis NOS
+377169013	Fusion of tricuspid valve cusps NEC
+28816013	Aorticopulmonary septal defect
+5331211000006115	RVOTO - Right ventricular outflow tract obstruction
+313278012	"Double outlet right ventricle, unspecified"
+3902361000006111	Pulmonary artery absent
+5056501000006113	Post-infarction ventricular septal defect
+3510961010	Lacunar ataxic hemiparesis of right dominant side
+5912811000006111	Infarction of visual cortex
+6019231000006115	Angioplasty of posterior tibial artery
+9843981000006111	Acute ST segment elevation myocardial infarction of lateral wall
+6043761000006113	Refractory heart failure
+7084801000006112	Mixed myocardial ischaemia and infarction
+5329481000006112	AVSD - Atrioventricular septal defect
+5331511000006118	Restrictive ventricular septal defect
+6360421000006114	Recurrent angina after coronary stent placement
+7119761000006112	Chronic left ventricular systolic dysfunction
+2571561000006118	Pre-infarction syndrome
+5011231000006118	Pure sensorimotor lacunar infarction
+3508958019	Cerebrovascular accident due to thrombus of right carotid artery
+14489491000006119	Cerebrovascular accident due to thrombosis of right posterior cerebral artery
+14194661000006111	Acute cerebrovascular accident due to stenosis of right carotid artery
+13919691000006119	Ulcer of ankle due to atherosclerosis of artery of lower limb
+36861000006113	Other autograft replacement of coronary artery OS
+1548251000006110	Bypass of carotid artery by anastomosis of superficial temporal artery to middle cerebral artery
+589721000006114	Connection of mammary artery to coronary artery OS
+639381000006114	Emergency bypass of bifurcation of aorta by anastomosis of aorta to iliac artery
+3525968019	Aortocoronary artery bypass of one coronary artery with saphenous vein graft
+25281016	Abdominal heart
+5295591000006111	Intermittent second degree atrioventricular block
+5331501000006116	Multiple ventricular septal defects
+2981781000006117	Congenital mitral regurgitation
+15056041000006119	Inferior myocardial ischaemia
+300023016	Chronic cardiac valvulitis
+7046981000006110	Chronic atrial flutter
+3863451000006115	Discordant ventriculoarterial connection with discordant atrioventricular connection
+13941091000006115	Acute ST segment elevation myocardial infarction due to proximal left anterior descending coronary artery occlusion
+4005301000006110	Biventricular failure
+313388011	Obstructive heart anomaly NEC NOS
+270767017	Other specified transplantation of heart and lung
+507003013	Pulmonary artery agenesis
+158601000006116	Rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction
+15025581000006113	Stenosis of ostium of anterior descending branch of left coronary artery
+3507359016	Spontaneous haemorrhage of brain stem
+13967201000006117	Occlusion of branch of basilar artery
+7064691000006118	Transient cerebral ischaemia due to atrial fibrillation
+5040151000006119	CABG x 1 - Coronary artery bypass graft x 1
+5040241000006113	CABG x 5 - Coronary artery bypass grafts x 5
+5048611000006114	Angioplasty of crural artery
+639401000006114	Emerg bypass fem art by fem/peron a anast c vein graft NEC
+641971000006114	Endocardial cushion defects NOS
+9843991000006114	Acute ST segment elevation myocardial infarction of anteroseptal wall
+9844051000006118	Acute ST segment elevation myocardial infarction due to right coronary artery occlusion
+5333301000006113	Major aortopulmonary collateral artery
+3022121000006117	Heart transplant
+3378551000006118	Congenital aneurysm of sinus of Valsalva
+7507301000006110	Acute exacerbation of chronic congestive heart failure
+29950011	Persistent ostium primum
+40341000006116	Ostium primum type interauricular septal defect
+313279016	Dextratransposition of aorta
+2540071000006110	Chiari's network
+2918441000006112	Transposition of the great arteries
+400803017	Pseudotruncus arteriosus
+4009601000006119	Chronic degenerative aortic valve disease
+5011331000006114	Anterior cerebral circulation haemorrhagic infarction
+5011541000006113	Posterior circulation transient ischemic attack
+865111000006116	Indirect heart revascularisat.
+1548241000006113	High-flow interposition extracranial to intracranial bypass from external carotid artery to middle cerebral artery
+349677011	Other bypass of iliac artery by anastomosis
+6851841000006118	Emergency CABG
+271604012	Bypass of vertebral artery
+4317911000006116	"Coronary artery bypass graft, anastomosis of artery of thorax to coronary artery"
+2762941000006113	Endarterectomy of femoral artery
+5049801000006115	ABG - Aortobifemoral graft
+5050421000006116	Insertion of popliteal artery stent
+17311000006112	Other replacement aneurysmal femoral artery by anastomosis
+12009341000006119	Percutaneous transluminal angioplasty of coronary artery using drug eluting balloon catheter
+14752081000006119	Right ventricular failure due to valvular heart disease
+270766014	Revision of transplantation of heart and lung
+5056431000006116	Old lateral myocardial infarction
+5331951000006112	Pulmonary valve dysplasia
+3551171000006114	Acute myocardial infarction of high lateral wall
+299583017	Chronic rheumatic pericarditis NOS
+4194021000006112	Right aortic arch
+313418015	Hypoplasia of cardiac vein
+752431000006116	Laevocardia
+5329471000006114	Atrioventricular septal defect
+483059013	Anomalous atrial bands
+3468611000006118	Anomalous pulmonary venous drainage
+3552501000006119	Hypertensive cardiopathy
+9353781000006114	Coronary arteriosclerosis after percutaneous coronary angioplasty
+14492211000006118	Cerebrovascular accident due to occlusion of bilateral middle cerebral arteries
+5011261000006110	Multi-infarct state
+3508952018	Cerebrovascular accident due to thrombus of left carotid artery
+988951000006117	Transient Ischaemic Attacks
+2676641000006116	Percutaneous angioplasty of coronary artery
+271129017	Connection of other thoracic artery to coronary artery
+5048501000006110	Percutaneous balloon angioplasty of superior femoral artery
+3326601000006116	Iliofemoral shunt
+270776012	Revision of transplantation of heart NEC
+7571611000006117	Acute ST segment elevation myocardial infarction of anterior wall involving right ventricle
+4053821000006115	Sinus venosus atrial septal defect
+212091000006110	Postoperative transmural myocardial infarction unspec site
+225671000006116	Piggyback transplantation of heart
+313428012	Hemicardia
+5329461000006119	Atrioventricular septal defect and common atrioventricular junction
+5331161000006112	Arrhythmogenic right ventricular cardiomyopathy
+3234311000006110	Single ventricle
+13947581000006115	Occlusion of diagonal branch of anterior descending branch of left coronary artery
+6946631000006113	Obliterative coronary artery disease
+13961321000006113	Occlusion of proximal portion of right coronary artery
+2622651000006119	Pontine hemorrhage
+14194741000006118	Acute cerebrovascular accident due to occlusion of right cerebellar artery
+2726591000006119	Anterior choroidal artery syndrome
+3509792018	Cerebrovascular accident due to occlusion of left carotid artery
+7855711000006113	Stroke co-occurrent with migraine
+14861611000006117	Ischaemic foot with rest pain
+15059741000006114	Ischaemic ulcer of toe of right foot due to atherosclerotic disease
+173541000006112	Replace aneurysm fem artery by fem/fem art anastomosis NEC
+3326631000006112	Ilio-femoral artery bypass
+4214831000006118	Femoropopliteal bypass
+5050071000006113	Femoro-distal bypass
+4824801000006113	Ebstein's malformation of tricuspid valve
+313514015	Supradiaphragmatic total anomalous pulmonary venous return
+2855341000006114	MI - Myocardial infarction
+5333141000006112	Thoracic aortic coarctation
+968201000006114	"Mental retardation, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth"
+3244761000006113	Hypertensive heart failure
+229861000006114	Persistent truncus arteriosus
+7572221000006117	Subsequent ST segment elevation myocardial infarction of inferior wall
+7966931000006114	Angina associated with type 2 diabetes mellitus
+13961461000006113	Acute ST segment elevation myocardial infarction due to occlusion of posterior lateral branch of right coronary artery
+4013611000006117	Congenital atresia of inferior vena cava
+400804011	Fusion of heart valve cusps NEC
+6360401000006116	Recurrent angina after percutaneous transluminal coronary angioplasty
+3791981000006115	Congenital anomaly of aortic arch
+3826471000006110	Congenital anomaly of inferior vena cava
+13941211000006118	Acute ST segment elevation myocardial infarction due to distal left anterior descending coronary artery occlusion
+15013281000006117	Stenosis of proximal portion of right coronary artery
+7848521000006117	Pulmonary embolism as current complication following acute myocardial infarction
+13961331000006111	Occlusion of distal portion of right coronary artery
+13961361000006119	Occlusion of mid portion of right coronary artery
+15013311000006115	Stenosis of mid portion of right coronary artery
+8087551000006113	History of acute ST segment elevation myocardial infarction
+3526080018	Mural thrombus of right ventricle following acute myocardial infarction
+14457721000006113	Right posterior cerebral artery thrombosis
+14492321000006119	Cerebrovascular accident due to embolism of left anterior cerebral artery
+3636133016	Cerebrovascular accident due to occlusion of right middle cerebral artery by embolus
+14194491000006118	Acute cerebrovascular accident due to occlusion of right carotid artery
+14493261000006110	Cerebrovascular accident due to thrombosis of left cerebellar artery
+5058081000006113	Lower limb ischemia
+426481000006114	[X]Sequelae/other + unspecified cerebrovascular diseases
+300310019	Multiple and bilateral precerebral arterial occlusion
+407291000006117	[X]Other cerebrovascular disorders in diseases CE
+2676621000006111	Percutaneous transluminal coronary balloon angioplasty
+2771011000006114	Aortocoronary artery bypass graft with vein graft
+5014421000006115	Percutaneous thrombolysis of intracranial artery
+3588611000006113	CEA - Carotid endarterectomy
+4214841000006111	AK - Above knee femoral popliteal bypass graft
+5051671000006111	Revascularisation of lower limb
+6510211000006118	Axillary-femoral arterial bypass
+6714281000006116	Femoro-distal popliteal artery bypass
+313411014	Heart or cardiac apex malposition NOS
+313530011	Other great vein anomaly NOS
+5056311000006117	Acute Q wave infarction - inferior
+5329231000006112	Mitral valve dysplasia
+5331661000006119	Muscular ventricular septal defect in apical trabecular septum
+5331971000006119	Pulmonary atresia with intact ventricular septum
+2478726018	Atresia of cardiac vein
+3506861000006112	Common arterial trunk (truncus arteriosus)
+3800291000006115	COR - Chronic cor pulmonale
+3842391000006115	Ischaemic contracture of left ventricle syndrome
+14145391000006116	Acute ST segment elevation myocardial infarction due to occlusion of circumflex branch of left coronary artery
+4194041000006117	Congenital anomaly of pulmonary veins
+4775931000006111	Aborted myocardial infarction
+4776001000006111	Anginal syndrome
+5044001000006114	Orthotopic allotransplant of heart
+494260016	Impending infarction
+5331691000006110	Doubly committed subarterial ventricular septal defect
+377638013	Tubular hypoplasia of aorta
+6360441000006119	Recurrent angina after coronary artery bypass graft
+6969941000006114	Coronary artery stent thrombosis
+7298951000006115	Arteriosclerosis of coronary artery bypass graft of transplanted heart
+8228121000006110	Fenestrated atrial septal defect within oval fossa
+3711941000006110	Aortic diverticulum
+14132951000006116	MINOCA - myocardial infarction with non-obstructive coronary artery
+7574041000006111	Mitral valve regurgitation due to acute myocardial infarction
+8032161000006112	Coronary arteriosclerosis in patient with history of previous myocardial infarction
+14194831000006115	History of type 2 myocardial infarction
+4777861000006119	Intracerebral haemorrhage with intraventricular haemorrhage
+6973241000006110	New York Heart Classification finding
+14014281000006112	Cerebrovascular accident due to stenosis of bilateral vertebral arteries
+6837051000006119	Basal ganglion stroke
+14457741000006118	Left cerebellar artery thrombosis
+3636136012	Cerebrovascular accident due to occlusion of left middle cerebral artery by embolus
+3512174014	Embolus of right posterior cerebral artery
+6021741000006113	Critical ischemia of foot
+4540591000006113	History of transient ischemic attack
+5048411000006112	Angioplasty of common femoral artery
+6019781000006111	Femoro-anterior tibial bypass graft
+3139031000006115	Double internal mammary-coronary artery bypass
+13961541000006110	Coronary artery bypass graft using free LIMA (left internal mammary artery) graft
+271103017	Other specified prosthetic replacement of coronary artery
+5048921000006111	CFA - Endarterectomy of the common femoral artery
+639411000006112	Emerg bypass femoral art by fem/peron art anast c prosth NEC
+410969012	Other replacement of aneurysmal superficial femoral artery
+9843951000006115	Acute ST segment elevation myocardial infarction of posterolateral wall
+2867731000006118	Congenital atresia of mitral valve
+5056441000006114	Old posterior myocardial infarction
+5614381000006119	Post-pericardiotomy syndrome
+3182531000006110	Congestive heart disease
+3725681000006119	Congenital anomaly of mitral valve
+3784911000006111	Acute myocardial infarction of septum
+13945981000006117	Acute ST segment elevation myocardial infarction due to occlusion of septal branch of anterior descending branch of left coronary artery
+13961451000006111	Acute STEMI (ST elevation myocardial infarction) due to PDA (posterior descending artery) branch of RCA (right coronary artery) occlusion
+5332341000006117	Pulmonary atresia with absent pulmonary artery
+13945211000006116	Acute ST segment elevation myocardial infarction due to occlusion of anterior descending branch of left coronary artery
+3903241000006114	TOF - Tetralogy of Fallot
+15013531000006115	Stenosis of ostium of right coronary artery
+159001000006119	Rupture of papillary muscle as current complication following acute myocardial infarction
+4777811000006117	Basal ganglia hemorrhage
+14457761000006119	Right cerebellar artery thrombosis
+14194941000006115	Acute cerebrovascular accident due to embolism of right middle cerebral artery
+14457851000006110	Cerebral venous sinus thrombosis in pregnancy
+14492231000006112	Cerebrovascular accident due to occlusion of basilar artery
+14194971000006111	Acute cerebrovascular accident due to embolism of left middle cerebral artery
+5898341000006114	Ischemic foot
+84591000006119	Type 2 diabetes mellitus with peripheral angiopathy
+411416011	Stroke in the puerperium
+271132019	Single anastomosis of thoracic artery to coronary artery NEC
+173421000006116	Replace aneurys pop art by pop/peron a anast c vein graf NEC
+6927491000006113	Off-pump coronary artery bypass
+7369201000006110	Placement of stent in cardiac conduit
+173521000006117	Replace aneurysm fem art by fem/tib a anast c vein graft NEC
+12009351000006117	Percutaneous transluminal coronary angioplasty using drug eluting balloon catheter
+4824531000006115	Fossa ovalis defect
+315641017	Acardia
+5329691000006113	Abnormality of common atrioventricular valve in atrioventricular septal defect
+2981761000006110	Congenital insufficiency of mitral valve
+3182561000006118	CHF - Congestive heart failure
+9771010	Congenital absence of coronary artery
+3506871000006117	Common truncus arteriosus
+3641311000006110	Congenital anomaly of superior vena cava
+3641321000006119	SVC - Superior vena cava abnormality
+14428131000006112	Mitral valve regurgitation due to acute myocardial infarction
+2709711000006116	CHD - Congenital heart disease
+12125971000006114	Unstable angina co-occurrent and due to arteriosclerosis of coronary artery bypass graft
+4824871000006119	Subvalvar stenosis
+5056471000006118	Accelerated coronary artery disease in transplanted heart
+5330891000006115	Congenital abnormality of ventricles and ventricular septum
+2943361000006119	Right sided heart
+7316011000006113	Eisenmenger's syndrome
+7519871000006119	"Ohdo syndrome, Say-Barber-Biesecker-Young-Simpson variant"
+5647311000006114	Stunned myocardium
+12223131000006114	ICH - intracerebral hemorrhage
+3509817019	Left hemispheric cerebellar artery embolism with stroke
+3512170017	Embolus of left posterior cerebral artery
+14492821000006110	Cerebrovascular accident due to embolism of right anterior cerebral artery
+9875641000006111	Cerebrovascular accident due to right carotid artery occlusion
+13718601000006110	History of embolic cerebrovascular accident
+14194721000006113	Acute cerebrovascular accident due to thrombosis of right middle cerebral artery
+15059761000006113	Ischaemic ulcer of left heel due to atherosclerotic disease
+8195431000006118	Stroke/cerebrovascular accident 6 month review
+142431000006114	Single implantation thoracic artery into coronary artery NEC
+628031000006115	Double implant thoracic arteries into coronary arteries NEC
+6019801000006110	Femoropopliteal prosthetic bypass graft
+6714501000006110	Aorto-femoral arterial bypass
+13961551000006112	Coronary artery bypass graft using free left internal mammary artery graft
+4214801000006114	Femoral-popliteal artery vascular bypass
+641731000006114	Endarterectomy of vertebral artery and patch repair of vertebral artery
+5048281000006116	Percutaneous balloon angioplasty of common iliac artery
+5048441000006111	Percutaneous balloon angioplasty of common femoral artery
+6714251000006112	Femoro-tibio-peroneal artery bypass
+7353151000006114	Bypass of popliteal artery by anastomosis of popliteal artery to popliteal artery using vein graft
+300881018	[X]Subsequent myocardial infarction of other sites
+213091000006115	"Pre-existing hypertensive heart disease complicating pregnancy, childbirth and the puerperium"
+4824441000006112	Gerbode defect
+313475012	Aplasia of aorta
+5095461000006114	"Prune belly syndrome with pulmonic stenosis, mental retardation and deafness"
+5332331000006110	Pulmonary atresia with confluent pulmonary arteries
+377723016	Preductal interruption of aorta
+5333091000006116	Juxtaductal aortic coarctation
+5333311000006111	MAPCA - Major aortopulmonary collateral artery
+15056021000006114	Apical myocardial ischaemia
+14509111000006110	Dilated cardiomyopathy of ischaemic origin
+7278491000006111	Atherosclerosis of coronary artery
+3513101000006111	Congenital inferior vena cava stenosis
+7703511000006110	Subacute ischaemic heart disease
+313375013	"Congenital mitral stenosis, unspecified"
+3852711000006112	Congenital insufficiency of tricuspid valve
+14145371000006117	Acute myocardial infarction due to occlusion of circumflex branch of left coronary artery
+14742711000006114	Left ventricular failure with normal ejection fraction due to coronary artery disease
+14179491000006111	Unstable angina due to arteriosclerosis of coronary artery bypass graft of transplanted heart
+3013481000006111	Cardiovascular renal disease
+6360371000006119	Significant coronary bypass graft disease
+13945201000006119	Occlusion of left anterior descending coronary artery
+15025521000006114	Stenosis of distal segment of left coronary artery main stem
+3191111000006116	Congenital coronary artery sclerosis
+5011421000006117	Thalamic hemorrhage
+14492701000006113	Cerebrovascular accident due to thrombosis of left vertebral artery
+3636969013	Occlusion of right middle cerebral artery by embolus
+14492871000006111	Stroke due to thrombosis of left posterior cerebral artery
+14452831000006118	Bilateral embolism of middle cerebral arteries
+14492191000006119	Cerebrovascular accident due to occlusion of left anterior cerebral artery
+5011251000006113	Dysarthria-clumsy hand syndrome
+7295961000006113	Superior cerebellar artery syndrome
+14492471000006114	Cerebrovascular accident due to thrombosis of right cerebellar artery
+4270361000006116	Paralytic stroke
+173631000006115	Replace aneurysm pop art by pop/tib art anast c prosth NEC
+5050381000006114	CIA - Insertion of stent into common iliac artery
+6380081000006117	Angioplasty of artery of lower extremity
+5048621000006118	Balloon angioplasty of the infrapopliteal artery
+173531000006119	Replace aneurysm fem art by fem/tib art anast c prosth NEC
+4406081000006117	Chronic heart disease
+313440012	Anomalous bands of heart
+313512016	"Unspecified anomaly of the great veins, NOS"
+5331441000006115	LVOT - Left ventricular outflow tract abnormality
+15056061000006115	Inferolateral myocardial ischaemia
+12321891000006112	"Intellectual disability, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth"
+6914971000006118	Myocardial infarction in recovery phase
+3175111000006113	Left ventricular-right atrial communication
+3175121000006117	Right sided atrium connecting to left ventricle
+7572861000006110	Acute myocardial infarction of anterior wall involving right ventricle
+7696501000006114	Resting ischaemia
+13935161000006114	Acute myocardial infarction of right ventricle
+3902031000006117	Cardiorenal disease
+13961341000006118	Acute ST segment elevation myocardial infarction due to occlusion of distal portion of right coronary artery
+13961441000006114	Acute ST segment elevation myocardial infarction due to occlusion of posterior descending branch of right coronary artery
+1218860015	Acute papillary muscle infarction
+14752121000006117	Right ventricular failure due to pulmonary disease
+313426011	Cor triloculare
+5327651000006111	Congenital abnormality of cardiac connection
+5330731000006110	True cleft of left atrioventricular valve leaflet
+5517361000006114	Anomalous communication of coronary artery
+14057221000006111	Rupture of ventricle due to acute myocardial infarction
+6847761000006118	Chronic ischemic heart disease
+7316021000006117	Eisenmenger syndrome
+2619021000006117	DORV - Double outlet right ventricle
+8030421000006114	Hypertensive heart AND chronic kidney disease stage 4
+15013351000006119	Stenosis of distal portion of right coronary artery
+3655161000006110	Pericarditis secondary to acute myocardial infarction
+14194821000006118	History of myocardial infarction due to demand ischaemia
+15048621000006117	Haemorrhagic cerebral infarction due to hypertension
+5582321000006119	Foville syndrome
+3636143018	Cerebrovascular accident due to occlusion of left cerebellar artery by embolus
+14492841000006115	Cerebrovascular accident due to occlusion of right posterior communicating artery
+14457901000006117	Cerebral venous sinus thrombosis in puerperium
+3508956015	Stroke due to basilar artery thrombus
+14194571000006115	Acute cerebrovascular accident due to occlusion of left carotid artery
+13966821000006114	Occlusion of distal basilar artery
+6632271000006113	Peripheral artery occlusive disease
+13944851000006115	Peripheral arterial vascular disease
+15060051000006112	Ischaemic ulcer of right lower leg due to atherosclerotic disease
+5649201000006113	Extension of cerebrovascular accident
+7289131000006116	Recurrent transient cerebral ischemic attack
+4778311000006112	Sequelae of cerebrovascular disease
+2676611000006115	Balloon angioplasty of coronary artery
+14453321000006115	Coronary artery bypass grafting using free right internal thoracic artery graft from left internal thoracic artery to intermediate artery
+271135017	Connection of other thoracic artery to coronary artery NOS
+5040101000006118	CBG - Coronary bypass graft
+627951000006112	Double anastom thoracic arteries to coronary arteries NEC
+5040251000006110	Coronary artery bypass grafts greater than 5
+5040331000006111	Percutaneous high speed rotational coronary atherectomy
+5048931000006114	Endarterectomy of superficial femoral artery
+6713601000006114	Angioplasty of tibio-peroneal artery
+639501000006110	Emerg bypass iliac artery by iliac/iliac art anastomosis NEC
+7700501000006119	Percutaneous transluminal balloon angioplasty with insertion of stent into iliac artery
+3688071000006119	Embolectomy of lower limb artery
+3821811000006110	Heart revascularisation
+6713381000006112	Endarterectomy and angioplasty of common femoral artery
+6715001000006118	Femoro-peroneal artery bypass
+6932321000006116	Minimally invasive direct coronary artery bypass
+313331014	Other specified endocardial cushion defects
+12126011000006114	Congenital anomaly of cardiac chamber
+4824811000006111	Ebstein anomaly of tricuspid valve
+5327781000006114	Double inlet ventricle
+5328981000006112	Congenital abnormality of atrioventricular valves in atrioventricular septal defect
+5332591000006117	Anomalous origin of left pulmonary artery from right pulmonary artery
+5333761000006110	Right dominant coronary system
+5887641000006118	Angina of effort
+7572301000006119	Acute myocardial infarction during procedure
+7572881000006117	Acute ST segment elevation myocardial infarction of inferior wall involving right ventricle
+7806081000006118	Cardiomyopathy and renal anomaly syndrome
+14194701000006115	Myocardial infarction due to atherothrombotic coronary artery disease
+3726161000006114	Anomalous origin of coronary artery
+3841271000006117	Congenital stenosis of mitral valve
+13961431000006116	Acute STEMI (ST elevation myocardial infarction) due to AM (acute marginal) branch of RCA (right coronary artery) occlusion
+4014111000006112	Pulmonary artery dilatation
+8030431000006112	Hypertensive heart AND chronic kidney disease stage 3
+4164051000006118	Supracristal ventricular septal defect
+14742751000006110	Left ventricular failure with normal ejection fraction due to cardiomyopathy
+9844071000006111	Acute ST segment elevation myocardial infarction of septum
+4776021000006118	Ischemic heart disease - angina
+4910451000006118	IAA - Interrupted aortic arch
+5328141000006115	Bilateral superior vena cava
+5330901000006116	Tetralogy of Fallot with pulmonary stenosis
+5331171000006117	Right ventricular outflow tract abnormality
+5332911000006117	Vascular ring with right aortic arch
+5333531000006111	Anomalous origin of coronary artery from left pulmonary artery
+5647321000006118	Hibernating myocardium
+2544031000006117	Uhl's disease
+63468011	Persistent left posterior cardinal vein
+7345791000006116	Restrictive interatrial communication with obligatory shunt
+3458791000006114	Anginal chest pain at rest
+7572251000006114	Subsequent ST segment elevation myocardial infarction of anterior wall
+7572281000006118	Subsequent ST segment elevation myocardial infarction
+7789771000006114	Non-obstructive atherosclerosis of coronary artery
+13941161000006110	Acute STEMI (ST elevation myocardial infarction) due to mid LAD (left anterior descending) coronary artery occlusion
+14136901000006119	Bicuspid aortic valve-associated aortopathy
+14151151000006111	Heart failure due to thyrotoxicosis
+7106991000006111	Coronary arteriosclerosis of coronary artery bypass graft
+13945971000006115	Occlusion of septal branch of anterior descending branch of left coronary artery
+15013451000006114	Stenosis of distal portion of anterior descending branch of left coronary artery
+15020641000006113	Stenosis of proximal portion of circumflex branch of left coronary artery
+3506623013	Dysphagia due to and following non-traumatic intracerebral haemorrhage
+4056951000006111	Brainstem haemorrhage
+6837061000006117	Basal ganglion infarct
+13905301000006116	Bilateral occlusion of pontine arteries
+14518541000006110	Cerebrovascular accident due to embolism of basilar artery
+14451981000006116	Occlusion of right anterior cerebral artery
+3509781019	Cerebrovascular accident due to occlusion of right cerebellar artery
+5582351000006111	Top of basilar syndrome
+4057031000006117	Brain stem infarct
+14180191000006115	Bilateral intermittent claudication of lower limbs due to atherosclerosis of nonbiological bypass graft
+5583101000006116	Subarachnoid haemorrhage from basilar artery aneurysm
+2841151000006113	SAH - Subarachnoid hemorrhage
+2520541000006112	Intracranial hemorrhage
+14056231000006112	CVG - coronary vein graft
+5040351000006116	Percutaneous thrombolysis of coronary artery
+639541000006112	Emerg bypass pop art by pop/peron art anast c vein graft NEC
+14055221000006116	Coronary artery bypass graft with saphenous vein graft
+6713591000006118	Angioplasty of tibioperoneal artery
+271865013	Emergency bypass of iliac artery by unspecified anastomosis
+7089321000006111	Placement of stent in anterior descending branch of left coronary artery
+7172671000006114	Fluoroscopic angiography of abdominal aorta and iliac artery using contrast with insertion of unilateral aorto-iliac stent graft
+987711000006115	Int.mammary coronary A by-pass
+5040191000006113	Triple coronary bypass
+173401000006114	Replace aneurys fem art by fem/peron a anast c vein graf NEC
+5592701000006112	Percutaneous endarterectomy of common femoral artery
+6020441000006110	Femoroposterior tibial reversed vein bypass graft
+6932331000006118	MIDCAB - Minimally invasive direct coronary artery bypass
+7349021000006118	Bypass of popliteal artery by anastomosis of popliteal artery to popliteal artery using prosthesis
+3322951000006112	Femoral-popliteal in-situ vein bypass
+7493991000006117	Percutaneous transluminal angioplasty of lower limb
+2729631000000115	Acute nontransmural myocardial infarction
+14546511000006116	Postmyocardial infarction pericardial effusion
+313329017	"Endocardial cushion defects, unspecified"
+313332019	Endocardial cushion defects NOS
+2803061000006116	Holt Oram syndrome
+4824501000006111	Atrial septal defect of fossa ovalis
+4824821000006115	Ebsteins anomaly
+313443014	Anomalous bands of heart NOS
+5056661000006110	Familial mitral valve prolapse
+5327741000006115	Discordant atrioventricular connection
+5328461000006112	Isomerism of left atrial appendage
+5328921000006113	Atrioventricular septal defect - isolated atrial component
+5331101000006111	Two chambered right ventricle
+5332551000006111	Anomalous origin of left pulmonary artery from ascending aorta
+377731014	Postductal hypoplasia of aorta
+5333651000006115	Congenital coronary arteriovenous fistula
+2981791000006119	MR - Congenital mitral regurgitation
+3022111000006113	Heart transplantation
+15055871000006112	Old infarct of myocardium of ventricular septum
+15055981000006115	Anterolateral myocardial ischaemia
+8016701000006119	Shone complex
+8016711000006116	Shone syndrome
+6864791000006113	Myocardial ischemia
+7301681000006116	Left superior caval vein (SVC) persisting to coronary sinus
+3427201000006111	AMI - Acute myocardial infarction
+3536591000006111	Coronary artery occlusion
+14194711000006117	Type 1 myocardial infarction
+13961381000006112	Acute STEMI (ST elevation myocardial infarction) due to mid RCA (right coronary artery) occlusion
+3959601000006117	RVH - Right ventricular hypertrophy
+4019121000006115	SCA - Aberrant subclavian artery
+8030451000006117	Hypertensive heart AND chronic kidney disease stage 1
+212081000006112	Postoperative transmural myocardial infarction other sites
+313429016	Supernumerary heart valve cusps NEC
+8004261000006118	Acute myocardial infarction due to left coronary artery occlusion
+4775981000006112	Cardiac angina
+313355016	Congenital fusion of pulmonary valve segment
+4824861000006114	Subvalvular stenosis
+5056271000006117	Acute Q wave infarction - anteroseptal
+5294171000006116	Ischaemic mitral valve dysfunction
+5327831000006117	DILV - Double inlet left ventricle
+5328391000006114	Patent ductus venosus
+5329251000006117	Mitral leaflet dysplasia
+5329321000006119	Double orifice of mitral valve
+5332091000006111	Bicuspid pulmonary valve
+2544081000006116	Right ventricular hypoplasia
+7168651000006111	Acute rejection of cardiac transplant
+7303961000006115	Congenital dilation of ascending aorta
+7306461000006117	Atrioventricular septal defect with additional muscular ventricular septal defect
+7346651000006114	Ventricular septal defect of inlet of right aspect of ventricular septum
+7397441000006116	Anomalous origin of right coronary artery from left coronary artery aortic sinus and anomalous origin of left coronary artery from right coronary artery aortic sinus
+7398211000006115	Single coronary artery dividing into right coronary artery and left coronary artery
+7475341000006115	Anomalous origin of right coronary artery from aortic sinus to right of nonfacing aortic sinus and anomalous origin of left coronary artery from aortic sinus to left of nonfacing aortic sinus
+7572291000006115	Subsequent STEMI (ST elevation myocardial infarction)
+7628841000006119	Recurrent ventricular tachycardia
+7769321000006111	Partial defect of atrioventricular canal
+8227791000006112	Left SVC (superior vena cava) persisting to coronary sinus and right atrium
+12075111000006112	Congenital ventricular septal defect
+3807421000006119	Maladie de Roger
+149796015	Congenital absence of aorta
+15013561000006112	Ostial RCA (right coronary artery) stenosis
+15024951000006111	Ostial LMCA (left main coronary artery) stenosis
+14488861000006119	Supraventricular tachycardia following acute myocardial infarction
+14015311000006110	Coronary artery disease due to type 2 diabetes mellitus
+158611000006118	Rupture of chordae tendinae as current complication following acute myocardial infarction
+7574081000006117	Mitral valve regurgitation due to acute myocardial infarction without papillary muscle and chordal rupture
+7848501000006110	Ventricular aneurysm as current complication following acute myocardial infarction
+7848541000006112	Arrhythmia as current complication following acute myocardial infarction
+13961401000006112	Occlusion of posterior descending branch of right coronary artery
+3507363011	Spontaneous haemorrhage of deep cerebral hemisphere
+3719851000006116	Cerebellar hemorrhage
+2832661000006113	Subcortical hemorrhage
+11998471000006118	Assessment using NYHA (New York Heart Association) Classification
+14451971000006119	Occlusion of anterior cerebral artery
+3509769018	Cerebrovascular accident due to occlusion of left cerebellar artery
+14492161000006110	Cerebrovascular accident due to embolism of bilateral posterior cerebral arteries
+2893541000006113	Weber-Gubler syndrome
+14172901000006118	Bilateral occlusion of middle cerebral arteries
+14492421000006113	Cerebrovascular accident due to embolism of right carotid artery
+3414261000006114	Multi infarct dementia
+3505881015	Right middle cerebral artery thrombosis
+13909871000006119	Cerebral ischaemic stroke due to aortic arch embolism
+14194281000006115	Acute cerebrovascular accident due to occlusion of right posterior cerebral artery
+13718641000006112	History of ischaemic stroke
+14492331000006116	Stroke due to embolism of left anterior cerebral artery
+14194331000006112	Acute cerebrovascular accident due to occlusion of right middle cerebral artery
+3636141016	Cerebrovascular accident due to occlusion of right cerebellar artery by embolus
+14194621000006117	Acute stroke of basal ganglia
+14194841000006113	Acute cerebrovascular accident due to occlusion of left cerebellar artery
+15059991000006115	Ischaemic ulcer of left lower leg due to atherosclerotic disease
+9837051000006111	Gangrene of right lower limb due to atherosclerosis
+913941000006114	Peripheral angiopathy due to type 1 diabetes mellitus
+8015271000006112	Peripheral vascular disease associated with another disorder
+6632231000006110	PAOD - Peripheral arterial occlusive disease
+3532661000006118	IC - Intermittent claudication
+13919631000006118	Limb pain at rest due to atherosclerosis of artery of lower limb
+15059731000006116	Ischaemic ulcer of toe of left foot due to atherosclerotic disease
+4392201000006111	Diabetic peripheral vascular disease
+9837071000006118	Gangrene of left lower limb due to atherosclerosis
+5058091000006111	Ischemic leg
+11823201000006116	Occlusion of carotid artery
+14466301000006111	Coronary artery bypass grafting using free right internal thoracic artery graft from left internal thoracic artery to diagonal branch of anterior descending branch of left coronary artery
+3512217018	Fluoroscopic angioplasty of bilateral iliac arteries and insertion of bilateral iliac artery stents
+5048421000006116	Balloon angioplasty of the common femoral artery
+5048521000006117	PTA - Percutaneous angioplasty of superficial femoral artery
+5048531000006119	Angioplasty of profunda femoris artery
+5049471000006112	Percutaneous thrombolysis of common femoral artery
+5049491000006113	Percutaneous thrombolysis of superficial femoral artery
+173591000006115	Replace aneurysm pop art by pop/peron art anast c prosth NEC
+173621000006118	Replace aneurysm pop art by pop/tib a anast c vein graft NEC
+639571000006116	Emerg bypass popliteal art by pop/peron a anast c prosth NEC
+5051691000006112	Revascularisation of whole leg
+5592751000006111	Percutaneous endarterectomy of superficial femoral artery
+6019791000006114	Femoral-distal bypass with anterior tibial artery
+6204121000006118	"Coronary artery bypass with autogenous graft of internal mammary artery, single graft"
+6713421000006119	Endarterectomy and angioplasty of iliac artery
+7172951000006112	Fluoroscopic angiography of internal carotid artery using contrast with insertion of stent
+7347571000006118	Bypass of iliac artery by anastomosis of iliac artery to iliac artery
+3525981014	Allograft bypass of three coronary arteries
+271605013	Endarterectomy of vertebral artery
+2781501000006113	Femoral-femoral artery bypass graft with vein
+3525455018	Angioplasty of right tibial artery using fluoroscopic guidance
+5014411000006111	Thrombolysis of intracranial vessel
+5048601000006111	Balloon angioplasty of popliteal artery
+5048951000006119	Endarterectomy of profunda femoris
+5049811000006117	Trouser graft
+5049831000006111	ABG - Aortic bifurcation graft
+5050041000006117	Femdistal - Femorodistal bypass graft
+5051681000006114	Revascularization of lower limb
+6057161000006118	Percutaneous thrombolysis of lower limb artery
+6714301000006117	Femoro-distal popliteal artery bypass with vein
+7347581000006115	Bypass of femoral artery by anastomosis of femoral artery to tibial artery using prosthesis
+3322961000006114	Femoropopliteal reversed vein bypass graft
+3525408011	Fluoroscopy guided angioplasty of artery of right lower limb
+9325521000006118	Pre-existing hypertensive heart disease in mother complicating pregnancy
+2684851000006117	Congenital stenosis of pulmonary veins
+14752161000006111	Right ventricular failure due to pulmonary vascular disease
+9868481000006117	Angina co-occurrent and due to coronary arteriosclerosis
+4824521000006118	2 ASD - Secundum atrial septal defect
+5056261000006112	Asymptomatic ischaemia
+5056321000006113	Acute non-Q wave infarction - inferior
+5056331000006111	Acute Q wave infarction - inferolateral
+5056341000006118	Acute non-Q wave infarction - inferolateral
+5060411000006116	Congenital abnormality of great veins and coronary sinus
+5327961000006118	Abnormal ventriculoarterial connection
+5328371000006113	Ductus venosus abnormality
+5328431000006115	Congenital abnormality of atria and atrial septum
+5328451000006110	Isomerism of right atrial appendage
+5328521000006119	Obstructive Eustachian valve
+5328931000006111	Primum atrial septal defect
+5328951000006116	Partial atrioventricular septal defect
+5328971000006114	ASD1 - Primum atrial septal defect
+5329031000006119	Straddling tricuspid valve
+5329941000006113	Ebstein's anomaly of common atrioventricular valve
+5331431000006113	Left ventricular outflow tract abnormality
+5332051000006117	Absent pulmonary valve syndrome
+5332601000006113	Pulmonary sling
+2960391000006112	Congenital aortic regurgitation
+3022131000006119	CTx - Cardiac transplant
+15055931000006116	Myocardial ischaemia of ventricular septum
+15056001000006116	Anteroseptal myocardial ischaemia
+7084301000006117	Hypertensive left ventricular hypertrophy
+7301671000006119	Left superior caval vein persisting to coronary sinus
+7301691000006118	Left superior vena cava persisting to coronary sinus
+7308101000006113	Left superior caval vein (SVC) persisting to left sided atrium
+7332061000006119	Functionally univentricular heart
+7360591000006111	Right-left orientation of bicuspid aortic valve
+3234141000006111	Congenital stenosis of superior vena cava
+7475211000006111	Anomalous origin of coronary artery from aortic sinus to right of nonfacing aortic sinus
+3285001000006119	Congenital atresia of cardiac vein
+2611481000006111	Congenital absence of pulmonary valve
+3636685018	Haemodynamically insignificant ventricular septal defect
+505081012	Duroziez's disease
+13961351000006116	Acute STEMI (ST elevation myocardial infarction) due to distal RCA (right coronary artery) occlusion
+13961421000006119	Acute ST segment elevation myocardial infarction due to occlusion of marginal branch of right coronary artery
+13971301000006111	Low output heart failure due to and following Fontan operation
+13971361000006112	Perimembranous inlet ventricular septal defect
+3951991000006119	"Angina, class IV"
+14145451000006115	Acute STEMI (ST segment elevation myocardial infarction) of apex of heart
+3959591000006113	RV hypertrophy
+4014291000006111	Congenital enlarged aortic valve
+4019131000006117	Aberrant subclavian artery
+8030441000006119	Hypertensive heart AND chronic kidney disease stage 2
+2692271000006117	Congenital hypoplasia of ascending aorta
+2739271000006114	Congenital insufficiency of pulmonary valve
+574811000006115	Common aorto-pulmonary trunk NOS
+4663811000006112	Xenotransplant of heart
+313377017	Supernumerary cusps of the mitral valve
+313469015	Persistent aortic arch convolutions
+5056461000006113	MI - Silent myocardial infarction
+5056951000006117	Pericarditis following myocardial infarction
+5057571000006117	Cardiac transplant rejection
+5327641000006114	Mirror-imaged heart
+5328781000006110	Left atrial hypoplasia
+5329071000006116	Double orifice of tricuspid valve
+5329491000006110	Atrioventricular septal defect - isolated ventricular component
+5330291000006116	Straddling right atrioventricular valve
+5330351000006116	Ebstein's anomaly of right atrioventricular valve
+5330911000006118	Tetralogy of Fallot with pulmonary atresia
+5331181000006119	RVOT - Right ventricular outflow tract abnormality
+5331641000006118	Muscular ventricular septal defect in inlet septum
+5332141000006115	Eccentric opening of aortic valve
+5332711000006115	Congenital aneurysm of ascending aorta
+5332851000006113	Cervical aortic arch
+377728013	Postductal interruption of aorta
+14504241000006118	Chronic rheumatic mitral valvulitis
+15055711000006112	Old infarct of myocardium of apex of heart
+3081991000006119	Pulmonary artery congenital abnormality
+3082011000006119	Pulmonary artery abnormality
+14856811000006118	Recurrent angina following placement of coronary artery stent
+229601000006112	Persistent left posterior cardinal vein
+6601131000006115	CT - Coronary thrombosis
+7275961000006118	Acute on chronic diastolic heart failure
+7370201000006113	Atrioventricular septal defect with atrioventricular valve regurgitation through left septal commissure
+2581861000006110	Hypertensive heart disease with congestive heart failure
+3339391000006110	Congenital malposition of cardiac apex
+3508651000006113	HLH - Hypoplastic left heart syndrome
+3508661000006110	HLHS - Hypoplastic left heart syndrome
+3594351000006110	Congenital valvular pulmonic stenosis
+7855741000006112	Atherosclerosis of autologous coronary artery bypass graft
+8228251000006114	Azygos continuation of inferior vena cava to left superior vena cava
+3698171000006117	Common arterial trunk and common origin of pulmonary arteries
+3711921000006115	Kommerell's diverticulum
+3711931000006117	Thoracic aorta diverticulum
+8234361000006112	Atrioventricular septal defect with balanced ventricles
+3842421000006111	Congestive rheumatic heart failure
+13935201000006115	Acute apical myocardial infarction of heart
+3886061000006119	Left-sided heart failure
+14136911000006116	Ascending aortic aneurysm and bicuspid aortic valve
+149909014	Chronic rheumatic mediastinopericarditis
+15013301000006118	Proximal RCA (right coronary artery) stenosis
+7508001000006112	CABG (Coronary artery bypass grafting) planned
+8024001000006117	Acute coronary artery occlusion not resulting in myocardial infarction
+13961391000006110	Occlusion of marginal branch of right coronary artery
+15013331000006114	Mid RCA (right coronary artery) stenosis
+15013391000006113	Stenosis of posterior lateral branch of right coronary artery
+15020661000006112	Stenosis of mid portion of circumflex branch of left coronary artery
+15020691000006116	Stenosis of distal portion of circumflex branch of left coronary artery
+7261421000006113	Arteriosclerosis of autologous vein coronary artery bypass graft
+7951271000006116	Haemorrhage of medulla oblongata
+4056941000006114	Brain stem hemorrhage
+14452581000006115	Occlusion of right posterior communicating artery
+14452791000006113	Embolism of left carotid artery
+3510818013	Acute cerebral ischemia
+5011181000006113	LI - Lacunar infarction
+14492491000006110	Cerebrovascular accident due to thrombosis of right vertebral artery
+14453431000006112	Bilateral embolism of cerebellar arteries
+14742481000006110	Asymptomatic occlusion of intracranial vertebral artery
+5009091000006112	Infarction of optic radiation
+14194341000006119	Acute stroke due to occlusion of right middle cerebral artery
+3510959018	Lacunar ataxic hemiparesis of left nondominant side
+14194151000006115	Acute cerebrovascular accident due to occlusion of left posterior cerebral artery
+14194161000006118	Acute stroke due to occlusion of left posterior cerebral artery
+14492481000006112	Stroke due to thrombosis of right cerebellar artery
+14194651000006114	Acute stroke of brainstem
+7855721000006117	Stroke and migraine
+3636970014	Occlusion of left middle cerebral artery by embolus
+13909891000006118	Cerebral ischaemic stroke due to hypercoagulable state
+14194981000006114	Acute stroke due to embolism of left middle cerebral artery
+4057041000006110	Brain stem stroke
+4057051000006112	Infarction of brain stem
+15059751000006111	Ischaemic ulcer of left foot due to atherosclerotic disease
+12125761000006117	Bilateral atherosclerosis of lower limbs with gangrene
+84781000006112	Type I diabetes mellitus with peripheral angiopathy
+6632251000006115	Peripheral angiopathy
+9478171000006111	Pain at rest of left lower limb co-occurrent and due to atherosclerosis
+5011531000006115	Vertebrobasilar territory transient ischemic attack
+3517034010	Transient ischemic attack clinical management plan
+3522691000006112	Cerebrovascular lesion
+5496991000006110	History of cardiovascular disease
+2664231000006114	"Coronary artery bypass with autogenous graft, three grafts"
+12119491000006110	Bypass of popliteal artery by anastomosis of popliteal artery to dorsalis pedis artery using vein graft
+12120171000006119	Revision of bypass of femoral artery with anastomosis of femoral artery to femoral artery
+12120191000006118	Revision of bypass of femoral artery with anastomosis of femoral artery to femoral artery using prosthesis
+14444661000006119	Coronary artery bypass grafting using free right internal thoracic artery graft from aorta to posterolateral branch of circumflex branch of left coronary artery
+14056221000006114	CAVG - coronary artery vein graft
+4666391000006119	Axillo-unifemoral polytetrafluoroethylene bypass graft
+4666711000006113	Percutaneous embolectomy of aortoiliac segment
+3511945019	Fluoroscopic angioplasty of right iliac artery and insertion of stent
+5048271000006119	CIA - Balloon angioplasty of the common iliac artery
+5048561000006111	Percutaneous balloon angioplasty of profunda femoris
+5050001000006119	Femfem X over - femorofemoral crossover bypass graft
+2884421000006115	Coronary atherectomy
+3130801000006113	"Coronary artery bypass with autogenous graft, four grafts"
+6694501000006115	Femoral-distal bypass with posterior tibial artery
+6714221000006115	Femoro-posterior tibial artery bypass
+6714321000006110	Femoro-proximal popliteal artery bypass
+6714461000006110	Iliopopliteal bypass graft
+639531000006119	Emerg bypass leg artery by aorta/deep fem anastomosis NEC
+6714541000006112	Aorto-profunda bifurcation bypass
+6933771000006113	Fluoroscopic angioplasty of infrapopliteal artery
+7088361000006112	Insertion of stent into cerebral artery
+7101121000006115	Angioplasty of carotid artery
+7141551000006110	Fluoroscopic angiography of superficial femoral artery using contrast with insertion of stent
+7143161000006116	Percutaneous transluminal angioplasty of common femoral artery using fluoroscopic guidance
+7171201000006110	Angioplasty of common femoral artery using fluoroscopic guidance
+7353131000006119	Bypass of popliteal artery by anastomosis of popliteal artery to peroneal artery using prosthesis
+3361411000006119	Peroneal artery bypass graft with vein
+3465461000006113	Bifemoral bypass graft with vein
+3592031000006112	Aortocoronary bypass for heart revascularization
+7515451000006112	Above knee femoral-popliteal artery bypass using autogenous vein graft
+7640701000006112	Percutaneous transluminal angioplasty of lower limb artery
+8270031000006111	Endoscopic robot assisted coronary artery bypass
+13931051000006110	Insertion of endovascular stent into artery of lower limb
+14164951000006116	Sequential anastomosis of left internal thoracic artery from second diagonal branch of anterior descending branch of left coronary artery to left anterior descending artery
+12120241000006118	Anastomosis of femoral artery to popliteal artery for revision of existing femoral bypass
+4214851000006113	Femoropopliteal bypass graft
+865211000006110	Heart: int. mammary A implant
+271614015	Endarterectomy of vertebral artery NEC
+2845491000006113	Intracranial thrombectomy
+2845501000006117	Thrombectomy of intracranial artery
+5040301000006115	Percutaneous directional coronary atherectomy
+5048891000006117	Endarterectomy of external iliac artery
+5048901000006118	EIA - Endarterectomy of the external iliac artery
+5049521000006110	PFA - Thrombolysis of the profunda femoris artery
+5049841000006118	Aortic bifurcation graft
+173491000006119	Replace aneurysm fem art by fem/peron art anast c prosth NEC
+5051711000006110	Revascularisation of foot
+5570821000006118	Myocardial revascularisation
+5570831000006115	Myocardial revascularization
+5592861000006115	Percutaneous endarterectomy of internal carotid artery
+2967551000006110	Femoral-anterior tibial artery bypass graft with vein
+5993071000006115	Aortocoronary bypass grafting
+6583111000006116	Percutaneous transluminal coronary angioplasty by rotoablation
+6713351000006116	Endarterectomy and angioplasty of profunda femoris artery
+6713731000006110	Angioplasty of superficial femoral artery with vein
+6714171000006114	Angioplasty of popliteal artery with vein
+6714201000006113	Endarterectomy and angioplasty of lower limb artery
+6714241000006110	Femoro-anterior tibial artery bypass
+410972017	Other replacement of aneurysmal deep femoral artery
+6714491000006119	Aorto-profunda arterial bypass
+6714511000006113	Aorto-femoral arterial bypass with prosthesis
+6714521000006117	Aorto-profunda arterial bypass with prosthesis
+6924851000006114	Fluoroscopic angiography of femoral artery and insertion of stent
+7097401000006119	Insertion of stent into femoral artery
+7109181000006117	Fluoroscopic percutaneous transluminal angioplasty of coronary artery
+7140691000006113	Percutaneous transluminal angioplasty of profunda femoris artery using fluoroscopic guidance
+7182581000006118	Fluoroscopic angiography of internal carotid artery using contrast with insertion of drug eluting stent
+3525407018	Angioplasty of artery of right lower limb using fluoroscopic guidance
+987721000006111	Aorto-coronary by-pass anastam
+14210681000006112	Percutaneous insertion of drug eluting stent into coronary artery using fluoroscopic guidance with contrast
+7493981000006115	Percutaneous transluminal angioplasty of blood vessel of lower limb
+7515471000006119	Femoro-distal popliteal artery bypass with autogenous vein graft
+7685381000006117	Fluoroscopic angioplasty of iliac artery and insertion of stent
+7741541000006116	Angiogram of popliteal artery with insertion of stent
+3525945011	Bypass of four or more coronary arteries with prosthesis
+3525970011	Saphenous vein graft bypass of three coronary arteries
+3884001000006114	Carotid-carotid bypass graft with vein
+13961481000006115	Coronary artery bypass grafting using radial artery graft
+13969591000006117	Sequential anastomosis of left internal thoracic artery to coronary artery
+2684861000006115	Congenital pulmonary vein stenosis
+14752191000006115	Right ventricular failure due to right ventricular infarction
+4354321000006114	Dextrorotation of heart
+4406111000006111	Chronic disease of heart
+2717211000006117	Congenital aortic valve abnormality
+12125951000006116	Arteriosclerosis of autologous vein coronary artery bypass graft with angina
+4776171000006116	Reinfarction of myocardium
+4825251000006112	PA - Pulmonary vein atresia
+5043991000006117	Cadaveric heart transplant
+5327591000006116	Abnormal relationship of right ventricle to left ventricle
+5327681000006115	Abnormal atrioventricular connection
+5328341000006117	Congenital coronary sinus stenosis
+5328381000006111	Venous duct abnormality
+5329011000006113	Dilatation of tricuspid annulus
+5330581000006116	Left atrioventricular valve dysplasia
+5331111000006114	Double-chambered right ventricle
+5331561000006115	Perimembranous ventricular septal defect with extension to right ventricular outlet
+5331651000006116	Muscular ventricular septal defect in central trabecular septum
+5332211000006113	Unicuspid aortic valve
+5332221000006117	Quadricuspid aortic valve
+5332481000006119	Right hemitruncus
+377724010	Preductal hypoplasia of aorta
+5333171000006116	Interrupted aortic arch distal to left subclavian artery
+5333201000006117	Type B interrupted aortic arch
+5333451000006117	Variant coronary origin from aortic sinus
+5503471000006117	SVAS - Supravalvar aortic stenosis
+2931521000006118	Chronic ectopic atrial tachycardia
+5568071000006115	Cor triatriatum dexter
+2503001000006118	Acute myocardial infarction of basal-lateral wall
+15055771000006115	Old inferolateral myocardial infarction
+3159941000006110	Chronic valvulitis
+7100421000006116	Recurrent coronary arteriosclerosis after percutaneous transluminal coronary angioplasty
+7305861000006112	Aortic orifice anterior with respect to pulmonary orifice
+7337571000006119	Ventricular imbalance with dominant right ventricle and hypoplastic left ventricle
+7344401000006117	Right ventricle to left of left ventricle
+7346481000006116	Pulmonary atresia and ventricular septal defect with aorta from left ventricle
+7370841000006114	Atrioventricular septal defect with atrioventricular valve regurgitation through right septal commissure
+7372641000006112	Divided left atrium with some pulmonary veins to proximal chamber draining to left atrium and others connecting directly to left atrium
+7395971000006114	Abnormal origin of dual left anterior descending coronary arteries from right coronary artery and left coronary artery
+3245721000006115	Chronic rheumatic endocarditis
+3476101000006116	Type II common arterial trunk
+3610151000006111	Partial anomalous pulmonary venous return
+7571621000006113	Acute anterior ST segment elevation myocardial infarction with right ventricular involvement
+2614131000006119	Congenital supravalvular aortic stenosis
+7842741000006116	Faciocardiorenal syndrome
+3534659016	Heart-lung transplant recipient
+3852721000006116	Congenital tricuspid regurgitation
+13941111000006112	Acute STEMI (ST elevation myocardial infarction) due to proximal LAD (left anterior descending) coronary artery occlusion
+13947721000006111	Acute ST segment elevation myocardial infarction due to occlusion of intermediate artery
+3883891000006113	Type III common arterial trunk
+13961371000006114	Acute ST segment elevation myocardial infarction due to occlusion of mid portion of right coronary artery
+13961471000006118	Acute STEMI (ST elevation myocardial infarction) due to PL (posterolateral) branch of RCA (right coronary artery) occlusion
+13971481000006111	Atrioventricular septal defect with ventricular imbalance
+14145431000006110	Acute ST segment elevation myocardial infarction of apex of heart
+4013981000006116	Congenital dilatation of cardiac ventricle
+4019741000006114	Congenital narrowed subclavian artery
+4194091000006114	TAPVC - Total anomalous pulmonary venous connection
+14441821000006110	Chronic rheumatic carditis
+14752511000006117	Subsequent inferior non-ST segment elevation myocardial infarction
+15021671000006111	"Autosomal dominant intellectual disability, craniofacial anomalies, cardiac defects syndrome"
+2709701000006119	Congenital anomaly of heart
+2739281000006112	Congenital pulmonary regurgitation
+9844021000006110	Acute ST segment elevation myocardial infarction due to left coronary artery occlusion
+2770281000006118	AP - Aortopulmonary window
+2781231000006115	Atrial septum primum defect
+213101000006114	"Pre-existing hypertensive heart and renal disease complicating pregnancy, childbirth and the puerperium"
+313363015	Supernumerary pulmonary valve cusps
+2866121000006115	Hypertensive heart AND renal disease complicating AND/OR reason for care during pregnancy
+5056301000006115	Acute non-Q wave infarction - anterolateral
+5294061000006112	Bicuspid doming of aortic cusp
+5327771000006111	Abnormal atrioventricular connection - univentricular
+5327801000006113	Double inlet right ventricle
+5327871000006119	Left sided atrium connecting to left ventricle
+5328731000006114	Left atrial appendage absent
+5329521000006112	Complete atrioventricular septal defect
+5330691000006119	Double orifice of left atrioventricular valve
+5330881000006118	Hypoplastic left atrioventricular valve papillary muscle
+5331301000006114	Left ventricular hypoplasia
+5331331000006118	Hypoplasia of left ventricular outflow tract
+5331381000006117	Abnormal left ventricular muscle band
+377550012	Left ventricular outflow tract obstruction
+5333291000006112	Collaterals to pulmonary arteries
+5333321000006115	Systemic to pulmonary collateral artery
+5333401000006116	Isolation of branch of aortic arch
+5333521000006113	Anomalous origin of coronary artery from right pulmonary artery
+5333771000006115	Left dominant coronary system
+5721191000006117	Chronic rheumatic mitral valve
+5980821000006119	Transluminal right ventricular biopsy after heart transplant
+5980831000006116	Heart transplant biopsy
+15055811000006115	Old infarct of high lateral wall of myocardium
+15055961000006113	Lateral myocardial ischaemia
+6619191000006115	Past history of myocardial infarction
+6841241000006115	Acute ischemic heart disease
+7274561000006113	Acute on chronic systolic heart failure
+7327751000006117	Ventricular imbalance with dominant left ventricle and hypoplastic right ventricle
+7357741000006118	Univentricular atrioventricular connection with absent left sided atrioventricular connection
+7371441000006117	Right ventricular outflow tract obstruction due to septoparietal trabeculation
+7376911000006118	Anomalous origin of left coronary artery from pulmonary artery
+2571531000006110	Intermediate coronary syndrome
+7396481000006113	Abnormal origin of right coronary artery from left coronary artery
+7397071000006119	Dilation of left atrioventricular (not morphologically mitral) valve in double inlet ventricle
+2576371000006110	Chronic endocarditis
+3343471000006116	Acute anteroapical myocardial infarction
+3468621000006114	Anomalous pulmonary venous connection
+3489281000006119	Hypertensive heart disease without congestive heart failure
+3491261000006112	Chronic rheumatic myocarditis
+3552521000006112	Hypertensive cardiovascular disease
+7502671000006112	Microvascular ischemia of myocardium
+7572261000006111	Subsequent STEMI (ST elevation myocardial infarction) of anterior wall
+3648291000006116	Pseudocoarctation of aorta
+7738911000006118	Familial isolated arrhythmogenic right ventricular dysplasia
+7806471000006114	"Coloboma, congenital heart disease, ichthyosiform dermatosis, intellectual disability ear anomaly syndrome"
+3698211000006115	Type I common arterial trunk
+3534653015	Transplanted heart present
+3703631000006112	Isolated dextrocardia
+3711961000006114	Kommerell diverticulum
+3636249012	Congenital dysplasia of tricuspid valve
+3636251011	Tricuspid valvar dysplasia
+3776871000006114	Cleft leaflet of mitral valve
+3776881000006112	True cleft of mitral leaflet
+3826511000006117	Inferior vena cava abnormality
+13941231000006112	Acute STEMI (ST elevation myocardial infarction) due to distal LAD (left anterior descending) coronary artery occlusion
+3868341000006118	HF - Heart failure
+3902341000006112	Agenesis of pulmonary artery
+13971331000006115	Congenital dysplastic truncal valve
+13971741000006114	Mitral atresia with imperforate mitral valve
+13971961000006111	Disorder of ascending aorta due to conotruncal malformation
+3920001000006119	Variant angina pectoris
+4012571000006119	Aortic valve absent
+4013941000006110	Congenital dilatation of atrium
+4029551000006112	Membranous ventricular septum defect
+4042731000006119	Multiple cardiac defects
+15025611000006117	Stenosis of ostium of circumflex branch of left coronary artery
+3494951000006115	Aortocoronary artery bypass graft repeated
+7508011000006110	Coronary artery bypass grafting planned
+13947741000006116	Occlusion of intermediate artery
+15013431000006119	Stenosis of posterior descending branch of right coronary artery
+7080821000006111	Coronary arteriosclerosis due to radiation
+13961411000006110	Occlusion of posterior lateral branch of right coronary artery
+5011371000006112	Massive supratentorial cerebral haemorrhage
+989201000006117	Cerebral haemorrhage
+989211000006119	Cerebral haemorrhage NOS
+3346051000006110	Internal capsule hemorrhage
+3719861000006119	Haemorrhagic cerebellum
+4777871000006114	Intracerebral hemorrhage with intraventricular hemorrhage
+2832671000006118	Subcortical cerebral haemorrhage
+5589651000006114	Intracerebellar and posterior fossa hemorrhage
+14451991000006118	Occlusion of left anterior cerebral artery
+14452621000006115	Embolism of left anterior cerebral artery
+14452811000006112	Embolism of right carotid artery
+14453391000006118	Bilateral embolism of carotid arteries
+14726211000006119	Fetal epilepsy due to perinatal stroke
+14742691000006111	Infective occlusion of cerebral artery
+15303471000006118	Stroke due to thrombosis of left anterior cerebral artery
+2893551000006110	Weber syndrome
+14194201000006112	Acute stroke due to stenosis of left carotid artery
+3414231000006117	MID - Multi-infarct dementia
+14194221000006119	Acute stroke due to occlusion of left middle cerebral artery
+14492581000006111	Stroke due to occlusion of right anterior cerebral artery
+7855641000006118	Cerebral ischemic stroke due to small artery occlusion
+3728451000006116	Cerebral arterial embolism
+14518521000006115	Cerebrovascular accident of medulla oblongata
+14492941000006113	Cerebrovascular accident due to occlusion of bilateral vertebral arteries
+14492111000006112	Cerebrovascular accident due to occlusion of left posterior communicating artery
+15215481000006114	Infarction of brain due to migraine
+15236641000006119	Cerebrovascular accident due to thrombosis of anterior cerebral artery
+13718611000006113	History of embolic stroke
+14492201000006116	Stroke due to occlusion of left anterior cerebral artery
+5011301000006118	Hemorrhagic cerebral infarction
+3636139017	Cerebrovascular accident due to occlusion of left posterior cerebral artery by embolus
+14172931000006114	Bilateral occlusion of anterior cerebral arteries
+15304561000006111	Cerebrovascular accident due to thrombosis of right anterior cerebral artery
+14492911000006114	Cerebrovascular accident due to embolism of left carotid artery
+14492921000006118	Stroke due to embolism of left carotid artery
+14493251000006113	Stroke due to embolism of bilateral middle cerebral arteries
+14493271000006115	Stroke due to thrombosis of left cerebellar artery
+15060131000006116	Ischaemic ulcer of left ankle due to atherosclerotic disease
+12122231000006112	Bilateral lower limb atherosclerosis pain at rest co-occurrent and due to atherosclerosis
+5057981000006111	Peripheral ischemic vascular disease
+5058001000006116	Peripheral ischemia
+13919781000006111	Ulcer of calf due to atherosclerosis of artery of lower limb
+3441841000006118	Stroke-in-evolution syndrome
+14752491000006111	Transient ischaemic attack co-occurrent with subarachnoid haemorrhage
+5011511000006114	Carotid territory transient ischemic attack
+5492181000006110	Temporary cerebral vascular dysfunction
+4777981000006117	Occlusion of basilar artery
+2841171000006115	Subarachnoid intracranial hemorrhage

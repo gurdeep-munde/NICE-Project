@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="https://www.digital.nhs.uk/opcs/toce" xmlns:pref="https://www.digital.nhs.uk/opcs" targetNamespace="https://www.digital.nhs.uk/opcs/toce" elementFormDefault="qualified">
+	<annotation>
+		<documentation>Schema Copyright NHS England 2025.
+
+This schema is licensed under the Apache 2.0 license.
+
+http://www.apache.org/licenses/LICENSE-2.0.html</documentation>
+	</annotation>
+	<import namespace="https://www.digital.nhs.uk/opcs" schemaLocation="opcs.xsd"/>
+	<element name="dsv" type="tns:ToceRootType"/>
+	<complexType name="ToceRootType">
+		<sequence minOccurs="1" maxOccurs="unbounded">
+			<element name="toce" type="tns:ToceType"/>
+		</sequence>
+	</complexType>
+	<complexType name="ToceType">
+		<attribute name="OPCS_42" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.2 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_43" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.3 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_44" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.4 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_45" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.5 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_46" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.6 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_47" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.7 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_48" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.8 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_49" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.9 equivalence</documentation>
+			</annotation>
+		</attribute>
+		<attribute name="OPCS_410" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.10 equivalence</documentation>
+			</annotation>	
+		</attribute>
+		<attribute name="OPCS_411" type="tns:ToceEntryType">
+			<annotation>
+				<documentation>OPCS 4.11 equivalence</documentation>
+			</annotation>	
+		</attribute>
+		<attribute name="DESCRIPTION" type="string"/>
+		<attribute name="NOTES" type="string" use="optional"/>
+	</complexType>
+	<simpleType name="ToceEntryType">
+		<annotation>
+			<documentation>A Table of Content Equivalence entry.
+
+See : OPCS_4.11ToCESpecification.pdf for a discussion of the format of this field.</documentation>
+		</annotation>
+		<restriction base="string"/>
+	</simpleType>
+</schema>

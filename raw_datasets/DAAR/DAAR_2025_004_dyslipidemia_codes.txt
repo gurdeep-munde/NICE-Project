@@ -1,0 +1,125 @@
+MedCodeId	Term
+398852019	Pure hypercholesterolaemia
+398856016	Mixed hyperlipidaemia
+1773186016	Familial hypercholesterolaemia
+293270011	Pure hypercholesterolaemia NOS
+666301000006115	Familial hypercholesterolaemia
+1659061000000112	Possible familial hypercholesterolaemia
+356800016	Familial combined hyperlipidaemia
+734191000006118	Low-density-lipoprotein-type (LDL) hyperlipoproteinaemia
+356867016	Polygenic hypercholesterolaemia
+6669241000006116	Secondary hyperlipidaemia
+293262018	"Hyperlipidaemia, group A"
+5117071000006113	Secondary hypercholesterolaemia
+2241371000000117	Probable familial hypercholesterolaemia
+794161000006118	Familial hyperbetalipoproteinaemia
+794211000006110	"Fredrickson's hyperlipoproteinaemia, type IIa"
+5116901000006115	Primary hypercholesterolaemia
+794171000006113	Fredrickson type IIb lipidaemia
+5117001000006119	Familial hypercholesterolaemia - heterozygous
+7510431000006112	Suspected heterozygous familial hypercholesterolaemia
+398868013	Hyperchylomicronaemia
+8043301000006116	Hyperlipidaemia due to type 2 diabetes mellitus
+735661000006117	Low density lipoproteinaemia
+293259016	Hyperbetalipoproteinaemia
+5117281000006116	Secondary combined hyperlipidaemia
+6687861000006113	Familial hypercholesterolaemia due to heterozygous LDL receptor mutation
+794181000006111	Fredrickson type III lipidaemia
+6594651000006110	Fredrickson type IIa hyperlipoproteinaemia
+5116961000006119	Familial hypercholesterolaemia - homozygous
+7054871000006111	Chemically induced hyperlipidaemia
+7966561000006111	Mixed hyperlipidaemia due to type 2 diabetes mellitus
+356878012	Familial defective apolipoprotein B-100
+8043321000006114	Hyperlipidaemia due to type 1 diabetes mellitus
+6596631000006112	Familial hypercholesterolemia
+6611881000006114	Familial type 3 hyperlipoproteinaemia
+5116951000006116	Polygenic hypercholesterolemia
+527691000006116	Burger - Grute syndrome
+794151000006115	Fredrickson type I lipaemia
+6687901000006118	Familial hypercholesterolaemia due to homozygous LDL receptor mutation
+8192861000006119	Possible heterozygous familial hypercholesterolaemia
+5116191000006112	Familial hyperlipoproteinaemia
+8036201000006119	Hyperlipidaemia caused by steroid
+5117091000006114	Primary hypertriglyceridaemia
+3055881000006119	Familial hypertriglyceridaemia
+794201000006112	Fredrickson type V lipaemia
+5500491000006110	Mixed hyperlipidemia
+5117241000006110	Primary combined hyperlipidaemia
+6687941000006116	Familial hypercholesterolaemia due to genetic defect of apolipoprotein B
+15220971000006116	Lipoprotein (a) hyperlipoproteinaemia
+7969211000006115	Mixed hyperlipidaemia due to type 1 diabetes mellitus
+5867281000006112	Familial multiple lipoprotein-type hyperlipidaemia
+5116291000006115	Fredrickson type IIb hyperlipoproteinaemia
+5500501000006119	Familial hyperchylomicronaemia
+7301411000006114	Low density lipoprotein receptor mutation
+8333521000006116	Familial hypercholesterolaemia targeted genetic test
+12052551000006114	Double heterozygous familial hypercholesterolaemia
+5117171000006114	Familial lipoprotein lipase deficiency
+5117271000006119	Primary combined hyperlipidemia
+3429781000006118	Cholesterol ester storage disease
+5500431000006111	Pure hypercholesterolemia
+6596691000006111	LDL - Low density lipoprotein receptor disorder
+7483481000006112	Possible familial hypercholesterolemia
+5117261000006114	Primary mixed hyperlipidaemia
+3053091000006112	Familial type 5 hyperlipoproteinaemia
+12353501000006117	LDLR (low density lipoprotein receptor) mutation
+13526571000006112	Hypercholesterolaemia due to cholesterol 7alpha-hydroxylase deficiency
+5116271000006116	Familial hyperlipoproteinaemia type IIb
+8333541000006111	Familial hypercholesterolaemia comprehensive genetic test
+5116911000006117	Primary hypercholesterolemia
+5116221000006117	Familial combined hyperlipidemia
+5116991000006110	Familial homozygous hypercholesterolaemia
+5117061000006118	Familial hypercholesterolaemia due to genetic defect of apolipoprotein B-100
+5500471000006114	Multiple-type hyperlipidaemia
+5500511000006116	Hyperchylomicronemia
+5575101000006110	"Hyperlipoproteinaemia, type I"
+6611941000006113	Dysbetalipoproteinaemia
+6687951000006119	Familial hypercholesterolemia due to genetic defect of apolipoprotein B
+7510441000006119	Suspected heterozygous familial hypercholesterolemia
+259229012	Serum cholesterol raised
+293299018	Hyperlipidaemia
+475418015	Hypercholesterolaemia
+398850010	Disorder of lipid metabolism
+259212014	Serum lipids high
+444854010	Hypertriglyceridaemia
+2642990018	Dyslipidaemia
+259230019	Serum cholesterol very high
+192452016	Disorder of cholesterol metabolism
+293267012	Other specified pure hypercholesterolaemia
+881701000006116	Disorders of lipid metabolism
+293354011	Disorder of lipoid metabolism NOS
+293821018	[X]Other hyperlipidaemia
+293342011	Other disorders of lipoid metabolism
+223421000000114	Lipoprotein deficiencies
+2716211000006115	Hypercholesterolemia
+293313015	Lipoprotein deficiency NOS
+881711000006118	Other lipid metabolism disord.
+435351000006118	Abetalipoproteinaemia
+293303011	High density lipoid deficiency
+2716221000006111	High cholesterol
+293353017	Other disorder of lipoid metabolism NOS
+788841000006119	Hypo-alpha-lipoproteinaemia
+3406761000006110	Hyperlipidemia
+6347381000006110	Dyslipidemia
+5912411000006113	Hypertriglyceridemia
+4759641000006114	Hypoalphalipoproteinaemia
+3496511000006115	Hypocholesterolaemia
+5117221000006115	Secondary hypertriglyceridaemia
+5500571000006113	Lipoprotein deficiency disorder
+7360751000006114	High density lipoprotein deficiency
+503961000006115	Bassen-Kornzweig disease
+3281131000006114	Disorder of lipoprotein AND/OR lipid metabolism
+293814018	Sphingolipidosis
+6347391000006113	High blood cholesterol/triglycerides
+3496541000006116	Hypocholesteraemia
+3406781000006117	HLD - Hyperlipidemia
+3406791000006119	HLD - Hyperlipidaemia
+4759701000006117	Apolipoprotein B deficiency
+6665911000006113	"Primary ""polygenic"" combined hyperlipidaemia"
+3496521000006111	Hypocholesterolemia
+3281141000006116	Disorder of lipid and lipoprotein metabolism
+3641431000006111	Mucolipidosis type II
+4428121000006110	Mixed hypercholesterolaemia and hypertriglyceridaemia
+4428131000006113	Mixed hypercholesterolemia and hypertriglyceridemia
+5115831000006114	Disorder of lipid storage and metabolism
+8035211000006110	Dyslipidemia with high density lipoprotein below reference range and triglyceride above reference range due to type 2 diabetes mellitus

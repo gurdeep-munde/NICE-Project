@@ -1,0 +1,10 @@
+MedCodeId	Term
+145471000006115	Serum triglycerides level
+259579011	Plasma triglyceride level
+259260012	Serum fasting triglyceride level
+977481000006112	Triglyceride level
+259261011	Serum random triglyceride level
+259583011	Plasma fasting triglyceride level
+259580014	Plasma random triglyceride level
+12624981000006112	Triglyceride substance concentration in serum
+12624961000006119	Triglyceride substance concentration in plasma

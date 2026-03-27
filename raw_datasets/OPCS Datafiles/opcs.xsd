@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="https://www.digital.nhs.uk/opcs" targetNamespace="https://www.digital.nhs.uk/opcs" elementFormDefault="qualified">
+	<annotation>
+		<documentation>Schema Copyright NHS England 2025.
+
+This schema is licensed under the Apache 2.0 license.
+
+http://www.apache.org/licenses/LICENSE-2.0.html</documentation>
+	</annotation>
+	<simpleType name="OpcsCode">
+		<annotation>
+			<documentation>An OPCS code</documentation>
+		</annotation>
+		<restriction base="string">
+			<minLength value="3"/>
+			<maxLength value="5"/>
+			<whiteSpace value="collapse"/>
+			<pattern value="[A-Z]\d{2}(\.\d)?"/>
+		</restriction>
+	</simpleType>
+</schema>

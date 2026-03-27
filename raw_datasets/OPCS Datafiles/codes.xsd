@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="https://www.digital.nhs.uk/opcs/codes" xmlns:pref="https://www.digital.nhs.uk/opcs" targetNamespace="https://www.digital.nhs.uk/opcs/codes" elementFormDefault="qualified">
+	<annotation>
+		<documentation>Schema Copyright NHS England 2025.
+
+This schema is licensed under the Apache 2.0 license.
+
+http://www.apache.org/licenses/LICENSE-2.0.html</documentation>
+	</annotation>
+	<import namespace="https://www.digital.nhs.uk/opcs" schemaLocation="opcs.xsd"/>
+	<element name="dsv" type="tns:CodesRootType"/>
+	<complexType name="CodesRootType">
+		<sequence minOccurs="1" maxOccurs="unbounded">
+			<element name="code" type="tns:CodeType"/>
+		</sequence>
+	</complexType>
+	<complexType name="CodeType">
+		<annotation>
+			<documentation>An OPCS code and it's title.</documentation>
+		</annotation>
+		<attribute name="CODE" type="pref:OpcsCode"/>
+		<attribute name="TITLE" type="string"/>
+	</complexType>
+</schema>

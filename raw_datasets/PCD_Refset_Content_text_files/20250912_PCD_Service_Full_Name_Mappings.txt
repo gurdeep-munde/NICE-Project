@@ -1,0 +1,8 @@
+Service	Service_Full_Name
+CC	Core Contract (CC)
+ES	Enhanced Service (ES)
+NCD	Network Contract DES (NCD)
+Other	Other
+PLE	Patient Level Extract (PLE)
+QOF	Quality and Outcomes Framework (QOF)
+VI	Vaccination and Immunisations (VI)

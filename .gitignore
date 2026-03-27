@@ -1,0 +1,25 @@
+# Generated knowledge base (large files, not for version control)
+knowledge_base_store/
+
+# Outputs
+outputs/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large PCD files — redundant view of PCD_Refset_Content.txt, too large for GitHub (46MB each)
+raw_datasets/PCD_Refset_Content_text_files/*_by_Output.txt

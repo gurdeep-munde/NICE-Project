@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" xmlns:tns="https://www.digital.nhs.uk/opcs/meta" xmlns:opcs="https://www.digital.nhs.uk/opcs" targetNamespace="https://www.digital.nhs.uk/opcs/meta" elementFormDefault="qualified">
+	<annotation>
+		<documentation>Schema Copyright NHS England 2025.
+
+This schema is licensed under the Apache 2.0 license.
+
+http://www.apache.org/licenses/LICENSE-2.0.html</documentation>
+	</annotation>
+	<import namespace="https://www.digital.nhs.uk/opcs" schemaLocation="opcs.xsd"/>
+	<simpleType name="SexMask">
+		<restriction base="int">
+			<enumeration value="1">
+				<annotation>
+					<documentation>males not accepted</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="2">
+				<annotation>
+					<documentation>females not accepted</documentation>
+				</annotation>
+			</enumeration>
+		</restriction>
+	</simpleType>
+	<element name="dsv" type="tns:MetaRootType"/>
+	<complexType name="MetaRootType">
+		<sequence>
+			<element name="meta" type="tns:MetaType" minOccurs="1" maxOccurs="unbounded"/>
+		</sequence>
+	</complexType>
+	<complexType name="MetaType">
+		<attribute name="OPERATION_CODE" type="opcs:OpcsCode"/>
+		<attribute name="OPERATION_NAME_3">
+			<simpleType>
+				<restriction base="string">
+					<maxLength value="55"/>
+				</restriction>
+			</simpleType>
+		</attribute>
+		<attribute name="OPERATION_NAME_4">
+			<simpleType>
+				<restriction base="string">
+					<maxLength value="60"/>
+				</restriction>
+			</simpleType>
+		</attribute>
+		<attribute name="SEX_SCRUTINY" type="tns:SexMask"/>
+		<attribute name="STATUS_OPERATION" type="tns:OperationStatus"/>
+		<attribute name="METHOD_DELIVERY" type="tns:DeliveryMethod"/>
+	</complexType>
+	<simpleType name="OperationStatus">
+		<restriction base="string">
+			<enumeration value="01">
+				<annotation>
+					<documentation>Code can be used in any position</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="02">
+				<annotation>
+					<documentation>Code cannot be used in primary position</documentation>
+				</annotation>
+			</enumeration>
+		</restriction>
+	</simpleType>
+	<simpleType name="DeliveryMethod">
+		<restriction base="int">
+			<enumeration value="0">
+				<annotation>
+					<documentation>Spontaneous vertex</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="1">
+				<annotation>
+					<documentation>Spontaneous other cephalic</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="2">
+				<annotation>
+					<documentation>Low forceps, not breech</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="3">
+				<annotation>
+					<documentation>Other forceps, not breech</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="4">
+				<annotation>
+					<documentation>Ventouse, vacuum extraction</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="5">
+				<annotation>
+					<documentation>Breech</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="6">
+				<annotation>
+					<documentation>Breech extraction</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="7">
+				<annotation>
+					<documentation>Elective caesarean section</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="8">
+				<annotation>
+					<documentation>Emergency caesarean section</documentation>
+				</annotation>
+			</enumeration>
+			<enumeration value="9">
+				<annotation>
+					<documentation>Other</documentation>
+				</annotation>
+			</enumeration>
+		</restriction>
+	</simpleType>
+</schema>

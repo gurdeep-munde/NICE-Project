@@ -1,0 +1,53 @@
+Ruleset	Ruleset_Full_Name
+6IN1	6-in-1 Vaccination Programme
+Asthma	Asthma
+Atrial fibrillation	Atrial fibrillation
+Blood pressure	Blood pressure
+C19SPL	COVID19 Shielded Patient List (C19SPL)
+CHD	Coronary Heart Disease (CHD)
+CKD	Chronic Kidney Disease (CKD)
+COPD	Chronic Obstructive Pulmonary Disease (COPD)
+CVDPREVENT	CVDPREVENT
+Cancer	Cancer
+Cervical screening	Cervical screening
+Childhood seasonal influenza	Childhood seasonal influenza
+Cholesterol	Cholesterol
+Core GP Contract	Core GP Contract (CC)
+Dementia	Dementia
+Depression	Depression
+Diabetes	Diabetes
+Epilepsy	Epilepsy
+GDPPR	GPES Data for Pandemic Planning and Research (GDPPR)
+GP2DRS	General Practice to Diabetic Retinopathy Screening (GP2DRS)
+HPV	Human Papillomavirus (HPV)
+Heart failure	Heart failure
+HepB	Hepatitis B (HepB)
+Hypertension	Hypertension
+LD health checks	Learning disabilities health checks
+LDD	Learning Disabilities Data (LDD)
+Learning disability	Learning disability
+MMR	Measles, mumps and rubella (MMR)
+MenACWY	Meningococcal ACWY (MenACWY)
+MenB	Meningitis B (MenB)
+Mental health	Mental health
+NDA	National Diabetes Audit (NDA)
+Non-diabetic hyperglycaemia	Non-diabetic hyperglycaemia
+Obesity	Obesity
+Osteoporosis	Osteoporosis
+PAD	Peripheral arterial disease (PAD)
+PCV Hib MenC	Pneumococcal, Haemophilus influenza type B and Meningitis C (PCV Hib MenC) 
+PHSMI	Physical health checks for people with severe mental illness (PHSMI)
+Palliative care	Palliative care
+Pertussis	Pertussis
+Pneumococcal	Pneumococcal
+RSV	Respiratory syncytial virus (RSV) 
+RSVP	Respiratory syncytial virus (RSV) in pregnancy
+Rheumatoid arthritis	Rheumatoid arthritis
+Rotavirus	Rotavirus
+SMRs & Medicines Optimisation	SMRs & Medicines Optimisation
+Seasonal flu	Seasonal flu
+Shingles	Shingles
+Smoking	Smoking
+Stroke	Stroke
+Tackling Health Inequalities	Tackling Health Inequalities
+Vaccination and Immunisation	Vaccination and Immunisation
