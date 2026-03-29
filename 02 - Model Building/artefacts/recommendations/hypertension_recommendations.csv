@@ -1,0 +1,501 @@
+rank,snomed_code,description,semantic_type,rrf_score,rrf_normalised,usage_score,qof_member,qof_clusters,active,composite_score,final_rank
+8,59621000,Essential hypertension,disorder,0.1839154480299444,0.7726113322729744,0.8860332323151854,1.0,Hypertension diagnosis codes,1.0,0.880552840987986,1
+14,38341003,"Hypertensive disorder, systemic arterial",disorder,0.17218110045862825,0.7202900083004676,0.8234826797678341,1.0,Hypertension diagnosis codes,1.0,0.8439866732621456,2
+5,162659009,Hypertension resolved,finding,0.1891903079299449,0.7961309742522308,0.6190602964238573,1.0,Hypertension resolved codes,1.0,0.8232174638068567,3
+7,31992008,Secondary hypertension,disorder,0.1851069073444383,0.7779238328968762,0.5316856865668746,1.0,Hypertension diagnosis codes,1.0,0.7940909548004692,4
+3,10725009,Benign hypertension,disorder,0.19743735810820606,0.8329030727069491,0.31326506063688553,1.0,Hypertension diagnosis codes,1.0,0.7614774942420011,5
+21,56218007,Systolic hypertension,disorder,0.16026240896048294,0.6671467282490758,0.561641394534577,1.0,Hypertension diagnosis codes,1.0,0.7572690399332745,6
+22,843841000000109,Severe hypertension (National Institute for Health and Clinical Excellence 2011),National Institute for Health and Clinical Excellence 2011) (disorder,0.1590951650677947,0.6619421997916474,0.4983723890747503,1.0,Hypertension diagnosis codes,1.0,0.7393699771853465,7
+40,1201005,Benign essential hypertension,disorder,0.13616897596602742,0.5597184877225851,0.6459696241478065,1.0,Hypertension diagnosis codes,1.0,0.7353798011259857,8
+28,70272006,Malignant hypertension,disorder,0.15111753038167297,0.6263713760700805,0.5152154280075317,1.0,Hypertension diagnosis codes,1.0,0.7293524074299151,9
+67,75367002,Blood pressure,observable entity,0.11041531727564982,0.44488760244095216,0.7459659826572407,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.714446536640691,10
+24,706882009,Hypertensive crisis,disorder,0.15660246520268645,0.6508277039565863,0.3856221917137495,1.0,Hypertension diagnosis codes,1.0,0.7067366295110719,11
+31,48146000,Diastolic hypertension,disorder,0.14115956756154616,0.5819706289768534,0.4895467283148399,1.0,Hypertension diagnosis codes,1.0,0.7051749336694513,12
+29,123799005,Renovascular hypertension,disorder,0.1479080761408121,0.6120610026905248,0.39846788710081726,1.0,Hypertension diagnosis codes,1.0,0.6944413728514142,13
+87,310427004,Hypertension monitoring invitation,procedure,0.09862958321799055,0.3923371554615268,0.7408126546957162,1.0,Invite for hypertension care review codes,1.0,0.6921380258585398,14
+65,843821000000102,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011),National Institute for Health and Clinical Excellence 2011) (disorder,0.11118192597516573,0.4483057713577789,0.6368057715561616,1.0,Hypertension diagnosis codes,1.0,0.6885237514321519,15
+89,24184005,Increased blood pressure,finding,0.09791456702735298,0.3891490281686738,0.6911193927525249,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.6784394594556007,16
+33,132721000119104,Hypertensive emergency,disorder,0.1394297822387062,0.574257830482591,0.3620683141661159,1.0,Hypertension diagnosis codes,1.0,0.6702202107345654,17
+30,194785008,Secondary benign hypertension,disorder,0.14246845386247595,0.5878067151996208,0.3164860452761348,1.0,Hypertension diagnosis codes,1.0,0.664244197398882,18
+222,72313002,Systolic arterial pressure,observable entity,0.04422146550200329,0.14974124320893226,0.9919807370808927,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.6578916815537961,19
+35,28119000,Renal hypertension,disorder,0.13883217306351825,0.5715931997416044,0.30827089271157104,1.0,Hypertension diagnosis codes,1.0,0.6557050030745345,20
+93,846371000000103,Stage 2 hypertension (National Institute for Health and Clinical Excellence 2011),National Institute for Health and Clinical Excellence 2011) (disorder,0.09455000406366033,0.3741470531735258,0.616037208940656,1.0,Hypertension diagnosis codes,1.0,0.6536681235045743,21
+1,417312002,Suspected hypertension,situation,0.2349129659264217,0.9999999995541181,0.6082888277182585,0.0,,1.0,0.6520722067512118,22
+111,716821000000100,Excepted from hypertension quality indicators - patient unsuitable,finding,0.08613525767126287,0.33662722776633197,0.6613866846507068,1.0,Codes for hypertension quality indicator care unsuitable for patient,1.0,0.6499975622692095,23
+46,89242004,Malignant secondary hypertension,disorder,0.12737678896529858,0.5205157232146986,0.34739685343074844,1.0,Hypertension diagnosis codes,1.0,0.6450555026435666,24
+56,38936003,Abnormal blood pressure,finding,0.11858256488671691,0.48130387574675426,0.397419264255595,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.6418763663626005,25
+58,443482000,Hypertensive urgency,disorder,0.11700618806807044,0.47427509790206485,0.4022152703495319,1.0,Hypertension diagnosis codes,1.0,0.640263856748209,26
+163,24184005,Finding of increased blood pressure,finding,0.06637309211709239,0.2485113218692225,0.752650321617538,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.6375671091520735,27
+88,78975002,Malignant essential hypertension,disorder,0.09798710468877182,0.38947246042259653,0.5250763516395696,1.0,Hypertension diagnosis codes,1.0,0.6370580720789311,28
+273,1091811000000102,Diastolic arterial pressure,observable entity,0.03161490828790851,0.09353089489873515,0.9897248919615711,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.6348435809498868,29
+54,194791005,Hypertension caused by drug,disorder,0.11999856540028286,0.4876175647835969,0.3459347609510236,1.0,Hypertension diagnosis codes,1.0,0.6315307161511946,30
+203,185719002,Hypertension monitoring first letter,procedure,0.05253071893433823,0.1867906946727343,0.812709504683099,1.0,Invite for hypertension care review codes,1.0,0.6278936540398684,31
+43,429457004,Systolic essential hypertension,disorder,0.1307377812466764,0.5355017771861117,0.2474379945189084,1.0,Hypertension diagnosis codes,1.0,0.6260602095041717,32
+44,16229371000119106,Labile systemic arterial hypertension,disorder,0.1304791536164372,0.5343486035692789,0.23767950955531822,1.0,Hypertension diagnosis codes,1.0,0.6231593188165411,33
+195,185720008,Hypertension monitoring second letter,procedure,0.05639492029251354,0.20402046649663252,0.756677521781797,1.0,Invite for hypertension care review codes,1.0,0.6207775670441023,34
+170,185721007,Hypertension monitoring third letter,procedure,0.06411408108023828,0.23843880206372167,0.688276136343903,1.0,Invite for hypertension care review codes,1.0,0.6174445549114643,35
+61,712832005,Supine hypertension,disorder,0.11550484775522675,0.4675808942044264,0.3077429047008209,1.0,Hypertension diagnosis codes,1.0,0.6139680838569758,36
+196,185723005,Hypertension monitoring telephone invite,procedure,0.05583858016124464,0.20153984692489077,0.71991928683982,1.0,Invite for hypertension care review codes,1.0,0.6105957604799113,37
+75,371125006,Labile essential hypertension,disorder,0.10500409921777398,0.4207599642087189,0.3293775007412398,1.0,Hypertension diagnosis codes,1.0,0.6006483608687975,38
+73,73410007,Benign secondary renovascular hypertension,disorder,0.10567280929376589,0.4237416209490713,0.32392548211042843,1.0,Hypertension diagnosis codes,1.0,0.6004780189072356,39
+194,185722000,Hypertension monitoring verbal invite,procedure,0.05691622982303451,0.20634489098385464,0.6628325616918972,1.0,Invite for hypertension care review codes,1.0,0.5982460968165162,40
+10,170577003,Good hypertension control,finding,0.180579596984028,0.7577373785029277,0.7551274118537148,0.0,,1.0,0.5918768043645998,41
+51,59720008,Sustained diastolic hypertension,disorder,0.12457727322120093,0.5080331911162704,0.15222612188617116,1.0,Hypertension diagnosis codes,1.0,0.591269806918051,42
+52,19769006,High-renin essential hypertension,disorder,0.12267383020669967,0.49954608452430543,0.15222612188617116,1.0,Hypertension diagnosis codes,1.0,0.587874964281265,43
+242,407567007,Patient on maximal tolerated antihypertensive therapy,finding,0.039069987124949794,0.12677173702504918,0.7398084460687602,1.0,Codes for maximal blood pressure (BP) therapy,1.0,0.5856608063272097,44
+17,275944005,Hypertension monitoring,regime/therapy,0.16341816827176642,0.6812176856927199,0.8490880648370378,0.0,,1.0,0.5847590904863474,45
+9,171222001,Hypertension screening,procedure,0.1835921502724671,0.7711698063077896,0.6962958112706967,0.0,,1.0,0.58254187534079,46
+162,371622005,Elevated blood pressure reading without diagnosis of hypertension,situation,0.06676579837924984,0.2502623277469245,0.521883415474985,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.580575784967516,47
+102,386536003,Systemic blood pressure,observable entity,0.09014434311317573,0.35450301139767165,0.3449357267164994,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5780351362381935,48
+70,46481004,Low-renin essential hypertension,disorder,0.10714483687885842,0.43030512451908315,0.21313399385206577,1.0,Hypertension diagnosis codes,1.0,0.5754055482706497,49
+11,401117004,Moderate hypertension control,finding,0.17978627888484922,0.754200117225458,0.694604178043017,0.0,,1.0,0.5753310914009375,50
+260,2004005,Normal blood pressure,finding,0.035968668074682124,0.11294351881479194,0.7180783414882971,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.574696992897991,51
+84,194783001,Secondary malignant renovascular hypertension,disorder,0.10098043992628955,0.40281919842985664,0.23978952727983707,1.0,Hypertension diagnosis codes,1.0,0.5710750611919019,52
+6,170578008,Poor hypertension control,finding,0.18687794768456126,0.7858205800181615,0.6258908321963215,0.0,,1.0,0.570800940056345,53
+154,845891000000103,Hypertension resistant to drug therapy,disorder,0.069263991400414,0.2614013165668649,0.4646926986102001,1.0,Hypertension diagnosis codes,1.0,0.570733701279296,54
+216,271649006,Systolic blood pressure,observable entity,0.045951063612632743,0.1574532069579598,0.6209544545183663,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5682198964127755,55
+127,194788005,Hypertension secondary to endocrine disorder,disorder,0.07988832436319365,0.308773287062795,0.3698474301310507,1.0,Hypertension diagnosis codes,1.0,0.5659711723578806,56
+208,908631000000108,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011) without evidence of end organ damage,National Institute for Health and Clinical Excellence 2011) without evidence of end organ damage (disorder,0.04864997113994716,0.16948714529583847,0.589939419188245,1.0,Hypertension diagnosis codes,1.0,0.5652797129153967,57
+119,863191000000102,Nocturnal hypertension,disorder,0.0821641473763811,0.31892076841643546,0.3456868675329842,1.0,Hypertension diagnosis codes,1.0,0.5639900242498203,58
+282,716771000000106,Excepted from hypertension quality indicators - informed dissent,finding,0.029582225085791662,0.08446752979001788,0.7153145608536379,1.0,Codes indicating the patient has chosen not to receive hypertension quality indicator care,1.0,0.5626156521294167,59
+59,59997006,Endocrine hypertension,disorder,0.11628600523508684,0.47106393348964526,0.08958797346140275,1.0,Hypertension diagnosis codes,1.0,0.5608225667612088,60
+76,39018007,Renal arterial hypertension,disorder,0.10476392959233996,0.4196890914819381,0.1716993602242573,1.0,Hypertension diagnosis codes,1.0,0.5608004766488396,61
+295,163034007,Standing blood pressure,observable entity,0.027663184750168483,0.0759108775768274,0.7204054204153996,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5604657061345808,62
+13,161501007,History of hypertension,situation,0.17516346622694076,0.7335878354374298,0.6628718914450464,0.0,,1.0,0.5591531070362336,63
+81,84094009,Rebound hypertension,disorder,0.10237275137702304,0.40902726223926084,0.1716993602242573,1.0,Hypertension diagnosis codes,1.0,0.5565357449517687,64
+144,386534000,Arterial blood pressure,observable entity,0.07270861973834764,0.27676028851980566,0.38262728463469603,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5563609365665962,65
+74,74451002,Secondary diastolic hypertension,disorder,0.10512141466416804,0.42128305247080233,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.5531705800163182,66
+101,129171000119106,Chronic kidney disease stage 3 due to hypertension,disorder,0.09015942242526971,0.3545702473107513,0.2418140953475739,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.552281622761194,67
+336,163035008,Sitting blood pressure,observable entity,0.021091097486556333,0.046607134458157444,0.7196971526581368,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5485671419477972,68
+85,96751000119106,Hypertensive heart AND chronic kidney disease stage 1,disorder,0.09977930715139094,0.39746356560344487,0.15222612188617116,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5470419567129208,69
+91,65518004,Labile diastolic hypertension,disorder,0.09678145171741277,0.38409667286137833,0.1716993602242573,1.0,Hypertension diagnosis codes,1.0,0.5465635092006157,70
+408,400974009,Standing systolic blood pressure,observable entity,0.014619124698034312,0.017749783595528396,0.7573663938869,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5464415119099364,71
+299,163026001,On examination - blood pressure borderline raised,finding,0.02725515213038158,0.07409153425488532,0.6445166477281787,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5407657756339989,72
+117,762463000,Diastolic hypertension co-occurrent with systolic hypertension,disorder,0.08286482759915212,0.32204497423307116,0.24563274428680262,1.0,Hypertension diagnosis codes,1.0,0.5402261757649292,73
+281,314956000,Borderline blood pressure,finding,0.029594389350486916,0.08452176803634046,0.6165671567831721,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5379504964103292,74
+296,271650006,Diastolic blood pressure,observable entity,0.02763161067097593,0.07577009449395662,0.6187635484066356,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5349989248992415,75
+103,117681000119102,Chronic kidney disease stage 1 due to hypertension,disorder,0.09006789644693843,0.3541621496014353,0.1716993602242573,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5345896998966385,76
+18,185264001,Seen in hypertension clinic,finding,0.1626282207277807,0.6776954531085075,0.6518501863236478,0.0,,1.0,0.534040727824315,77
+2,697929007,Intermittent hypertension,disorder,0.19874768642309376,0.8387455886079758,0.39041615251955275,0.0,,1.0,0.5331022735730785,78
+104,96731000119100,Hypertensive heart AND chronic kidney disease stage 3,disorder,0.08893193354861766,0.34909709741488903,0.1716993602242573,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.53256367902202,79
+106,129181000119109,Chronic kidney disease stage 2 due to hypertension,disorder,0.08754060193455193,0.3428934025191737,0.1791759469228055,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5319513477383708,80
+350,198081000000101,Ambulatory systolic blood pressure,observable entity,0.019206556714005542,0.038204309528968056,0.6656971803384543,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5317060188962007,81
+239,6797001,Mean blood pressure,observable entity,0.03998732424916783,0.13086197660390259,0.5135296455044829,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5307272020176818,82
+358,163027005,On examination - blood pressure reading raised,finding,0.018278208577306537,0.03406497384589746,0.6676944649144685,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5305496057669761,83
+233,170581003,On examination - initial high blood pressure,finding,0.04082043810790253,0.13457667994330216,0.4951768775643085,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.527624891368398,84
+489,335661000000109,Self measured blood pressure reading,observable entity,0.010923423423423423,0.0012713230318419668,0.6991596491820705,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5252984415082544,85
+98,96741000119109,Hypertensive heart AND chronic kidney disease stage 2,disorder,0.09170152159764644,0.3614461873581457,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5245521658532379,86
+151,57684003,Parenchymal renal hypertension,disorder,0.0709951347688929,0.269120170339907,0.2651652454029538,1.0,Hypertension diagnosis codes,1.0,0.5239393794867012,87
+243,908651000000101,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011) with evidence of end organ damage,National Institute for Health and Clinical Excellence 2011) with evidence of end organ damage (disorder,0.038227021536493315,0.12301310661264192,0.48705137224188644,1.0,Hypertension diagnosis codes,1.0,0.5209680857055283,88
+451,198091000000104,Ambulatory diastolic blood pressure,observable entity,0.012724791265253693,0.009303294973464432,0.6655922122531672,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5201193710526776,89
+19,302192008,On treatment for hypertension,regime/therapy,0.1623210794815843,0.6763259660918759,0.5964635582087302,0.0,,1.0,0.5196462759889329,90
+283,271651005,Stable blood pressure,finding,0.029523551838471704,0.08420591643973238,0.5350508635344605,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.517445082459508,91
+314,716579001,Baseline systolic blood pressure,observable entity,0.02407151719483551,0.059896284466983085,0.5671193111643704,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5157383415778858,92
+120,284981000119102,Chronic kidney disease stage 2 due to benign hypertension,disorder,0.08168970194636307,0.31680530243927896,0.15222612188617116,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5147786514472543,93
+472,431856006,Chronic kidney disease stage 2,disorder,0.011602819898909284,0.00430062848607678,0.6521054740382654,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5147466199039971,94
+276,928021000000108,Baseline blood pressure,observable entity,0.030589763694786526,0.08895996140205649,0.5147359250308233,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5142679658185284,95
+277,163028000,On examination - blood pressure reading very high,finding,0.030333782432961014,0.0878185874611991,0.5163412661089462,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5142127515117162,96
+427,163033001,Lying blood pressure,observable entity,0.013709677419354839,0.013694723404536768,0.6298552043820368,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5129416904573239,97
+253,251080003,Labile blood pressure,finding,0.037403259222398774,0.11934010011184264,0.4584811269348812,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5123563217784574,98
+136,284991000119104,Chronic kidney disease stage 3 due to benign hypertension,disorder,0.07730569828854698,0.29725782659682587,0.1716993602242573,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.5118279706947947,99
+332,716632005,Baseline diastolic blood pressure,observable entity,0.021632737847943496,0.049022210426590246,0.5671667264427545,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5114005657813248,100
+211,86041002,Pre-existing hypertension in obstetric context,disorder,0.04804884775607678,0.16680684533678383,0.3780300581384278,1.0,Hypertension diagnosis codes,1.0,0.5112302526693205,101
+333,170582005,On examination - check high blood pressure,finding,0.021336644840821855,0.04770198550079426,0.5597055209292596,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5090071744326327,102
+289,723232008,Average blood pressure,observable entity,0.028169014084507043,0.07816627868165056,0.5101629378042614,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5088072459237256,103
+181,8762007,Chronic hypertension in obstetric context,disorder,0.06045041356311454,0.2221031742049092,0.2699081350758876,1.0,Hypertension diagnosis codes,1.0,0.5063183034509355,104
+188,1078301000112109,Multiple drug intolerant hypertension,disorder,0.05852840623161643,0.213533292696144,0.28279959054099263,1.0,Hypertension diagnosis codes,1.0,0.5061132147137057,105
+465,314453003,Average diastolic blood pressure,observable entity,0.011902268760907504,0.005635816559089523,0.6090790068958734,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5045240783476042,106
+124,285851000119102,Malignant hypertensive chronic kidney disease stage 1,disorder,0.08034863527475375,0.31082572979004874,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5043039828259991,107
+140,129161000119100,Chronic kidney disease stage 5 due to hypertension,disorder,0.07399563592666183,0.28249885988369233,0.1629048269010741,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.5037257506787455,108
+492,314440001,Average systolic blood pressure,observable entity,0.01086765481281856,0.0010226609289666264,0.611907869056395,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.5033860316356854,109
+174,72022006,Essential hypertension in obstetric context,disorder,0.0626484820742041,0.23190396235981328,0.23767950955531822,1.0,Hypertension diagnosis codes,1.0,0.5021814623327548,110
+138,428575007,Hypertension secondary to kidney transplant,disorder,0.07629441020781484,0.2927486767714993,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.501756829736597,111
+16,64715009,Hypertensive heart disease,disorder,0.16454954319255627,0.6862622809209807,0.5051189697024022,0.0,,1.0,0.5007846547939928,112
+177,12763006,Decreased blood pressure,finding,0.062001311907466945,0.22901834816154573,0.2354765100656167,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.5004764667810224,113
+132,284971000119100,Chronic kidney disease stage 1 due to benign hypertension,disorder,0.07815400849350743,0.3010402876832364,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.5003898059832742,114
+135,1208845005,Secondary hypertension due to congenital heart disorder,disorder,0.0776047258695895,0.2985911362545937,0.11989476363991854,1.0,Hypertension diagnosis codes,1.0,0.49941014541181716,115
+343,840580004,Peripheral arterial disease,disorder,0.019608333901752057,0.0399957610159032,0.530218983177176,1.0,Peripheral arterial disease (PAD) diagnostic codes,1.0,0.4985530502006552,116
+137,96711000119105,Hypertensive heart AND chronic kidney disease stage 5,disorder,0.07706447689060861,0.29618226420752986,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.4984465965929916,117
+34,736286003,Hypertension clinical management plan,record artifact,0.13905588027822413,0.5725906695697716,0.6707927520725538,0.0,,1.0,0.49673445584604714,118
+27,170586008,Treatment for hypertension started,situation,0.1529010585954655,0.6343238043513129,0.5693062825032873,0.0,,1.0,0.49605609236634696,119
+190,129151000119102,Chronic kidney disease stage 4 due to hypertension,disorder,0.05818592158388378,0.21200621587310595,0.2418140953475739,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.49525601018613585,120
+39,715051000000108,Hypertension screening administration,record artifact,0.1362575506080055,0.5601134259592889,0.6822130341636063,0.0,,1.0,0.49459862892461715,121
+269,198997005,Pre-eclampsia or eclampsia with pre-existing hypertension,disorder,0.03299525631098277,0.09968561595767317,0.41631373936983823,1.0,Hypertension diagnosis codes,1.0,0.4939526812255288,122
+172,18050000,Increased systolic arterial pressure,finding,0.06299037484582502,0.23342840011479873,0.20126758453675747,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4936882561801089,123
+130,285861000119100,Malignant hypertensive chronic kidney disease stage 2,disorder,0.07841048131536675,0.3021838534009799,0.08958797346140275,1.0,Chronic kidney disease (CKD) stage 1-2 codes,1.0,0.49327053472574267,124
+26,713661000000102,Hypertension clinic administration,record artifact,0.15354768847773415,0.637207009519292,0.5503634893652872,0.0,,1.0,0.4924736761490386,125
+150,427889009,Hypertension associated with transplantation,disorder,0.07103464960939887,0.26929635983482947,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.492375902961929,126
+164,18352002,Abnormal systolic arterial pressure,finding,0.0659219195668416,0.24649962543482704,0.1716993602242573,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4915246902299951,127
+341,1285115008,Average home blood pressure,observable entity,0.019801980198019802,0.04085919467009863,0.4823684372270233,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.48693578717479524,128
+176,96721000119103,Hypertensive heart AND chronic kidney disease stage 4,disorder,0.062146835601781435,0.22966721187634792,0.1716993602242573,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.4847917248066035,129
+215,40511000119107,Postpartum pre-existing essential hypertension,disorder,0.04612777021031111,0.15824110957367993,0.28191773346668725,1.0,Hypertension diagnosis codes,1.0,0.4837758771961438,130
+143,720568003,Brachydactyly and arterial hypertension syndrome,disorder,0.07291816391816275,0.2776946079484767,0.08958797346140275,1.0,Hypertension diagnosis codes,1.0,0.4834748365447413,131
+308,163037000,On examination - blood pressure labile,finding,0.025109560708080347,0.06452473190506681,0.4229887960273143,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4815570917688553,132
+77,401118009,Hypertension annual review,procedure,0.10432901537230622,0.4177498879882339,0.8560362418396756,0.0,,1.0,0.48110901565521247,133
+187,49844009,Abnormal diastolic arterial pressure,finding,0.05863451494808571,0.21400641218548544,0.1791759469228055,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4803965516048956,134
+191,63287004,Benign essential hypertension in obstetric context,disorder,0.05811529654738798,0.21169131166623723,0.1791759469228055,1.0,Hypertension diagnosis codes,1.0,0.4794705113971962,135
+175,1208839002,Secondary hypertension due to renal tubular disorder,disorder,0.0622324369508461,0.23004889274012633,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.47667691612404783,136
+167,153851000119106,Malignant hypertensive chronic kidney disease stage 5,disorder,0.06474664073034439,0.24125927062270994,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.4764773991590636,137
+228,397748008,Hypertension with albuminuria,disorder,0.0418156193971144,0.13901401251145545,0.2710267499636143,1.0,Hypertension diagnosis codes,1.0,0.4733622924954858,138
+202,23154005,Increased diastolic arterial pressure,finding,0.052799254275297275,0.18798804497167468,0.19143206982445476,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4730532354447836,139
+161,285871000119106,Malignant hypertensive chronic kidney disease stage 3,disorder,0.06698690914836818,0.2512482204959282,0.08958797346140275,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.472896281563722,140
+168,285881000119109,Malignant hypertensive chronic kidney disease stage 4,disorder,0.06456343061773341,0.2404423700154371,0.08958797346140275,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.4685739413715255,141
+236,67359005,Pre-eclampsia added to pre-existing hypertension,disorder,0.040397172162592594,0.1326894139903808,0.2599248515632913,1.0,Hypertension diagnosis codes,1.0,0.46805697848697514,142
+4,52698002,Transient hypertension,disorder,0.1939189083825879,0.817214944597889,0.1629048269010741,0.0,,1.0,0.4676121845644241,143
+439,163036009,On examination - blood pressure decreased,finding,0.01325488061098357,0.011666867061622396,0.43572837754182425,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.463598841210105,144
+387,198942000,"Benign essential hypertension complicating pregnancy, childbirth and the puerperium",disorder,0.01616161616161616,0.02462747279813654,0.405551391909684,1.0,Hypertension diagnosis codes,1.0,0.46123883709667557,145
+183,69909000,Eclampsia added to pre-existing hypertension,disorder,0.05999275136654763,0.22006254161660238,0.08958797346140275,1.0,Hypertension diagnosis codes,1.0,0.4604220100119917,146
+197,285011000119108,Chronic kidney disease stage 5 due to benign hypertension,disorder,0.05518513878532467,0.19862627054420454,0.11989476363991854,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.4594241991276614,147
+279,862121000000109,Unusual variability in blood pressure,finding,0.029851874136013114,0.08566984591622524,0.29581010313037176,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.458220464149083,148
+12,89620005,Hyperextension,finding,0.17948323156613932,0.7528488842877208,0.21972245773362195,0.0,,1.0,0.45607016814849377,149
+442,2181371000000107,Average ambulatory blood pressure,observable entity,0.01314722328936697,0.011186842623273265,0.39966411640507954,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.45439076615057916,150
+60,713641000000103,Hypertension monitoring administration,record artifact,0.11574193467003412,0.46863802168457713,0.6672954224049421,0.0,,1.0,0.45427906427506637,151
+36,38481006,Hypertensive renal disease,disorder,0.1375862805272352,0.5660379912709488,0.5082752801616197,0.0,,1.0,0.45348401654878445,152
+431,722500002,Preoperative blood pressure measurement,procedure,0.013560247542773934,0.013028442732667738,0.3805673858701811,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.45035322356061236,153
+234,14973001,Renal sclerosis with hypertension,disorder,0.040743526290955324,0.13423374412455708,0.1856786033352154,1.0,Hypertension diagnosis codes,1.0,0.4501131484836267,154
+274,12763006,Finding of decreased blood pressure,finding,0.03115081994750465,0.0914616093025348,0.2474379945189084,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.44844414235074104,155
+218,285001000119105,Chronic kidney disease stage 4 due to benign hypertension,disorder,0.045439089657238335,0.1551704081041781,0.13862943611198905,1.0,Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.44672552226966855,156
+227,81010002,Decreased systolic arterial pressure,finding,0.04191987900644069,0.13947888716798446,0.1629048269010741,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.44651776159246226,157
+235,1204139007,Hypertension due to congenital adrenal hyperplasia,disorder,0.04055226863871492,0.13338096100012053,0.15222612188617116,1.0,Hypertension diagnosis codes,1.0,0.44140891487159095,158
+232,111438007,Hypertension secondary to renal disease in obstetric context,disorder,0.041112790424506274,0.13588022580967213,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.43900944935186614,159
+298,199008003,"Pre-existing secondary hypertension complicating pregnancy, childbirth and puerperium",disorder,0.027267443413336402,0.07414633885255116,0.23317195470560334,1.0,Hypertension diagnosis codes,1.0,0.43795152421742134,160
+420,251070002,Non-invasive systolic arterial pressure,observable entity,0.013910391742904059,0.014589672108290172,0.3258096538021482,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4372882822938531,161
+498,174255007,Non-invasive diastolic arterial pressure,observable entity,0.010648833702101427,4.697735079810106e-05,0.33961722137354045,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4349230962837044,162
+262,723237002,Non-invasive blood pressure,observable entity,0.03453844504648855,0.10656641416911264,0.1629048269010741,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4333527723929136,163
+271,23717007,Benign essential hypertension complicating AND/OR reason for care during pregnancy,disorder,0.032128594464348126,0.09582132823508817,0.1791759469228055,1.0,Hypertension diagnosis codes,1.0,0.43312251802473667,164
+256,367821000119106,Hypertension due to compression of renal parenchyma,disorder,0.03652527797357789,0.11542534123137159,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.4308274955205459,165
+99,401048005,Hypertension six month review,procedure,0.09137034272576151,0.3599695209356258,0.744607339958439,0.0,,1.0,0.43013964336386,166
+15,702867002,Hypertension clinic,environment,0.16650994935535826,0.6950033758423882,0.20554369320866556,0.0,,1.0,0.42938727363912177,167
+419,990231000000105,Measurement of blood pressure using large adult size blood pressure cuff,procedure,0.013986013986013986,0.014926857951579317,0.2908555579981602,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.42868463268017176,168
+48,308428001,Hypertension screening call,procedure,0.12558639513627795,0.5125326824024808,0.4930837742360844,0.0,,1.0,0.42828401652001347,169
+268,42689008,Decreased diastolic arterial pressure,finding,0.033033441865770605,0.09985587840907764,0.15222612188617116,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.42799888183517387,170
+38,308429009,Hypertension screening status,finding,0.13697363140250005,0.5633063001273272,0.40760990079308934,0.0,,1.0,0.4272249952492032,171
+294,704667004,Hypertension concurrent and due to end stage renal disease on dialysis,disorder,0.02769696792914719,0.0760615106343045,0.1856786033352154,1.0,Hypertension diagnosis codes,1.0,0.42684425508752566,172
+430,12929001,Normal systolic arterial pressure,finding,0.013657848618962744,0.013463628199631648,0.27917481543908496,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4251791551396239,173
+375,707303003,Post exercise systolic blood pressure response abnormal,finding,0.016850990414001725,0.02770126734684567,0.25407021824922316,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.42459806150104407,174
+272,71874008,Benign essential hypertension complicating AND/OR reason for care during childbirth,disorder,0.031929146915632596,0.09493202785017575,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.4226301701680676,175
+426,251076008,Non-invasive arterial pressure,observable entity,0.013753600614974127,0.01389056895401769,0.2626136714023315,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.42120964543218997,176
+478,816161000000103,Measurement of blood pressure using non-invasive blood pressure monitor,procedure,0.01131970432684873,0.0030382675855311703,0.2782260203661347,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4207718121257461,177
+405,53813002,Normal diastolic arterial pressure,finding,0.014805466216124524,0.018580646570932252,0.2508639918407462,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.4201482565885595,178
+82,170579000,Hypertension:follow-up default,finding,0.10204093422487984,0.4075477498410294,0.6194220017303573,0.0,,1.0,0.41787460036900115,179
+80,473225006,Hypertension medication review,procedure,0.10253120789098721,0.40973379104729957,0.6127314724569908,0.0,,1.0,0.41707638453316753,180
+301,140121000119100,Hypertension in chronic kidney disease stage 3 due to type 2 diabetes mellitus,disorder,0.02646943571270182,0.07058816749417762,0.15222612188617116,1.0,Hypertension diagnosis codes; Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.41629179746921385,181
+322,271870002,Low blood pressure reading,disorder,0.022917757988475642,0.054751881776050504,0.5718567269491139,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,0.0,0.4148649344476987,182
+386,78808002,Essential hypertension complicating AND/OR reason for care during pregnancy,disorder,0.016171605118474187,0.02467201174201389,0.20948273710132126,1.0,Hypertension diagnosis codes,1.0,0.4122394889721359,183
+20,170602001,On treatment for hypertension,regime/therapy,0.16102723652111733,0.6705569553912198,0.1716993602242573,0.0,,1.0,0.4111476222125523,184
+327,1260271009,Hemorrhagic cerebral infarction due to hypertension,disorder,0.0220322569991919,0.05080359373901109,0.15222612188617116,1.0,Stroke diagnosis codes; Non-haemorrhagic stroke codes,1.0,0.4083779679671472,185
+149,160357008,Family history: Hypertension,situation,0.07146406162628215,0.27121103000430336,0.7958040587625,0.0,,1.0,0.40743542669234634,186
+270,271871003,Blood pressure reading labile,finding,0.032800403349307096,0.0988168020016458,0.46582952459094207,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,0.0,0.40598410194839385,187
+353,71421000119105,Hypertension in chronic kidney disease due to type 2 diabetes mellitus,disorder,0.01874519729138307,0.036147191681376326,0.1629048269010741,1.0,Hypertension diagnosis codes,1.0,0.4051850833978191,188
+297,140131000119102,Hypertension in chronic kidney disease stage 2 due to type 2 diabetes mellitus,disorder,0.027531576979170184,0.0753240624359044,0.08958797346140275,1.0,Chronic kidney disease (CKD) stage 1-2 codes; Hypertension diagnosis codes,1.0,0.4025266183397125,189
+406,723236006,Minimum blood pressure,observable entity,0.014768968791957297,0.018417911187272457,0.1791759469228055,1.0,Home and ambulatory blood pressure recording codes; Blood pressure (BP) recording codes,1.0,0.40216115120561036,190
+49,234072000,Venous hypertension,disorder,0.12487775722248623,0.5093729946873043,0.3906189102994305,0.0,,1.0,0.4014039254497793,191
+417,199006004,"Pre-existing hypertensive heart disease complicating pregnancy, childbirth and the puerperium",disorder,0.014213943950786057,0.015943156255119682,0.1791759469228055,1.0,Hypertension diagnosis codes,1.0,0.40117124923274927,192
+328,24042004,Chronic hypertension complicating AND/OR reason for care during puerperium,disorder,0.022001005387616568,0.05066424848066091,0.11989476363991854,1.0,Hypertension diagnosis codes,1.0,0.400239390302244,193
+443,251078009,Post-vasodilatation arterial pressure,observable entity,0.013127305349566075,0.011098032148310438,0.1791759469228055,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,1.0,0.39923319959002557,194
+32,699536006,Hyperextension injury,disorder,0.14062818960083023,0.5796013111885828,0.2675929066738033,0.0,,1.0,0.3987387511438839,195
+363,140111000119107,Hypertension in chronic kidney disease stage 4 due to type 2 diabetes mellitus,disorder,0.017740005921974628,0.03166522598421675,0.13862943611198905,1.0,Hypertension diagnosis codes; Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.39732344942168396,196
+78,6962006,Hypertensive retinopathy,disorder,0.10432329136417468,0.4177243656758896,0.5208469861952,0.0,,1.0,0.39730149281915583,197
+105,697930002,Labile hypertension due to being in a clinical environment,disorder,0.08784161412162782,0.3442355611746893,0.634400396679054,0.0,,1.0,0.39629432363963923,198
+86,170587004,Hypertensive treatment changed,situation,0.09877974998757734,0.3930067218054334,0.5537062942872557,0.0,,1.0,0.3956292622939873,199
+63,308502002,Hypertension monitoring status,finding,0.11184055656218571,0.45124248548800555,0.45078313964863226,0.0,,1.0,0.3931927791073603,200
+401,9901000,Essential hypertension complicating AND/OR reason for care during puerperium,disorder,0.014980044811810193,0.0193590608123736,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.3924009833529467,201
+486,8218002,Chronic hypertension complicating AND/OR reason for care during childbirth,disorder,0.010999095814832093,0.0016087324772844696,0.1629048269010741,1.0,Hypertension diagnosis codes,1.0,0.3913696997161823,202
+374,18416000,Essential hypertension complicating AND/OR reason for care during childbirth,disorder,0.01700916299162541,0.0284065301343265,0.11989476363991854,1.0,Hypertension diagnosis codes,1.0,0.39133630296371025,203
+377,35303009,Benign essential hypertension complicating AND/OR reason for care during puerperium,disorder,0.01669983479015511,0.02702729188144551,0.11989476363991854,1.0,Hypertension diagnosis codes,1.0,0.39078460766255785,204
+23,194792003,Secondary hypertension NOS,disorder,0.15676345424652613,0.6515455248552402,0.11989476363991854,0.0,,1.0,0.39059190085207574,205
+429,10759031000119106,Pre-existing hypertensive heart disease in mother complicating pregnancy,disorder,0.013663467392076906,0.013488681288152112,0.13862943611198905,1.0,Hypertension diagnosis codes,1.0,0.3900528315432581,206
+25,449759005,Complication of systemic hypertensive disorder,disorder,0.15531985175178317,0.6451087635989436,0.11989476363991854,0.0,,1.0,0.3880171963495571,207
+160,160273004,No family history: Hypertension,situation,0.06722246383233467,0.25229851603712894,0.7430218785465066,0.0,,1.0,0.3866748760514782,208
+368,163024003,On examination - blood pressure borderline low,disorder,0.01748478701825558,0.03052725125965397,0.48835761162894353,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,0.0,0.38430030341109744,209
+55,86234004,Hypertensive heart AND renal disease,disorder,0.11984244197280289,0.48692143878432576,0.35718088013520605,0.0,,1.0,0.3840637955475318,210
+312,198999008,Pre-eclampsia or eclampsia with pre-existing hypertension - delivered,disorder,0.02437925890345208,0.061268448836456796,0.43638080891605335,1.0,Hypertension diagnosis codes,0.0,0.3836025817635961,211
+381,140101000119109,Hypertension in chronic kidney disease stage 5 due to type 2 diabetes mellitus,disorder,0.016435123857942442,0.025846993926302363,0.08958797346140275,1.0,Hypertension diagnosis codes; Chronic kidney disease (CKD) stage 3-5 codes,1.0,0.3827357909358716,212
+116,308116003,Antihypertensive therapy,procedure,0.08300961519733269,0.3226905558289431,0.609109741295292,0.0,,1.0,0.3813536576554003,213
+64,268607006,Hypertension risk level,observable entity,0.11156867687483304,0.4500302233560831,0.4011612342358335,0.0,,1.0,0.38030239790139164,214
+153,270440008,Hypertension monitoring check done,finding,0.06958993766504644,0.2628546517442845,0.6915628465277722,0.0,,1.0,0.3780325723296568,215
+490,163023009,On examination - blood pressure reading low,disorder,0.010874704491725768,0.0010540941664572074,0.5102554755860798,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,0.0,0.3779855065631028,216
+425,71701000119105,Hypertension in chronic kidney disease due to type 1 diabetes mellitus,disorder,0.01376326191788642,0.01393364694847784,0.08958797346140275,1.0,Hypertension diagnosis codes,1.0,0.3779704521447418,217
+107,308503007,Hypertension monitoring call,procedure,0.08752580669329409,0.34282743322634357,0.5588243613885514,0.0,,1.0,0.37683706363767533,218
+156,4210003,Ocular hypertension,disorder,0.06920856283706218,0.2611541706729125,0.6855153348351087,0.0,,1.0,0.37584050197794217,219
+41,39155009,Hypertension education,procedure,0.13434845579977325,0.551601119045872,0.20948273710132126,0.0,,1.0,0.37301113189367907,220
+494,717824007,"Progressive arterial occlusive disease, hypertension, heart defect, bone fragility, brachysyndactyly syndrome",disorder,0.010767010767010768,0.0005739074133058764,0.08958797346140275,1.0,Learning disability (LD) codes,1.0,0.372626556330673,221
+205,443402002,Lifestyle education regarding hypertension,procedure,0.05066228545295346,0.1784596892285478,0.797957756741253,0.0,,1.0,0.37087331487673236,222
+108,170574005,Yearly observation of borderline hypertension,regime/therapy,0.08722879039332053,0.34150309150546093,0.5337503407641206,0.0,,1.0,0.37003882179321457,223
+171,812021000000106,Hypertension self-management plan agreed,finding,0.06392273311731042,0.23758561626033706,0.6889760828437999,0.0,,1.0,0.36727826721508483,224
+131,308427006,Hypertension screening recall,procedure,0.078154495825521,0.30104246060814843,0.574743675218124,0.0,,1.0,0.36410290304779036,225
+94,170588009,Treatment for hypertension stopped,situation,0.09363585114556773,0.3700710113912922,0.46151205168412596,0.0,,1.0,0.3634064174775484,226
+110,401047000,Hypertension treatment declined,situation,0.08635946928657964,0.3376269466251856,0.5130947996550506,0.0,,1.0,0.3633244785638369,227
+42,827069000,Stage 1 hypertension,finding,0.1326462306298997,0.5440112062666718,0.1791759469228055,0.0,,1.0,0.36239846923737007,228
+118,766211000000109,Hypertension 9 month review,regime/therapy,0.08233024194909891,0.3196613539408055,0.5372430376941681,0.0,,1.0,0.3621753009998643,229
+53,36221001,Benign hypertensive heart disease,disorder,0.1202861037898573,0.4888996462239176,0.25852419975190755,0.0,,1.0,0.360190908427544,230
+71,49220004,Hypertensive renal failure,disorder,0.10664892989558712,0.428093965375017,0.3355261554726214,0.0,,1.0,0.3551191250181621,231
+126,46973005,Blood pressure taking,procedure,0.07997802278764307,0.3091732360413742,0.5232564928563734,0.0,,1.0,0.35448341763064306,232
+409,163022004,On examination - blood pressure reading very low,disorder,0.014547185780787135,0.017429021033089766,0.38812980242700346,1.0,Blood pressure recording codes excluding home and ambulatory blood pressure; Blood pressure (BP) recording codes,0.0,0.35400405901998677,233
+47,473392002,Hypertensive nephrosclerosis,disorder,0.1264813732978536,0.5165232274289963,0.1856786033352154,0.0,,1.0,0.35302894180540234,234
+69,54225002,Malignant hypertensive heart disease,disorder,0.10719257585236884,0.43051798392894575,0.31823753784259556,0.0,,1.0,0.3517665780322272,235
+37,21751000000104,Hypertension screening administration,administrative concept,0.13750902452844202,0.5656935208078819,0.08958797346140275,0.0,,1.0,0.3486744016885035,236
+50,46113002,Hypertensive heart failure,disorder,0.12468466901500833,0.5085120494496316,0.1791759469228055,0.0,,1.0,0.348198806510554,237
+410,198944004,"Benign essential hypertension complicating pregnancy, childbirth and the puerperium - delivered",disorder,0.014496314496314496,0.017202195217711946,0.36152815767046464,1.0,Hypertension diagnosis codes,0.0,0.34726291750470095,238
+189,45007003,Low blood pressure,disorder,0.0582277604983307,0.21219276799150288,0.6466775601022388,0.0,,1.0,0.34654649722216085,239
+364,199002002,Pre-eclampsia or eclampsia with pre-existing hypertension - not delivered,disorder,0.017702461366511414,0.031497821632346656,0.31823753784259556,1.0,Hypertension diagnosis codes,0.0,0.3421585131135876,240
+45,827068008,Stage 2 hypertension,finding,0.12922477650459663,0.528755563917655,0.11989476363991854,0.0,,1.0,0.3414759164770417,241
+178,183856001,Referral to hypertension clinic,procedure,0.061245814762376484,0.22564972364720057,0.5821981249633992,0.0,,1.0,0.3358094206997301,242
+90,275516004,Cardiomegaly - hypertensive,disorder,0.09737258373829509,0.38673242314805895,0.32236529312706064,0.0,,1.0,0.3352842925409888,243
+184,70995007,Pulmonary hypertension,disorder,0.05969138733529017,0.21871881415180275,0.5856424759064005,0.0,,1.0,0.33389814463732126,244
+479,198945003,"Benign essential hypertension complicating pregnancy, childbirth and the puerperium - delivered with postnatal complication",disorder,0.011311417462000707,0.00300131796069735,0.3146709639423241,1.0,Hypertension diagnosis codes,0.0,0.32986826816986,245
+444,198947006,"Benign essential hypertension complicating pregnancy, childbirth and the puerperium with postnatal complication",disorder,0.013120342476613287,0.011066985962800072,0.2930393111732933,1.0,Hypertension diagnosis codes,0.0,0.32768662217844335,246
+139,423674003,Chronic peripheral venous hypertension,disorder,0.07480651034302044,0.2861144015899073,0.4507223567576067,0.0,,1.0,0.3271263498253646,247
+497,199003007,Pre-eclampsia or eclampsia with pre-existing hypertension with postnatal complication,disorder,0.010749063068420784,0.0004938818859571831,0.3066699021498324,1.0,Hypertension diagnosis codes,0.0,0.326865028291841,248
+317,135840009,Blood pressure monitoring,regime/therapy,0.023452184647545934,0.05713479315640813,0.8142923327127866,0.0,,1.0,0.3264270004407599,249
+346,198946002,"Benign essential hypertension complicating pregnancy, childbirth and the puerperium - not delivered",disorder,0.019499302269142094,0.03950960877451384,0.2418140953475739,1.0,Hypertension diagnosis codes,0.0,0.326257367346699,250
+57,251067001,Cardiovascular pressure,observable entity,0.11783976608257496,0.47799187082771616,0.13862943611198905,0.0,,1.0,0.3258541073590837,251
+62,23130000,Paroxysmal hypertension,disorder,0.11292395454840895,0.4560731602812859,0.1716993602242573,0.0,,1.0,0.3253541041685787,252
+201,185673004,Blood pressure abnormal - 1st recall,procedure,0.05292410983391453,0.18854475322430478,0.5927657934463333,0.0,,1.0,0.3236093496513053,253
+68,502541000000105,"[D]Blood pressure raised, hypertension not diagnosed",situation,0.11034221102719075,0.4445616349607156,0.1791759469228055,0.0,,1.0,0.32261864071498764,254
+95,193003,Benign hypertensive renal disease,disorder,0.093519415140368,0.3695518443977211,0.29647945716949475,0.0,,1.0,0.32194060205146213,255
+125,275516004,Cardiomegaly due to hypertension,disorder,0.08031230224952696,0.31066372743139703,0.3887637923243431,0.0,,1.0,0.3214564390536446,256
+66,185716009,Attends hypertension monitoring,finding,0.1108793525397112,0.4469566513793842,0.5691357134337189,0.0,,0.0,0.3210665889101834,257
+192,185718005,Hypertension monitoring offer default,finding,0.05711478349016362,0.20723020571316997,0.5505290222836915,0.0,,1.0,0.32052433785619083,258
+112,65443008,Malignant hypertensive renal disease,disorder,0.086093350657342,0.3364403720047527,0.33429304735341797,0.0,,1.0,0.3181494106402556,259
+173,763324001,Hypertension monitoring declined,situation,0.06282928824547855,0.23271014422940467,0.499828398777607,0.0,,1.0,0.3180411573861636,260
+264,315612005,Target systolic blood pressure,observable entity,0.034240352483466234,0.10523727358682664,0.7022854979063833,0.0,,1.0,0.31766628391132645,261
+206,48194001,Pregnancy-induced hypertension,disorder,0.0497737687557774,0.17449795469789797,0.5906666857507819,0.0,,1.0,0.3174658533168546,262
+237,810981000000107,Hypertension self-management plan review,procedure,0.04016804034615486,0.1316677568486107,0.643747765467682,0.0,,1.0,0.3136040441063648,263
+114,288250001,Maternal hypertension,disorder,0.08476584814649624,0.33052127948408627,0.3173694604828005,0.0,,1.0,0.3115508769143347,264
+83,66052004,Benign hypertensive heart AND renal disease,disorder,0.10164927534840665,0.4058014140658089,0.19659128163621628,0.0,,1.0,0.31146838603537763,265
+109,129899009,Blood pressure alteration,finding,0.08656517481545492,0.33854415020670625,0.30213164168411905,0.0,,1.0,0.3109505705037122,266
+79,430221000000100,[V]Screening for hypertension,situation,0.10362409641232959,0.41460678241247473,0.5804031451291376,0.0,,0.0,0.31094349924727427,267
+145,395050009,Hypertension monitoring not required,finding,0.07231497177191737,0.2750050837538362,0.3920156491660082,0.0,,1.0,0.30800594579303653,268
+72,104931000119100,Chronic kidney disease due to hypertension,disorder,0.10630267256527663,0.4265500668457698,0.13862943611198905,0.0,,1.0,0.3052773857663052,269
+217,11399002,Pulmonary hypertensive arterial disease,disorder,0.04582438959968976,0.15688839054786058,0.5603206945790593,0.0,,1.0,0.30283552986390905,270
+97,77970009,Benign hypertensive heart disease without congestive heart failure,disorder,0.09195284327688923,0.3625667850668005,0.22821740957339182,0.0,,1.0,0.30208106642006816,271
+113,66610008,Malignant hypertensive heart AND renal disease,disorder,0.08579832040619918,0.33512488571478916,0.2663938084394791,0.0,,1.0,0.3006484063957855,272
+200,171225004,Risk factors present at hypertension screening,finding,0.05407849955252029,0.19369196725479293,0.47727272719939123,0.0,,1.0,0.296794968701765,273
+331,315613000,Target diastolic blood pressure,observable entity,0.021777475096967126,0.04966756752471865,0.7039829307571266,0.0,,1.0,0.2958627596991691,274
+141,194767001,Benign hypertensive heart disease with congestive cardiac failure,disorder,0.0730876763209483,0.27845043295618155,0.3330287574919843,0.0,,1.0,0.2946373625554687,275
+165,401047000,Hypertension treatment refused,situation,0.06566341649670931,0.2453470072088815,0.38573387369004636,0.0,,1.0,0.2945722713060642,276
+261,68267002,Benign intracranial hypertension,disorder,0.03495052746628849,0.10840381481356183,0.6033752869407688,0.0,,1.0,0.2942053476606169,277
+100,102941000000108,Excepted from hypertension quality indicators: Patient unsuitable,,0.09094850719681158,0.3580886329493815,0.19659128163621628,0.0,,1.0,0.29238327358880667,278
+158,206596003,Neonatal hypertension,disorder,0.06833027495204697,0.2572380445573593,0.35065078948198153,0.0,,1.0,0.2905579151934391,279
+335,49601007,Disorder of cardiovascular system,disorder,0.02111028643685744,0.04669269450138054,0.6743135749364683,0.0,,1.0,0.2872554715346693,280
+474,185665008,Blood pressure screening - first call,procedure,0.01152403618790716,0.003949346231818808,0.7419272204629512,0.0,,1.0,0.28706154360846536,281
+244,715280009,Telehealth hypertension monitoring,regime/therapy,0.0381514472235112,0.12267613448108494,0.5423365876985271,0.0,,1.0,0.2846546007170657,282
+186,234075003,Venous hypertension of lower limb,disorder,0.0587698341099034,0.21460977574380188,0.3902125691764056,0.0,,1.0,0.2833970525916222,283
+147,2324761000000101,Target blood pressure,observable entity,0.07161792098425371,0.2718970609289634,0.29581010313037176,0.0,,1.0,0.28271135015417825,284
+383,1085171000000104,Blood pressure monitoring invitation,procedure,0.016354980235296405,0.02548964807308734,0.6864339218817241,0.0,,1.0,0.281804339699666,285
+204,50490005,Hypertensive encephalopathy,disorder,0.051176935957988716,0.18075442233091352,0.43629971905072856,0.0,,1.0,0.28137669869504756,286
+157,1110081000000100,Primary ocular hypertension,disorder,0.06847275247945037,0.25787332596732004,0.3103287963362464,0.0,,1.0,0.28073152947098967,287
+129,36315003,Malignant hypertensive heart disease without congestive heart failure,disorder,0.07852286199211068,0.3026849384217221,0.23767950955531822,0.0,,1.0,0.2804938527575184,288
+252,938571000000104,Borderline hypertension monitoring first letter,procedure,0.03750663767200577,0.11980104583726882,0.5281681146916251,0.0,,1.0,0.2799624470078138,289
+241,237279007,Transient hypertension of pregnancy,disorder,0.03933790742581715,0.1279663449719587,0.5091524621877569,0.0,,1.0,0.2784746535357227,290
+449,837461000000101,High risk of cardiovascular disease,finding,0.012824355521109608,0.009747233901901556,0.6923233705801296,0.0,,1.0,0.276979736205793,291
+96,285831000119108,Malignant hypertensive chronic kidney disease,disorder,0.09264847261324144,0.36566846989851903,0.11989476363991854,0.0,,1.0,0.27624107886938726,292
+463,517251000000105,Understands importance of blood pressure monitoring and control,finding,0.011979833038732618,0.005981661582352809,0.6947752478389324,0.0,,1.0,0.27608647659267427,293
+198,385845001,Blood pressure taking assessment,procedure,0.05463196685129766,0.19615977738837934,0.3885533543032703,0.0,,1.0,0.2756022495311693,294
+213,763324001,Hypertension monitoring refused,situation,0.046796346624090976,0.16122217033851202,0.44354017219910624,0.0,,1.0,0.2753739111851814,295
+397,185666009,Blood pressure screening - second call,procedure,0.015301809781564858,0.020793752355573677,0.6617301985477072,0.0,,1.0,0.27375005057915625,296
+123,702817009,Prehypertension,finding,0.0804104715440748,0.3111014464807923,0.19659128163621628,0.0,,1.0,0.273588399001371,297
+92,5501000119106,Postoperative hypertension,disorder,0.09512015857088629,0.3766892685379211,0.08958797346140275,0.0,,1.0,0.27307270078051915,298
+169,385846000,Blood pressure taking management,procedure,0.0643589633835805,0.23953068776511524,0.3077429047008209,0.0,,1.0,0.2727480012812513,299
+221,938611000000108,Borderline hypertension monitoring second letter,procedure,0.04440428976821581,0.15055642339721334,0.4493660906425062,0.0,,1.0,0.2725640920195119,300
+275,88223008,Secondary pulmonary hypertension,disorder,0.031109917638242356,0.09127923333649748,0.531613364286239,0.0,,1.0,0.26941503440615877,301
+251,185675006,Blood pressure abnormal - third recall,procedure,0.03757940579979345,0.12012550569885998,0.48313763385957575,0.0,,1.0,0.26883461074443793,302
+303,34742003,Portal hypertension,disorder,0.02625578980396256,0.06963555920141903,0.561780144028974,0.0,,1.0,0.2682992596878111,303
+185,392570002,Blood pressure finding,finding,0.059556192041058116,0.2181160028965469,0.32236529312706064,0.0,,1.0,0.2678377244403839,304
+134,390925005,Did not attend hypertension clinic,finding,0.07794132615977302,0.30009197579636604,0.5898039901341816,0.0,,0.0,0.2674877878520918,305
+148,1110151000000107,Secondary ocular hypertension,disorder,0.07148811114705507,0.27131826244821183,0.23075602584206298,0.0,,1.0,0.2662163114398005,306
+285,185674005,Blood pressure abnormal - Second recall,procedure,0.029236686381513312,0.08292683548369097,0.5305897122426948,0.0,,1.0,0.2658181622541501,307
+152,83105008,Malignant hypertensive heart disease with congestive heart failure,disorder,0.06975025035416212,0.2635694569001015,0.23767950955531822,0.0,,1.0,0.2648476601488702,308
+388,185667000,Blood pressure screening - third call,procedure,0.016141962589580967,0.02453984109101172,0.6176644670377252,0.0,,1.0,0.264232053195836,309
+214,87179004,Arterial pulse pressure,observable entity,0.046529109828151394,0.1600306100158991,0.4001681529314974,0.0,,1.0,0.264054282239234,310
+323,717311000000102,Exception reporting - hypertension quality indicators,finding,0.0228834841071889,0.054599060766130664,0.5675620740463057,0.0,,1.0,0.26373014281802865,311
+166,255330009,Blood pressure rise,qualifier value,0.06530931518284047,0.24376813378201026,0.2612873336856601,0.0,,1.0,0.26282908693421914,312
+231,938631000000100,Borderline hypertension monitoring third letter,procedure,0.041587000535687535,0.13799464254288726,0.4293452901913769,0.0,,1.0,0.26253417956499914,313
+259,21681000175107,Antihypertensive therapy declined,situation,0.03625126574635691,0.11420357049160743,0.45946094376770363,0.0,,1.0,0.26054666413856886,314
+122,60899001,Hypertensive heart disease without congestive heart failure,disorder,0.08097127274711291,0.3136019571610838,0.13862943611198905,0.0,,1.0,0.2600981418924308,315
+133,108701000119102,Cardiomyopathy due to hypertension,disorder,0.07803263538750344,0.30049910705413113,0.15222612188617116,0.0,,1.0,0.2582561732931953,316
+128,422001004,Hypertensive choroidopathy,disorder,0.07914486727554995,0.30545834697721685,0.13862943611198905,0.0,,1.0,0.256840697818884,317
+121,185717000,Refuses hypertension monitoring,finding,0.08106311375601458,0.3140114595344797,0.11989476363991854,0.0,,1.0,0.25557827472377154,318
+287,422444006,Hyperextension injury of thumb,disorder,0.028702274242131065,0.08054398884398445,0.4866972004050695,0.0,,1.0,0.25389189563886116,319
+224,293495006,Antihypertensive adverse reaction,disorder,0.04299988436937792,0.14429443487039037,0.3759032090616539,0.0,,1.0,0.25169357621356964,320
+115,699282002,Hypertension diet assessment,procedure,0.08306517004488755,0.32293826480121407,0.08958797346140275,0.0,,1.0,0.25157229928583635,321
+180,194779001,Hypertensive heart and renal disease with (congestive) heart failure,congestive) heart failure (disorder,0.06065446904606329,0.22301302053141697,0.2418140953475739,0.0,,1.0,0.24965873204946026,322
+378,90708001,Kidney disease,disorder,0.016648482644360932,0.026798321992795845,0.553946099190276,0.0,,1.0,0.24920585359468736,323
+159,234073005,Venous hypertension of upper limb,disorder,0.0679348792902909,0.2554750471354462,0.1856786033352154,0.0,,1.0,0.24860966968798234,324
+146,5148006,Hypertensive heart disease with congestive heart failure,disorder,0.0722254756549954,0.27460603682776746,0.15222612188617116,0.0,,1.0,0.2478989452026498,325
+263,271645000,Blood pressure unrecordable,finding,0.034274933357300176,0.1053914634207413,0.41433866155656257,0.0,,1.0,0.24574125075743716,326
+142,428163005,Hypertensive left ventricular hypertrophy,disorder,0.07291991911621012,0.2777024340576928,0.13862943611198905,0.0,,1.0,0.2457383326510744,327
+360,56265001,Heart disease,disorder,0.01802763446599063,0.03294770940681351,0.525745468026784,0.0,,1.0,0.2446154507694214,328
+155,111411000119103,End stage renal disease due to hypertension,disorder,0.06924466127909745,0.2613151270677313,0.15222612188617116,0.0,,1.0,0.24258258129863533,329
+179,364090009,Systemic arterial pressure,observable entity,0.060907363560878565,0.22414063122814326,0.19659128163621628,0.0,,1.0,0.2388040729003114,330
+356,190507007,Primary hyperaldosteronism,disorder,0.018402311484248368,0.034618326161445515,0.49980561558209746,0.0,,1.0,0.23879873436010257,331
+367,42826002,Systemic arterial pressure monitoring,regime/therapy,0.017565485362095533,0.030887070513893205,0.4954759662383924,0.0,,1.0,0.23622381976515539,332
+361,423657003,Hyperextension injury of finger,disorder,0.017971848968333683,0.03269897200764091,0.48996465117591353,0.0,,1.0,0.23557075159703475,333
+493,266995000,History of cardiovascular disease,situation,0.010857988934202666,0.0009795625322754154,0.5338311796583004,0.0,,1.0,0.23384961992748526,334
+304,2314241000000104,Ambulatory blood pressure,observable entity,0.026238377464618125,0.06955792074368437,0.4108179166193078,0.0,,1.0,0.2305276474523007,335
+246,185724004,Hypertension monitoring deleted,finding,0.038064273662956276,0.12228744341190438,0.3203439993034657,0.0,,1.0,0.22900097719062817,336
+199,840308008,Severe pulmonary hypertension,disorder,0.054476916762872384,0.1954684372129532,0.20126758453675747,0.0,,1.0,0.22850427101937068,337
+193,866224009,Pulmonary hypertension suspected,situation,0.05710622861501462,0.20719206107909507,0.1716993602242573,0.0,,1.0,0.22580166448770236,338
+344,16934004,Renal vascular disorder,disorder,0.01956537495793534,0.03980421489002864,0.42802221167052756,0.0,,1.0,0.22292723887364335,339
+487,394886001,Suspected heart disease,situation,0.01098901098901099,0.001563766071117838,0.47734420173089626,0.0,,1.0,0.2199615568611712,340
+347,314439003,Maximum systolic blood pressure,observable entity,0.019373377827215425,0.03894813456539738,0.4139594888597502,0.0,,1.0,0.21906912604109652,341
+207,697898008,Idiopathic pulmonary arterial hypertension,disorder,0.04914454707212662,0.17169236952490602,0.20126758453675747,0.0,,1.0,0.21899384394415178,342
+182,367390009,Hypertension in the obstetric context,disorder,0.060418773900729014,0.2219620986984958,0.11989476363991854,0.0,,1.0,0.21875853038937798,343
+230,185676007,Blood pressure ABNORMAL - deleted,finding,0.04167877240935406,0.13840383665482983,0.2508639918407462,0.0,,1.0,0.2180775326221185,344
+229,194780003,Hypertensive heart and renal disease with renal failure,disorder,0.04176181685358588,0.13877411674448656,0.24563274428680262,0.0,,1.0,0.21691783276949528,345
+223,233948000,Post-arteritic pulmonary hypertension,disorder,0.044063097280215194,0.14903510807966616,0.21972245773362195,0.0,,1.0,0.21454465766527198,346
+240,264008,Blind hypertensive eye,disorder,0.03975310842190019,0.12981765078148413,0.2418140953475739,0.0,,1.0,0.21238058414948713,347
+220,220901000000101,High cost hypertension drugs,procedure,0.04476209144191156,0.15215179605628662,0.20126758453675747,0.0,,1.0,0.21117761455670403,348
+326,102584008,Unequal blood pressure in arms,finding,0.02233679409255265,0.052161469311260415,0.3545454911039992,0.0,,1.0,0.20950096050050399,349
+255,274785000,Examination of blood pressure,procedure,0.03678330547122376,0.11657583896600027,0.6505113310733601,0.0,,0.0,0.20925816835474015,350
+422,3249301000001100,GTN,qualifier value,0.013888888888888888,0.01449379478878658,0.40804019604773323,0.0,,1.0,0.20780756692744795,351
+369,237281009,Moderate proteinuric hypertension of pregnancy,disorder,0.017461380217579932,0.03042288458789251,0.3767114163137045,0.0,,1.0,0.20634700791358312,352
+316,252071000,Arterial pressure index,observable entity,0.023769112705895743,0.05854791779040413,0.3279807618746621,0.0,,1.0,0.20541435758482718,353
+245,50723001,Blood pressure taking education,procedure,0.038087589541218346,0.12239140467714212,0.2255429753258425,0.0,,1.0,0.20534230570231748,354
+209,445237003,Portopulmonary hypertension,disorder,0.04833190767608382,0.16806895809493347,0.15222612188617116,0.0,,1.0,0.20528411370951619,355
+454,255385008,Hypokinetic,qualifier value,0.0125,0.008300991560850502,0.40479517664805503,0.0,,1.0,0.20451919078635397,356
+379,314452008,Maximum diastolic blood pressure,observable entity,0.01655982905982906,0.026403031765586747,0.3695399260867838,0.0,,1.0,0.20294619422793064,357
+373,1285244000,Mean arterial pressure,observable entity,0.017169333428413477,0.029120701012858467,0.35854442392562524,0.0,,1.0,0.20128438638654972,358
+249,194781004,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,congestive) heart failure and renal failure (disorder,0.03775341051698938,0.12090136112037549,0.20948273710132126,0.0,,1.0,0.2007312287234805,359
+340,307632004,Non-proteinuric hypertension of pregnancy,disorder,0.019846282661983308,0.04105673130822251,0.3367295829986474,0.0,,1.0,0.20060508827295087,360
+483,3751000119101,Hypertrophy of labia,disorder,0.011111111111111112,0.0021081883329144148,0.39616741059650773,0.0,,1.0,0.1998851279822927,361
+440,25231000237103,Partial pressure of oxygen in arterial blood,observable entity,0.013180199862442853,0.011333879171570502,0.37644346283211255,0.0,,1.0,0.19864441737665633,362
+488,87807004,Hypopyon,disorder,0.01098901098901099,0.001563766071117838,0.3906189102994305,0.0,,1.0,0.19828023400330477,363
+468,300598008,Hypopigmented,qualifier value,0.011764705882352941,0.00502244867547257,0.3848333540763231,0.0,,1.0,0.1982173179892698,364
+495,88531004,Hypertrophy of kidney,disorder,0.010755860128434954,0.000524188741698467,0.39102197576310904,0.0,,1.0,0.19796516943745665,365
+250,82771000119102,Hypertension complicating pregnancy,disorder,0.037638624941213936,0.12038955309176394,0.19659128163621628,0.0,,1.0,0.19730364164575964,366
+238,251079001,Segmental pressure (blood pressure),blood pressure) (observable entity,0.04005254503438846,0.13115278423615745,0.1791759469228055,0.0,,1.0,0.19725510042516436,367
+210,697897003,Heritable pulmonary arterial hypertension,disorder,0.04813629879578378,0.16719677363509222,0.11989476363991854,0.0,,1.0,0.19685240036401652,368
+464,227268006,Sweetcorn,substance,0.011904761904761904,0.005646933034592173,0.37311074698840946,0.0,,1.0,0.19553645996093924,369
+247,840306007,Mild pulmonary hypertension,disorder,0.03802344724144242,0.12210540581555038,0.1856786033352154,0.0,,1.0,0.195261813160024,370
+248,16235071000119108,History of idiopathic intracranial hypertension,situation,0.03782430933253243,0.12121748605827681,0.1856786033352154,0.0,,1.0,0.1949066452571146,371
+254,840307003,Moderate pulmonary hypertension,disorder,0.0373698340812367,0.1191910634799431,0.1856786033352154,0.0,,1.0,0.1940960762257811,372
+319,709881001,History of gestational hypertension,situation,0.02329774932046843,0.05644619409014442,0.28366616335857464,0.0,,1.0,0.19349501847570144,373
+329,399304008,Systolic blood pressure on admission,observable entity,0.021964158774500316,0.05049995612691663,0.2930393111732933,0.0,,1.0,0.19345981024408998,374
+321,297047006,Antihypertensive overdose,disorder,0.02296330164149544,0.05495495265068226,0.284517972716203,0.0,,1.0,0.19311147423932368,375
+337,299531000000100,Trial reduction of antihypertensive therapy,procedure,0.021070935255138187,0.046517234731255186,0.2971399687563351,0.0,,1.0,0.19289188608158586,376
+219,234074004,Venous hypertension of hand,disorder,0.04526143101425443,0.15437826049140424,0.11989476363991854,0.0,,1.0,0.19172499510654134,377
+400,1087991000000109,Level of reduction in systolic blood pressure on standing,observable entity,0.015015364002667932,0.01951654266776296,0.3279807618746621,0.0,,1.0,0.1898018075357707,378
+212,153905001,Hypertens.monitoring admin.NOS,regime/therapy,0.047863229068834154,0.1659792053328084,0.08958797346140275,0.0,,1.0,0.18878867549847406,379
+225,837871000000106,Provision of written information about hypertension,procedure,0.042885153408337186,0.14378287035895873,0.11989476363991854,0.0,,1.0,0.18748683905356311,380
+226,10964002,Progressive pulmonary hypertension,disorder,0.04248460460585392,0.1419968960187444,0.11989476363991854,0.0,,1.0,0.18677244931747738,381
+398,236498004,Renal disorders in systemic disease,disorder,0.015178571428571428,0.020244254929012946,0.3146709639423241,0.0,,1.0,0.18676544295718622,382
+446,261592005,Group H,qualifier value,0.012987012987012988,0.010472493991425493,0.3297206729874889,0.0,,1.0,0.18661916584344243,383
+395,310357009,On examination - Arterial pressure index abnormal,finding,0.01535496483353974,0.02103076107533851,0.3118184795101852,0.0,,1.0,0.1863669243076817,384
+366,302081000000108,Trial reduction of antihypertensive therapy declined,situation,0.017647329499649637,0.03125199865414075,0.2908555579981602,0.0,,1.0,0.18521468896119636,385
+311,318641000,Vasodilator antihypertensive drugs,product,0.02456298537441281,0.062087651791801285,0.23978952727983707,0.0,,1.0,0.1847824425366798,386
+257,318949000,Other antihypertensives,product,0.036409795431536635,0.1149104255568028,0.15222612188617116,0.0,,1.0,0.1840207006942639,387
+258,31881008,Cardiovascular renal disease,disorder,0.036313779619390696,0.1144823084942018,0.15222612188617116,0.0,,1.0,0.18384945386922352,388
+437,2737701000001106,Cobalin-H,qualifier value,0.013333333333333334,0.012016673497612153,0.31558674045764573,0.0,,1.0,0.18370335451345632,389
+423,14833006,Cardiovascular drug,product,0.013851403758487969,0.014326655402473158,0.31083030505424325,0.0,,1.0,0.1834382384245501,390
+266,233943009,Sporadic primary pulmonary hypertension,disorder,0.03326280673453378,0.10087857468882688,0.1716993602242573,0.0,,1.0,0.18327626993159507,391
+315,297057007,Accidental antihypertensive overdose,disorder,0.023962086164406152,0.05940835138327799,0.23767950955531822,0.0,,1.0,0.18318321794214076,392
+370,309513005,Cardiovascular therapy,procedure,0.017453785173767774,0.030389019667370412,0.2782260203661347,0.0,,1.0,0.18171211295848183,393
+290,255329004,Blood pressure fall,qualifier value,0.0279471049319399,0.07717682608589557,0.20126758453675747,0.0,,1.0,0.1811876265685476,394
+455,314444005,Maximum day interval systolic blood pressure,observable entity,0.0123693510790285,0.0077184517579970535,0.3113268334643733,0.0,,1.0,0.18091908906929216,395
+351,301140001,Finding of systemic arterial pressure,finding,0.01913919413919414,0.03790395204603948,0.25852419975190755,0.0,,1.0,0.17979263075639268,396
+338,297058002,Intentional antihypertensive overdose,disorder,0.020799960294641144,0.04530900661201491,0.24563274428680262,0.0,,1.0,0.17953178871650663,397
+320,233942004,Small vessel pulmonary hypertension,disorder,0.023238055353566472,0.05618002953668292,0.2255429753258425,0.0,,1.0,0.1788577556461338,398
+280,123820005,Blood oxygen pressure,observable entity,0.029702652660910375,0.08500449446868583,0.1791759469228055,0.0,,1.0,0.1787957845181757,399
+414,707747007,Pseudoprimary hyperaldosteronism,disorder,0.014431810314478693,0.016914582789760487,0.28279959054099263,0.0,,1.0,0.17746573075115235,400
+286,723235005,Maximum blood pressure,observable entity,0.028814262023217248,0.08104332201436838,0.1791759469228055,0.0,,1.0,0.17721131553644873,401
+309,1295494003,Ocular hypertension of bilateral eyes,disorder,0.025092710228306114,0.06444959867707936,0.20554369320866556,0.0,,1.0,0.17716576277299814,402
+413,2385951000000106,Blood pressure measured in right upper arm,observable entity,0.014469192694999146,0.017081264033024082,0.27627264695658915,0.0,,1.0,0.17590066735235693,403
+325,1036531000000108,Non-invasive central blood pressure,observable entity,0.02254968714087374,0.05311072073619097,0.21653666701431656,0.0,,1.0,0.17537845504805555,404
+362,27012009,Hyperkinetic heart disease,disorder,0.017949233139106555,0.03259813213386795,0.24563274428680262,0.0,,1.0,0.17444743892524783,405
+310,233941006,Solitary pulmonary hypertension,disorder,0.024806509994063277,0.06317348382827168,0.19659128163621628,0.0,,1.0,0.17441721394036275,406
+469,183413003,Conscious blood pressure control,regime/therapy,0.011662726556343577,0.004567741387981225,0.28010594104398506,0.0,,1.0,0.17185358181618876,407
+267,2324721000000109,Blood pressure on admission,observable entity,0.03308562086057473,0.10008853506724413,0.11989476363991854,0.0,,1.0,0.1700091049368773,408
+396,251073000,Invasive diastolic arterial pressure,observable entity,0.015324564105760451,0.02089520975324982,0.24563274428680262,0.0,,1.0,0.1697662699730006,409
+355,386532001,Invasive arterial pressure,observable entity,0.018494158933534316,0.03502785725134482,0.22271736481267537,0.0,,1.0,0.1696904841037068,410
+334,233946001,Large vessel pulmonary hypertension,disorder,0.021235030523403968,0.04724890572029905,0.20126758453675747,0.0,,1.0,0.16921645842230898,411
+278,852281000000108,Target mean blood pressure,observable entity,0.030008789740630603,0.08636950408943311,0.13862943611198905,0.0,,1.0,0.1692051606637705,412
+380,1013091000000101,Plasma neurotensin level,observable entity,0.01648777727718346,0.026081765956841464,0.23317195470560334,0.0,,1.0,0.16872569505913743,413
+352,1295492004,Ocular hypertension of right eye,disorder,0.01891741521252304,0.036915080103896054,0.21313399385206577,0.0,,1.0,0.16804953050457488,414
+306,26014004,Increased mean arterial pressure,finding,0.025314408377288704,0.06543811044618508,0.1629048269010741,0.0,,1.0,0.16690145090374256,415
+376,386530009,Systemic vascular resistance,observable entity,0.016805731142014328,0.027499464475572204,0.22271736481267537,0.0,,1.0,0.16667912699339774,416
+265,1332466004,Hypertension in chronic kidney disease stage 3A due to type 2 diabetes mellitus,disorder,0.03357867647282789,0.10228698046596575,0.08958797346140275,0.0,,1.0,0.16331178555173698,417
+462,4061801000001106,HBVAXPRO,qualifier value,0.012048192771084338,0.006286465209594184,0.23978952727983707,0.0,,1.0,0.16246196790379694,418
+313,1003730005,Neonatal disorder due to maternal hypertension,disorder,0.02420812267225981,0.060505383472896884,0.15222612188617116,0.0,,1.0,0.16225868386070155,419
+372,251081004,Cardiovascular pressure gradient,observable entity,0.01731053380854563,0.02975028785516357,0.19659128163621628,0.0,,1.0,0.16104793555111951,420
+473,1097181000000109,Referral for antihypertensive therapy,procedure,0.011599245517973885,0.00428469097086466,0.2354765100656167,0.0,,1.0,0.16058300390475005,421
+424,427732000,Speed of blood pressure response,observable entity,0.013848564618066338,0.01431399619113646,0.21653666701431656,0.0,,1.0,0.15985976523003373,422
+393,251071003,Invasive systolic arterial pressure,observable entity,0.01561735623211033,0.022200716651374953,0.20126758453675747,0.0,,1.0,0.15919718279473935,423
+458,237742008,Primary hyperaldosteronism due to hyperplasia,disorder,0.012205428850201833,0.0069875523203751086,0.2255429753258425,0.0,,1.0,0.15918076475961068,424
+300,153891000119101,End stage renal disease on dialysis due to hypertension,disorder,0.026948135443214234,0.07272260262433479,0.11989476363991854,0.0,,1.0,0.15906273195971354,425
+460,236507000,Renal involvement in malignant disease,disorder,0.012170712809917356,0.006832759803814,0.22271736481267537,0.0,,1.0,0.15841244512469443,426
+330,697896007,Precapillary pulmonary hypertension,disorder,0.021946599375272383,0.05042166195587869,0.15222612188617116,0.0,,1.0,0.15822519525389428,427
+436,4635002,Arterial blood,substance,0.013333333333333334,0.012016673497612153,0.21313399385206577,0.0,,1.0,0.15809016786206131,428
+476,3936501000001101,Hypafix,,0.011494252873563218,0.0038165478440691943,0.22271736481267537,0.0,,1.0,0.15720596034079654,429
+384,1036551000000101,Non-invasive central systolic blood pressure,observable entity,0.016275802267925518,0.025136607901307922,0.1856786033352154,0.0,,1.0,0.15647429399432702,430
+434,2325011000000101,Average ambulatory day interval blood pressure,observable entity,0.013461020729971924,0.012586008401502707,0.20554369320866556,0.0,,1.0,0.15642032666276748,431
+284,697902002,Associated pulmonary arterial hypertension,disorder,0.02928768951606188,0.08315424919460337,0.08958797346140275,0.0,,1.0,0.15565869304319205,432
+391,2324521000000104,Average day interval blood pressure,observable entity,0.01579567359177554,0.022995801362157824,0.1856786033352154,0.0,,1.0,0.15561797137866698,433
+392,272854001,HT7,body structure,0.015625,0.02223479882370669,0.1856786033352154,0.0,,1.0,0.15531357036328652,434
+407,3426201000001103,Hyalgan,qualifier value,0.014705882352941176,0.01813662021698428,0.19143206982445476,0.0,,1.0,0.15511266554290742,435
+342,5499009,Pulmonary hypertensive venous disease,disorder,0.01972330326670391,0.040508388527062275,0.15222612188617116,0.0,,1.0,0.15425988588236772,436
+288,1110131000000100,Ocular hypertension due to neovascularization,disorder,0.028467672935627047,0.07949794423968326,0.08958797346140275,0.0,,1.0,0.15419617106122402,437
+499,251271006,Vascular resistance,observable entity,0.010638297872340425,0.0,0.21653666701431656,0.0,,1.0,0.15413416675357916,438
+404,3287001000001101,Haelan,qualifier value,0.014925373134328358,0.01911528973500754,0.1856786033352154,0.0,,1.0,0.15406576672780686,439
+348,852291000000105,Maximum mean blood pressure,observable entity,0.019318287359524473,0.03870249617857295,0.15222612188617116,0.0,,1.0,0.15353752894297198,440
+291,1296751002,Primary ocular hypertension of right eye,disorder,0.027868589721482394,0.07682674102678598,0.08958797346140275,0.0,,1.0,0.15312768977606508,441
+292,1296752009,Primary ocular hypertension of left eye,disorder,0.027866016158867996,0.07681526597864265,0.08958797346140275,0.0,,1.0,0.15312309975680777,442
+293,1296754005,Primary ocular hypertension of bilateral eyes,disorder,0.027735896086959817,0.07623508421768342,0.08958797346140275,0.0,,1.0,0.15289102705242408,443
+324,170570001,Cardiac disease monitoring (& [hypertension]),& [hypertension]) (regime/therapy,0.022577085588692123,0.053232885437375865,0.11989476363991854,0.0,,1.0,0.15126684508493,444
+482,21594007,Malignant,qualifier value,0.011111111111111112,0.0021081883329144148,0.20126758453675747,0.0,,1.0,0.15116017146735514,445
+461,252064005,Arterial velocity,observable entity,0.012048192771084338,0.006286465209594184,0.19143206982445476,0.0,,1.0,0.15037260353995135,446
+302,1295498000,Secondary ocular hypertension of left eye,disorder,0.026281216194718137,0.06974893085843609,0.08958797346140275,0.0,,1.0,0.15029656570872513,447
+390,272850005,HT3,body structure,0.015873015873015872,0.023340656542980988,0.1629048269010741,0.0,,1.0,0.15006246934246092,448
+305,340441000119107,Disorder of left retina co-occurrent and due to hypertension,disorder,0.025529262748743117,0.06639610705464201,0.08958797346140275,0.0,,1.0,0.1489554361872075,449
+453,303178005,Serotype H3N2,qualifier value,0.012658227848101266,0.009006500789349545,0.1791759469228055,0.0,,1.0,0.1483965870464412,450
+389,272848002,HT1,body structure,0.016129032258064516,0.0244821870919093,0.15222612188617116,0.0,,1.0,0.1478494053083065,451
+456,106000008,Metabolic renal disease,disorder,0.012345679012345678,0.007612902313302041,0.1791759469228055,0.0,,1.0,0.14783914765602219,452
+371,111970001,Abnormal cardiovascular function,finding,0.017354204127251617,0.029945005872429726,0.13862943611198905,0.0,,1.0,0.14663536137696914,453
+496,62854002,Gastrin,substance,0.010752688172043012,0.000510045564414782,0.1856786033352154,0.0,,1.0,0.14662366905956978,454
+433,1110101000000106,Ocular hypertension due to pigment dispersion syndrome,disorder,0.013467627905828524,0.012615468598282761,0.1629048269010741,0.0,,1.0,0.14577239416458165,455
+484,2614501000001105,Daktarin,qualifier value,0.011111111111111112,0.0021081883329144148,0.1791759469228055,0.0,,1.0,0.14563726206386715,456
+349,1003728008,Fetal disorder due to maternal hypertension,disorder,0.019233503909009908,0.038324462175837,0.11989476363991854,0.0,,1.0,0.14530347578031444,457
+318,1332465000,Hypertension in chronic kidney disease stage 3B due to type 2 diabetes mellitus,disorder,0.023403083582784756,0.05691586042911748,0.08958797346140275,0.0,,1.0,0.14516333753699767,458
+471,2324531000000102,Average night interval blood pressure,observable entity,0.011614781368821292,0.00435396250730378,0.1716993602242573,0.0,,1.0,0.14466642505898586,459
+428,229042004,ret,qualifier value,0.0136986301369863,0.013645465579480267,0.15222612188617116,0.0,,1.0,0.1435147167033349,460
+459,363665002,Hemi,qualifier value,0.012195121951219513,0.006941595730327945,0.1629048269010741,0.0,,1.0,0.1435028450173997,461
+447,360573001,Post-capillary pulmonary hypertension,disorder,0.012935985797827902,0.010244973025258999,0.15222612188617116,0.0,,1.0,0.14215451968164639,462
+418,2646701000001102,Hormonin,qualifier value,0.014084507042253521,0.015366020595538146,0.13862943611198905,0.0,,1.0,0.14080376726621252,463
+466,297059005,Antihypertensive overdose of undetermined intent,disorder,0.011840107584788435,0.005358651167961343,0.15222612188617116,0.0,,1.0,0.14019999093872731,464
+385,421731000,Hypertensive optic neuropathy,disorder,0.016274855249281777,0.025132385317225937,0.11989476363991854,0.0,,1.0,0.14002664503687,465
+432,57813001,Heme,substance,0.013513513513513514,0.0128200641866417,0.13862943611198905,0.0,,1.0,0.13978538470265395,466
+475,446226005,Diastolic blood pressure on admission,observable entity,0.011502966381015162,0.003855399790763225,0.15222612188617116,0.0,,1.0,0.13959869038784808,467
+438,364089000,Systemic arterial feature,observable entity,0.013327674023769099,0.011991439664425308,0.13862943611198905,0.0,,1.0,0.1394539348937674,468
+339,20753005,Hypertensive heart disease complicating AND/OR reason for care during pregnancy,disorder,0.019944607363962204,0.04149514329111906,0.08958797346140275,0.0,,1.0,0.13899505068179832,469
+450,8726001000001103,Hycosan,qualifier value,0.01282051282051282,0.009730099998066516,0.13862943611198905,0.0,,1.0,0.13854939902722388,470
+345,73002000,Measurement of systemic arterial pressure,regime/therapy,0.019524617996604415,0.03962248700401111,0.08958797346140275,0.0,,1.0,0.13824598816695513,471
+411,2648001000001100,Hydrea,qualifier value,0.014492753623188406,0.01718631793136749,0.11989476363991854,0.0,,1.0,0.13684821808252662,472
+467,281159003,Systemic arterial structure,body structure,0.011816787506971557,0.005254671177671682,0.13862943611198905,0.0,,1.0,0.13675922749906594,473
+354,709596006,Antihypertensive agent surveillance done,situation,0.018631067402971012,0.03563830724359556,0.08958797346140275,0.0,,1.0,0.13665231626278893,474
+477,2608301000001106,Clarityn,qualifier value,0.011363636363636364,0.0032341525561755207,0.13862943611198905,0.0,,1.0,0.13595102005046747,475
+500,2647701000001104,Hyalase,qualifier value,0.010638297872340425,0.0,0.13862943611198905,0.0,,1.0,0.13465735902799728,476
+445,318661006,Centrally acting antihypertensive drug,product,0.013081765255678298,0.010894977143201751,0.11989476363991854,0.0,,1.0,0.13433168176726035,477
+452,22966008,Hypertensive heart AND renal disease complicating AND/OR reason for care during pregnancy,disorder,0.01266825875072588,0.009051226761779581,0.11989476363991854,0.0,,1.0,0.13359418161469147,478
+382,272855000,HT8,body structure,0.01639344262295082,0.02566114487195002,0.08958797346140275,0.0,,1.0,0.1326614513141307,479
+394,272849005,HT2,body structure,0.015384615384615385,0.021162967495794677,0.08958797346140275,0.0,,1.0,0.13086218036366856,480
+399,272853007,HT6,body structure,0.015151515151515152,0.020123615905092117,0.08958797346140275,0.0,,1.0,0.13044643972738754,481
+491,2584801000001102,Akineton,qualifier value,0.010869565217391304,0.001031179075882049,0.11989476363991854,0.0,,1.0,0.13038616254033247,482
+402,195139006,"[X]Cardiovascular disease, unspecified",disorder,0.014968446014993019,0.019307343884587505,0.08958797346140275,0.0,,1.0,0.1301199309191857,483
+403,1332468003,Hypertension in chronic kidney disease stage 4 due to type 1 diabetes mellitus,disorder,0.014943120873903785,0.019194423681438057,0.08958797346140275,0.0,,1.0,0.1300747628379259,484
+415,3168601000001107,Hycolin,qualifier value,0.014285714285714285,0.016263167139625462,0.08958797346140275,0.0,,1.0,0.12890226022120088,485
+416,73466007,Parasympathetic cardiovascular function disorder,disorder,0.014267478553192839,0.016181857321305195,0.08958797346140275,0.0,,1.0,0.12886973629387277,486
+435,194707003,Cardiovascular system diseases (& [cardiac]),& [cardiac]) (disorder,0.013397493595513397,0.012302752450300575,0.08958797346140275,0.0,,1.0,0.12731809434547092,487
+441,3291501000001102,Hydrex,qualifier value,0.013157894736842105,0.01123442466882022,0.08958797346140275,0.0,,1.0,0.1268907632328788,488
+448,76134003,Neurotensin,substance,0.012926422193904913,0.010202330652842609,0.08958797346140275,0.0,,1.0,0.12647792562648774,489
+457,2649101000001107,Hytrin,qualifier value,0.012345679012345678,0.007612902313302041,0.08958797346140275,0.0,,1.0,0.12544215429067151,490
+470,3292601000001105,Hypotears,qualifier value,0.011627906976744186,0.0044124872084255135,0.08958797346140275,0.0,,1.0,0.1241619882487209,491
+480,2649001000001106,Hypovase,qualifier value,0.011235955056179775,0.002664844802841251,0.08958797346140275,0.0,,1.0,0.12346293128648719,492
+481,1332467008,Hypertension in chronic kidney disease stage 5 due to type 1 diabetes mellitus,disorder,0.011223626046336647,0.002609871987834529,0.08958797346140275,0.0,,1.0,0.12344094216048451,493
+485,1285572006,Ocular hypertension due to angle recession,disorder,0.01106394737508868,0.0018978938025039224,0.08958797346140275,0.0,,1.0,0.12315615088635226,494
+307,198968007,Transient hypertension of pregnancy with postnatal complication,disorder,0.025287134155788052,0.06531649964758203,0.36733275815882693,0.0,,0.0,0.11795978939873955,495
+359,238795008,Hypertensive leg ulcer,disorder,0.018146433715172088,0.03347741367595479,0.284517972716203,0.0,,0.0,0.08452045864943267,496
+365,502551000000108,[D]Nonspecific low blood pressure reading,situation,0.017660276491894524,0.03130972694040442,0.25249280036247684,0.0,,0.0,0.07564709086678098,497
+412,295031005,Antihypertensive allergy,disorder,0.014490266161857652,0.0171752267932054,0.2354765100656167,0.0,,0.0,0.06573921823368634,498
+357,695711000000100,Transient hypertension of pregnancy NOS,disorder,0.01829881081196213,0.034156835467297524,0.19143206982445476,0.0,,0.0,0.0615207516430327,499
+421,263954005,Arterial,qualifier value,0.013888888888888888,0.01449379478878658,0.1856786033352154,0.0,,0.0,0.052217168749318484,500

@@ -1,0 +1,178 @@
+code	term	medicine
+328141000033117	Colestipol Hydrochloride  Sugar free granules  5 grams/sachet	
+565741000033115	Fenofibrate  Capsules  100 mg	
+359541000033118	Colestipol Hydrochloride  Sachets (orange)  5 grams/sachet	
+2994541000033117	"Nicotinic Acid Titration Starter Pack  M/R tablets  7 x 375 mg, 7 x 500 mg, 7 x 750 mg"	
+974641000033112	Nicotinic Acid  Tablets  100 mg	
+974741000033115	Nicotinic Acid  Tablets  25 mg	
+2667441000033112	*Nicotinic Acid  Tablets  	
+2667841000033110	*Nicotinic Acid  Pills (Sucrose)  	
+2841000033117	Acipimox 250mg capsules	Acipimox
+1003341000033117	Olbetam 250mg capsules (Pfizer Ltd)	Acipimox
+10647041000033115	Alirocumab 75mg/1ml solution for injection pre-filled disposable devices	Alirocumab
+10647141000033116	Alirocumab 150mg/1ml solution for injection pre-filled disposable devices	Alirocumab
+10647241000033111	Praluent 75mg/1ml solution for injection pre-filled pens (Sanofi)	Alirocumab
+10647341000033118	Praluent 150mg/1ml solution for injection pre-filled pens (Sanofi)	Alirocumab
+13806241000033113	Alirocumab 300mg/2ml solution for injection pre-filled disposable devices	Alirocumab
+13806341000033115	Praluent 300mg/2ml solution for injection pre-filled pens (Sanofi)	Alirocumab
+92041000033111	Atorvastatin 20mg tablets	Atorvastatin calcium trihydrate
+92141000033110	Atorvastatin 40mg tablets	Atorvastatin calcium trihydrate
+91941000033117	Atorvastatin 10mg tablets	Atorvastatin calcium trihydrate
+2261041000033114	Atorvastatin 80mg tablets	Atorvastatin calcium trihydrate
+836241000033113	Lipitor 10mg tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+836341000033115	Lipitor 20mg tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+836441000033114	Lipitor 40mg tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+6468841000033114	Atorvastatin 20mg chewable tablets sugar free	Atorvastatin calcium trihydrate
+7861541000033111	Atorvastatin 60mg tablets	Atorvastatin calcium trihydrate
+2261141000033113	Lipitor 80mg tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+6468641000033113	Atorvastatin 10mg chewable tablets sugar free	Atorvastatin calcium trihydrate
+7861441000033110	Atorvastatin 30mg tablets	Atorvastatin calcium trihydrate
+3868741000033118	Atorvastatin 20mg/5ml oral suspension	Atorvastatin calcium trihydrate
+6469141000033114	Lipitor 20mg chewable tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+14021741000033118	Atorvastatin 20mg/5ml oral suspension sugar free	Atorvastatin calcium trihydrate
+6469041000033110	Lipitor 10mg chewable tablets (Viatris UK Healthcare Ltd)	Atorvastatin calcium trihydrate
+5990541000033112	Atorvastatin 20mg/5ml oral solution	Atorvastatin calcium trihydrate
+5897841000033117	Atorvastatin 10mg/5ml oral solution	Atorvastatin calcium trihydrate
+5897741000033110	Atorvastatin 10mg/5ml oral suspension	Atorvastatin calcium trihydrate
+13742041000033111	Bempedoic acid 180mg tablets	Bempedoic acid
+13742141000033110	Nilemdo 180mg tablets (Daiichi Sankyo UK Ltd)	Bempedoic acid
+13742241000033115	Bempedoic acid 180mg / Ezetimibe 10mg tablets	Bempedoic acid/ Ezetimibe
+13742341000033113	Nustendi 180mg/10mg tablets (Daiichi Sankyo UK Ltd)	Bempedoic acid/ Ezetimibe
+145941000033117	Bezafibrate 400mg modified-release tablets	Bezafibrate
+145041000033118	Bezalip Mono 400mg modified-release tablets (Teva UK Ltd)	Bezafibrate
+145841000033113	Bezafibrate 200mg tablets	Bezafibrate
+144941000033118	Bezalip 200mg tablets (Teva UK Ltd)	Bezafibrate
+6453641000033112	Fibrazate XL 400mg tablets (Sandoz Ltd)	Bezafibrate
+2192041000033117	Zimbacol XL 400mg tablets (Archimedes Pharma UK Ltd)	Bezafibrate
+2055241000033119	Liparol 400 XL tablets (Ashbourne Pharmaceuticals Ltd)	Bezafibrate
+1578041000033115	Bezagen XL 400mg tablets (Viatris UK Healthcare Ltd)	Bezafibrate
+14116841000033117	Lipozate 400mg modified-release tablets (Noumed Life Sciences Ltd)	Bezafibrate
+233741000033115	Cerivastatin 100microgram tablets	Cerivastatin sodium
+233841000033113	Cerivastatin 200microgram tablets	Cerivastatin sodium
+1916841000033114	Cerivastatin 400microgram tablets	Cerivastatin sodium
+233941000033117	Cerivastatin 300microgram tablets	Cerivastatin sodium
+836641000033111	Lipobay 100microgram tablets (Bayer Plc)	Cerivastatin sodium
+836741000033119	Lipobay 200microgram tablets (Bayer Plc)	Cerivastatin sodium
+836841000033112	Lipobay 300microgram tablets (Bayer Plc)	Cerivastatin sodium
+1916741000033116	Lipobay 400microgram tablets (Bayer Plc)	Cerivastatin sodium
+2290041000033115	Cerivastatin 800microgram tablets	Cerivastatin sodium
+2290141000033116	Lipobay 800microgram tablets (Bayer Plc)	Cerivastatin sodium
+258541000033118	Ciprofibrate 100mg tablets	Ciprofibrate
+936941000033113	Modalim 100mg tablets (Lexon (UK) Ltd)	Ciprofibrate
+4310841000033113	Colesevelam 625mg tablets	Colesevelam hydrochloride
+4310941000033117	Cholestagel 625mg tablets (Neon Healthcare Ltd)	Colesevelam hydrochloride
+359441000033119	Colestid Orange 5g granules sachets (Pfizer Ltd)	Colestipol hydrochloride
+12688241000033113	Colestipol 1g tablets	Colestipol hydrochloride
+3086341000033118	Colestyramine 4g oral powder sachets	Colestyramine anhydrous
+1148741000033114	Questran 4g oral powder sachets (Neon Healthcare Ltd)	Colestyramine anhydrous
+3086441000033112	Colestyramine 4g oral powder sachets sugar free	Colestyramine anhydrous
+1148841000033116	Questran Light 4g oral powder sachets (Neon Healthcare Ltd)	Colestyramine anhydrous
+2762241000033115	Omacor capsules (Viatris UK Healthcare Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+3282141000033113	Eicosapentaenoic acid 460mg / Docosahexaenoic acid 380mg capsules	Docosahexaenoic acid/ Eicosapentaenoic acid
+858241000033113	MaxEPA 1g capsules (Seven Seas Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+8275241000033118	Prestylon 1g capsules (Teva UK Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+3281941000033115	Eicosapentaenoic acid 170mg / Docosahexaenoic acid 115mg capsules	Docosahexaenoic acid/ Eicosapentaenoic acid
+863241000033112	MaxEPA liquid (Seven Seas Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+8127541000033114	Teromeg 1000mg capsules (Advanz Pharma)	Docosahexaenoic acid/ Eicosapentaenoic acid
+3282041000033114	Eicosapentaenoic acid 170mg/g / Docosahexaenoic acid 115mg/g oral liquid	Docosahexaenoic acid/ Eicosapentaenoic acid
+9118541000033115	Nebbaro 1000mg capsules (Zentiva Pharma UK Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+10213541000033113	Dualtis 1000mg capsules (Viatris UK Healthcare Ltd)	Docosahexaenoic acid/ Eicosapentaenoic acid
+10618041000033112	Evolocumab 140mg/1ml solution for injection pre-filled disposable devices	Evolocumab
+10618141000033111	Repatha SureClick 140mg/1ml solution for injection pre-filled pens (Amgen Ltd)	Evolocumab
+10617941000033114	Repatha 140mg/1ml solution for injection pre-filled syringes (Amgen Ltd)	Evolocumab
+10617841000033118	Evolocumab 140mg/1ml solution for injection pre-filled syringes	Evolocumab
+2906741000033119	Ezetimibe 10mg tablets	Ezetimibe
+2906841000033112	Ezetrol 10mg tablets (Organon Pharma (UK) Ltd)	Ezetimibe
+3292541000033115	Simvastatin 40mg / Ezetimibe 10mg tablets	Ezetimibe/ Simvastatin
+3292441000033116	Simvastatin 20mg / Ezetimibe 10mg tablets	Ezetimibe/ Simvastatin
+3292641000033119	Simvastatin 80mg / Ezetimibe 10mg tablets	Ezetimibe/ Simvastatin
+3292841000033118	Inegy 10mg/40mg tablets (Organon Pharma (UK) Ltd)	Ezetimibe/ Simvastatin
+3292741000033111	Inegy 10mg/20mg tablets (Organon Pharma (UK) Ltd)	Ezetimibe/ Simvastatin
+3292941000033114	Inegy 10mg/80mg tablets (Organon Pharma (UK) Ltd)	Ezetimibe/ Simvastatin
+564541000033112	Fenofibrate 200mg capsules	Fenofibrate
+2801141000033116	Fenogal 200mg capsules (Genus Pharmaceuticals Ltd)	Fenofibrate
+2214741000033113	Fenofibrate micronised 160mg tablets	Fenofibrate micronised
+1862541000033115	Fenofibrate micronised 267mg capsules	Fenofibrate micronised
+3188941000033114	Fenofibrate micronised 200mg capsules	Fenofibrate micronised
+564641000033113	Fenofibrate micronised 67mg capsules	Fenofibrate micronised
+2214841000033115	Supralip 160mg tablets (Viatris UK Healthcare Ltd)	Fenofibrate micronised
+1862741000033111	Lipantil Micro 200 capsules (Viatris UK Healthcare Ltd)	Fenofibrate micronised
+1862641000033119	Lipantil Micro 267 capsules (Viatris UK Healthcare Ltd)	Fenofibrate micronised
+836941000033116	Lipantil Micro 67 capsules (Viatris UK Healthcare Ltd)	Fenofibrate micronised
+11241741000033119	Fenofibrate 145mg / Simvastatin 20mg tablets	Fenofibrate/ Simvastatin
+11241841000033112	Fenofibrate 145mg / Simvastatin 40mg tablets	Fenofibrate/ Simvastatin
+11241941000033116	Cholib 145mg/20mg tablets (Viatris UK Healthcare Ltd)	Fenofibrate/ Simvastatin
+578741000033117	Fluvastatin 40mg capsules	Fluvastatin sodium
+578641000033114	Fluvastatin 20mg capsules	Fluvastatin sodium
+2189041000033110	Fluvastatin 80mg modified-release tablets	Fluvastatin sodium
+819941000033119	Lescol 20mg capsules (Novartis Pharmaceuticals UK Ltd)	Fluvastatin sodium
+820041000033116	Lescol 40mg capsules (Novartis Pharmaceuticals UK Ltd)	Fluvastatin sodium
+2189141000033114	Lescol XL 80mg tablets (Novartis Pharmaceuticals UK Ltd)	Fluvastatin sodium
+5007141000033112	Luvinsta XL 80mg tablets (Actavis UK Ltd)	Fluvastatin sodium
+5711841000033112	Dorisin XL 80mg tablets (Aspire Pharma Ltd)	Fluvastatin sodium
+8962441000033117	Nandovar XL 80mg tablets (Sandoz Ltd)	Fluvastatin sodium
+634541000033110	Gemfibrozil 600mg tablets	Gemfibrozil
+627841000033118	Gemfibrozil 300mg capsules	Gemfibrozil
+838941000033115	Lopid 300mg capsules (Pfizer Ltd)	Gemfibrozil
+851541000033119	Lopid 600mg tablets (Pfizer Ltd)	Gemfibrozil
+13948041000033116	Icosapent 998mg capsules	Icosapent ethyl
+13948141000033117	Vazkepa 998mg capsules (Amarin Pharmaceuticals Ireland Ltd)	Icosapent ethyl
+13889441000033116	Inclisiran 284mg/1.5ml solution for injection pre-filled syringes	Inclisiran sodium
+13889541000033115	Leqvio 284mg/1.5ml solution for injection pre-filled syringes (Novartis Pharmaceuticals UK Ltd)	Inclisiran sodium
+4805841000033118	Nicotinic acid 1g / Laropiprant 20mg modified-release tablets	Laropiprant/ Nicotinic acid
+5244841000033110	Tredaptive 1000mg/20mg modified-release tablets (Organon Pharma (UK) Ltd)	Laropiprant/ Nicotinic acid
+8886141000033119	Lomitapide 5mg capsules	Lomitapide mesylate
+8886241000033114	Lomitapide 10mg capsules	Lomitapide mesylate
+2994141000033114	Nicotinic acid 1g modified-release tablets	Nicotinic acid
+2849841000033117	Nicotinic acid 500mg modified-release tablets	Nicotinic acid
+2994441000033118	Niaspan 1g modified-release tablets (Abbott Laboratories Ltd)	Nicotinic acid
+2994241000033119	Niaspan 500mg modified-release tablets (Abbott Laboratories Ltd)	Nicotinic acid
+974841000033113	Nicotinic acid 50mg tablets	Nicotinic acid
+2994041000033110	Nicotinic acid 750mg modified-release tablets	Nicotinic acid
+2994341000033112	Niaspan 750mg modified-release tablets (Abbott Laboratories Ltd)	Nicotinic acid
+13780441000033110	Solgar Niacin 500mg capsules (Solgar Vitamin and Herb)	Nicotinic acid
+9069641000033116	Policosanol 10mg capsules	Policosanol
+1136541000033116	Pravastatin 40mg tablets	Pravastatin sodium
+1130241000033116	Pravastatin 20mg tablets	Pravastatin sodium
+1130141000033111	Pravastatin 10mg tablets	Pravastatin sodium
+834841000033118	Lipostat 10mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Pravastatin sodium
+834941000033114	Lipostat 20mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Pravastatin sodium
+836541000033110	Lipostat 40mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Pravastatin sodium
+5711041000033117	Pravastatin 40mg/5ml oral suspension	Pravastatin sodium
+10618641000033118	Pravastatin 5mg/5ml oral suspension	Pravastatin sodium
+8493841000033111	Pravastatin 5mg/5ml oral solution	Pravastatin sodium
+2891541000033111	Rosuvastatin 10mg tablets	Rosuvastatin calcium
+3836041000033114	Rosuvastatin 5mg tablets	Rosuvastatin calcium
+2891641000033112	Rosuvastatin 20mg tablets	Rosuvastatin calcium
+2891741000033115	Rosuvastatin 40mg tablets	Rosuvastatin calcium
+2891841000033113	Crestor 10mg tablets (AstraZeneca UK Ltd)	Rosuvastatin calcium
+3836141000033113	Crestor 5mg tablets (AstraZeneca UK Ltd)	Rosuvastatin calcium
+2891941000033117	Crestor 20mg tablets (AstraZeneca UK Ltd)	Rosuvastatin calcium
+2892041000033111	Crestor 40mg tablets (AstraZeneca UK Ltd)	Rosuvastatin calcium
+13860741000033115	Rosuvastatin 5mg capsules	Rosuvastatin calcium
+13860841000033113	Rosuvastatin 10mg capsules	Rosuvastatin calcium
+13860941000033117	Rosuvastatin 20mg capsules	Rosuvastatin calcium
+14079441000033111	Rosuvastatin 15mg tablets	Rosuvastatin calcium
+13861041000033110	Rosuvastatin 40mg capsules	Rosuvastatin calcium
+14079541000033112	Rosuvastatin 30mg tablets	Rosuvastatin calcium
+1337541000033111	Simvastatin 40mg tablets	Simvastatin
+1336941000033119	Simvastatin 20mg tablets	Simvastatin
+1336841000033110	Simvastatin 10mg tablets	Simvastatin
+2066241000033118	Simvastatin 80mg tablets	Simvastatin
+2974141000033115	Simvador 40mg tablets (Dexcel-Pharma Ltd)	Simvastatin
+2974041000033119	Simvador 20mg tablets (Dexcel-Pharma Ltd)	Simvastatin
+1562841000033119	Zocor 10mg tablets (Organon Pharma (UK) Ltd)	Simvastatin
+1562941000033110	Zocor 20mg tablets (Organon Pharma (UK) Ltd)	Simvastatin
+2973941000033116	Simvador 10mg tablets (Dexcel-Pharma Ltd)	Simvastatin
+1562241000033118	Zocor 40mg tablets (Organon Pharma (UK) Ltd)	Simvastatin
+5817841000033116	Simvastatin 40mg/5ml oral suspension sugar free	Simvastatin
+5817741000033114	Simvastatin 20mg/5ml oral suspension sugar free	Simvastatin
+3304141000033110	Simvastatin 20mg/5ml oral suspension	Simvastatin
+4152341000033115	Simvastatin 40mg/5ml oral suspension	Simvastatin
+4941641000033116	Simvador 80mg tablets (Dexcel-Pharma Ltd)	Simvastatin
+2066341000033111	Zocor 80mg tablets (Organon Pharma (UK) Ltd)	Simvastatin
+5888541000033119	Simvastatin 40mg/5ml oral solution	Simvastatin
+3141041000033110	Ranzolont 40mg tablets (Ranbaxy (UK) Ltd)	Simvastatin
+3140941000033117	Ranzolont 20mg tablets (Ranbaxy (UK) Ltd)	Simvastatin
+5888441000033115	Simvastatin 20mg/5ml oral solution	Simvastatin
+3140841000033113	Ranzolont 10mg tablets (Ranbaxy (UK) Ltd)	Simvastatin

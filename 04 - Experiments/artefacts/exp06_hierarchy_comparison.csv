@@ -1,0 +1,6 @@
+condition,rf2_candidates,rf2_true_positives,rf2_candidate_recall,api_candidates,api_true_positives,api_candidate_recall,exp05_candidates,exp05_true_positives,exp05_candidate_recall
+ascvd,4507,837,0.6611,4399,821,0.6485,495,167,0.1319
+t2dm,96,13,0.1204,88,13,0.1204,238,59,0.5463
+hypertension,112,63,0.6848,105,56,0.6087,69,24,0.2609
+dyslipidemia,49,37,0.5692,49,37,0.5692,37,17,0.2615
+osa,17,8,0.381,17,8,0.381,55,12,0.5714

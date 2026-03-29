@@ -1,0 +1,71 @@
+list_name,framing,query,k,gold_size,precision_at_k,recall_at_k,f1_at_k
+t2dm,baseline,type 2 diabetes mellitus,10,69,0.6,0.08695652173913043,0.15189873417721517
+t2dm,baseline,type 2 diabetes mellitus,20,69,0.6,0.17391304347826086,0.2696629213483146
+t2dm,baseline,type 2 diabetes mellitus,50,69,0.48,0.34782608695652173,0.4033613445378151
+t2dm,baseline,type 2 diabetes mellitus,100,69,0.41,0.5942028985507246,0.485207100591716
+t2dm,baseline,type 2 diabetes mellitus,200,69,0.31,0.8985507246376812,0.46096654275092935
+t2dm,obesity_framed,type 2 diabetes mellitus in obese patients,10,69,0.6,0.08695652173913043,0.15189873417721517
+t2dm,obesity_framed,type 2 diabetes mellitus in obese patients,20,69,0.65,0.18840579710144928,0.29213483146067415
+t2dm,obesity_framed,type 2 diabetes mellitus in obese patients,50,69,0.46,0.3333333333333333,0.38655462184873945
+t2dm,obesity_framed,type 2 diabetes mellitus in obese patients,100,69,0.33,0.4782608695652174,0.3905325443786983
+t2dm,obesity_framed,type 2 diabetes mellitus in obese patients,200,69,0.265,0.7681159420289855,0.3940520446096655
+hypertension,baseline,essential hypertension,10,83,0.7,0.08433734939759036,0.15053763440860216
+hypertension,baseline,essential hypertension,20,83,0.6,0.14457831325301204,0.23300970873786409
+hypertension,baseline,essential hypertension,50,83,0.48,0.2891566265060241,0.36090225563909767
+hypertension,baseline,essential hypertension,100,83,0.4,0.4819277108433735,0.4371584699453552
+hypertension,baseline,essential hypertension,200,83,0.305,0.7349397590361446,0.43109540636042404
+hypertension,obesity_framed,hypertension associated with obesity,10,83,0.2,0.024096385542168676,0.043010752688172046
+hypertension,obesity_framed,hypertension associated with obesity,20,83,0.25,0.060240963855421686,0.09708737864077671
+hypertension,obesity_framed,hypertension associated with obesity,50,83,0.3,0.18072289156626506,0.2255639097744361
+hypertension,obesity_framed,hypertension associated with obesity,100,83,0.24,0.2891566265060241,0.2622950819672131
+hypertension,obesity_framed,hypertension associated with obesity,200,83,0.23,0.5542168674698795,0.3250883392226148
+dyslipidemia,baseline,dyslipidemia hyperlipidemia,10,35,0.4,0.11428571428571428,0.17777777777777776
+dyslipidemia,baseline,dyslipidemia hyperlipidemia,20,35,0.25,0.14285714285714285,0.18181818181818182
+dyslipidemia,baseline,dyslipidemia hyperlipidemia,50,35,0.18,0.2571428571428571,0.2117647058823529
+dyslipidemia,baseline,dyslipidemia hyperlipidemia,100,35,0.16,0.45714285714285713,0.23703703703703707
+dyslipidemia,baseline,dyslipidemia hyperlipidemia,200,35,0.115,0.6571428571428571,0.19574468085106386
+dyslipidemia,obesity_framed,dyslipidemia hyperlipidemia in obese patients,10,35,0.3,0.08571428571428572,0.13333333333333333
+dyslipidemia,obesity_framed,dyslipidemia hyperlipidemia in obese patients,20,35,0.25,0.14285714285714285,0.18181818181818182
+dyslipidemia,obesity_framed,dyslipidemia hyperlipidemia in obese patients,50,35,0.18,0.2571428571428571,0.2117647058823529
+dyslipidemia,obesity_framed,dyslipidemia hyperlipidemia in obese patients,100,35,0.12,0.34285714285714286,0.17777777777777776
+dyslipidemia,obesity_framed,dyslipidemia hyperlipidemia in obese patients,200,35,0.085,0.4857142857142857,0.14468085106382977
+osa,baseline,obstructive sleep apnoea,10,17,0.6,0.35294117647058826,0.4444444444444445
+osa,baseline,obstructive sleep apnoea,20,17,0.4,0.47058823529411764,0.4324324324324324
+osa,baseline,obstructive sleep apnoea,50,17,0.18,0.5294117647058824,0.26865671641791045
+osa,baseline,obstructive sleep apnoea,100,17,0.09,0.5294117647058824,0.15384615384615385
+osa,baseline,obstructive sleep apnoea,200,17,0.045,0.5294117647058824,0.08294930875576036
+osa,obesity_framed,obstructive sleep apnoea related to obesity,10,17,0.5,0.29411764705882354,0.37037037037037035
+osa,obesity_framed,obstructive sleep apnoea related to obesity,20,17,0.3,0.35294117647058826,0.3243243243243243
+osa,obesity_framed,obstructive sleep apnoea related to obesity,50,17,0.16,0.47058823529411764,0.23880597014925375
+osa,obesity_framed,obstructive sleep apnoea related to obesity,100,17,0.09,0.5294117647058824,0.15384615384615385
+osa,obesity_framed,obstructive sleep apnoea related to obesity,200,17,0.045,0.5294117647058824,0.08294930875576036
+ascvd,baseline,atherosclerotic cardiovascular disease,10,1085,0.1,0.0009216589861751152,0.00182648401826484
+ascvd,baseline,atherosclerotic cardiovascular disease,20,1085,0.15,0.0027649769585253456,0.005429864253393665
+ascvd,baseline,atherosclerotic cardiovascular disease,50,1085,0.2,0.009216589861751152,0.01762114537444934
+ascvd,baseline,atherosclerotic cardiovascular disease,100,1085,0.16,0.014746543778801843,0.0270042194092827
+ascvd,baseline,atherosclerotic cardiovascular disease,200,1085,0.17,0.03133640552995392,0.05291828793774319
+ascvd,obesity_framed,cardiovascular disease in obese patients,10,1085,0.1,0.0009216589861751152,0.00182648401826484
+ascvd,obesity_framed,cardiovascular disease in obese patients,20,1085,0.05,0.0009216589861751152,0.0018099547511312218
+ascvd,obesity_framed,cardiovascular disease in obese patients,50,1085,0.08,0.003686635944700461,0.007048458149779735
+ascvd,obesity_framed,cardiovascular disease in obese patients,100,1085,0.09,0.008294930875576038,0.01518987341772152
+ascvd,obesity_framed,cardiovascular disease in obese patients,200,1085,0.09,0.016589861751152075,0.028015564202334635
+BMI,baseline,body mass index,10,3,0.3,1.0,0.4615384615384615
+BMI,baseline,body mass index,20,3,0.15,1.0,0.2608695652173913
+BMI,baseline,body mass index,50,3,0.06,1.0,0.11320754716981131
+BMI,baseline,body mass index,100,3,0.03,1.0,0.058252427184466014
+BMI,baseline,body mass index,200,3,0.015,1.0,0.02955665024630542
+BMI,obesity_framed,body mass index obesity measurement,10,3,0.2,0.6666666666666666,0.30769230769230765
+BMI,obesity_framed,body mass index obesity measurement,20,3,0.15,1.0,0.2608695652173913
+BMI,obesity_framed,body mass index obesity measurement,50,3,0.06,1.0,0.11320754716981131
+BMI,obesity_framed,body mass index obesity measurement,100,3,0.03,1.0,0.058252427184466014
+BMI,obesity_framed,body mass index obesity measurement,200,3,0.015,1.0,0.02955665024630542
+triglycerides,baseline,triglyceride level,10,7,0.4,0.5714285714285714,0.47058823529411764
+triglycerides,baseline,triglyceride level,20,7,0.3,0.8571428571428571,0.4444444444444444
+triglycerides,baseline,triglyceride level,50,7,0.14,1.0,0.24561403508771928
+triglycerides,baseline,triglyceride level,100,7,0.07,1.0,0.13084112149532712
+triglycerides,baseline,triglyceride level,200,7,0.035,1.0,0.0676328502415459
+triglycerides,obesity_framed,triglyceride level in obese patients,10,7,0.5,0.7142857142857143,0.588235294117647
+triglycerides,obesity_framed,triglyceride level in obese patients,20,7,0.25,0.7142857142857143,0.37037037037037035
+triglycerides,obesity_framed,triglyceride level in obese patients,50,7,0.14,1.0,0.24561403508771928
+triglycerides,obesity_framed,triglyceride level in obese patients,100,7,0.07,1.0,0.13084112149532712
+triglycerides,obesity_framed,triglyceride level in obese patients,200,7,0.035,1.0,0.0676328502415459

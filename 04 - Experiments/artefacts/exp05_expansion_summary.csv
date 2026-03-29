@@ -1,0 +1,6 @@
+condition,n_candidates,method
+ascvd,495,Embedding_Fallback
+t2dm,238,Embedding_Fallback
+hypertension,69,Embedding_Fallback
+dyslipidemia,37,Embedding_Fallback
+osa,55,Embedding_Fallback

@@ -1,0 +1,623 @@
+nice_idx,nice_term,snomed_idx,snomed_desc,similarity
+2570,ischaemic heart disease,14088,Suspected ischaemic heart disease,0.9324453473091125
+2571,angina pectoris,181590,Angina pectoris NOS,0.9120706915855408
+2575,transient ischaemic attack,52343,High risk of transient ischaemic attack,0.9187292456626892
+2578,transient cerebral ischaemia,169352,Transient cerebral ischaemia NOS,0.9355391263961792
+2579,left ventricular failure,16053,Right ventricular failure,0.9652678966522217
+2584,congestive cardiac failure,4439,Congestive heart failure,0.9612465500831604
+2586,coronary artery bypass graft operations,76649,Coronary artery operations (& bypass),0.9356220364570618
+2604,cerebral arterial occlusion,11555,Occlusion of cerebral artery,0.9620829224586487
+2613,other peripheral vascular disease,3106,Peripheral vascular disease,0.948962926864624
+2626,arteriosclerotic dementia,68475,Uncomplicated arteriosclerotic dementia,0.9464253783226013
+2632,coronary atherosclerosis,12522,Atherosclerosis of coronary artery,0.9568355679512024
+2634,coronary artery bypass graft,4528,Coronary artery bypass grafting,0.9740853309631348
+2640,cardiac failure,1525,Heart failure,0.9283995032310486
+2650,cerebral haemorrhage,7356,Cerebral hemorrhage,0.9153422713279724
+2652,stroke due to cerebral arterial occlusion,183112,Occlusion of cerebral artery with stroke,0.9531450271606445
+2655,percutaneous transluminal balloon angioplasty of one coronary artery,38745,Percutaneous transluminal balloon angioplasty of artery,0.9398782253265381
+2661,cerebral thrombosis,20973,Cerebral arterial thrombosis,0.9453158974647522
+2676,carotid artery occlusion,22642,Occlusion of carotid artery,0.9861522912979126
+2677,cerebrovascular disease nos,5011,Cerebrovascular disease,0.945902943611145
+2678,intracranial haemorrhage,15500,Intracranial hemorrhage,0.9341189861297607
+2685,percutaneous balloon coronary angioplasty,18272,Percutaneous balloon angioplasty of artery,0.915314257144928
+2692,infarction - cerebral,5391,Cerebral infarction,0.9715452194213867
+2707,cerebellar haemorrhage,22274,Cerebellar hemorrhage,0.9249469041824341
+2721,heart failure with preserved ejection fraction,7309,Heart failure with reduced ejection fraction,0.9434968829154968
+2740,personal history of myocardial infarction,26713,History of myocardial infarction,0.9072279334068298
+2750,percutaneous transluminal balloon angioplasty of multiple coronary arteries,38745,Percutaneous transluminal balloon angioplasty of artery,0.915435791015625
+2754,carotid endarterectomy and patch,12185,Carotid endarterectomy,0.9139576554298401
+2758,prinzmetal's angina,25828,Prinzmetal angina,0.9772542715072632
+2772,bypass of femoral artery by anastomosis of femoral artery to popliteal artery using vein graft,192475,Anastomosis of femoral artery to popliteal artery using vein graft for revision of existing femoral bypass,0.9623992443084717
+2775,other specified peripheral vascular disease nos,63473,Peripheral vascular disease NOS,0.9447599649429321
+2776,"intracerebral haemorrhage, intraventricular",26277,Intracerebral hemorrhage with intraventricular hemorrhage,0.9129064679145813
+2778,transposition of great vessels,81693,Complete transposition of great vessels,0.9624764919281006
+2788,bypass of femoral artery by anastomosis of femoral artery to popliteal artery using prosthesis,199840,Anastomosis of femoral artery to popliteal artery using prosthesis for revision of existing femoral bypass,0.9621024131774902
+2797,basal ganglia haemorrhage,24093,Basal ganglia hemorrhage,0.9503796100616455
+2813,coronary thrombosis,46953,Coronary artery thrombosis,0.9529376029968262
+2817,heart failure with preserved ejection fraction,7309,Heart failure with reduced ejection fraction,0.9434968829154968
+2823,transient ischaemic attacks,52343,High risk of transient ischaemic attack,0.9177318811416626
+2824,other cerebrovascular disease,5011,Cerebrovascular disease,0.9310354590415955
+2828,cerebral artery occlusion,11555,Occlusion of cerebral artery,0.9825454354286194
+2829,ventricular septal defect nos,8020,Ventricular septal defect,0.9297609329223633
+2842,chronic pulmonary heart disease nos,41398,Chronic pulmonary heart disease,0.9320386052131653
+2849,congestive cardiac failure,4439,Congestive heart failure,0.9612465500831604
+2856,"ventricular septal defect, unspecified",8020,Ventricular septal defect,0.9563919901847839
+2857,transplantation of heart and lung,200506,Transplanted heart-lung present,0.9234809875488281
+2880,axillofemoral bypass graft,51110,Axillobifemoral bypass graft,0.9829970002174377
+2881,other specified atrial septal defect,9674,Atrial septal defect,0.9239904284477234
+2889,ischaemic stroke without coma,36332,Ischemic stroke without coma,0.9077863693237305
+2896,tricuspid atresia,166816,Tricuspid valve atresia,0.9060878157615662
+2900,rheumatic heart disease unspecified,164600,Other and unspecified rheumatic heart disease,0.9489118456840515
+2901,other specified ventricular septal defect,222010,Non-restrictive ventricular septal defect,0.9257957935333252
+2903,cerebral haemorrhage,7356,Cerebral hemorrhage,0.9153422713279724
+2908,non-obstructive coronary atherosclerosis,29224,Non-obstructive atherosclerosis of coronary artery,0.9691758155822754
+2914,internal capsule haemorrhage,47797,Internal capsule hemorrhage,0.9497017860412598
+2915,other transient cerebral ischaemia,169352,Transient cerebral ischaemia NOS,0.9075080752372742
+2918,kartageners syndrome,44317,Kartagener syndrome,0.9940928220748901
+2925,coarctation of aorta nos,16609,Coarctation of aorta,0.9159603118896484
+2927,angioplasty of coronary artery,16934,Coronary angioplasty,0.948072075843811
+2930,transient cerebral ischemia,110396,Transient cerebral ischemia NOS,0.9508529901504517
+2935,"left sided intracerebral haemorrhage, unspecified",88996,"Right sided intracerebral hemorrhage, unspecified",0.9496698975563049
+2939,lobar cerebral haemorrhage,40879,Lobar cerebral hemorrhage,0.9539391398429871
+2940,ostium secundum atrial septal defect nos,57649,Ostium secundum atrial septal defect resolved,0.963153600692749
+2944,chronic rheumatic heart disease nos,38595,Chronic rheumatic heart disease,0.9466702938079834
+2951,cerebral haemorrhage,7356,Cerebral hemorrhage,0.9153422713279724
+2952,revascularisation of wall of heart,58072,Revascularization of wall of heart,0.9919283986091614
+2954,"right sided intracerebral haemorrhage, unspecified",88996,"Right sided intracerebral hemorrhage, unspecified",0.962823748588562
+2955,other specified peripheral vascular disease,3106,Peripheral vascular disease,0.9275558590888977
+2957,acute anterior st segment elevation myocardial infarction,85724,Acute anterior non-ST segment elevation myocardial infarction,0.9658144116401672
+2960,transient ischaemic attack clinical management plan,230035,Transient ischaemic attack care plan,0.9211313128471375
+2968,arteriosclerotic heart disease,17994,Arteriosclerotic vascular disease,0.9023216366767883
+2987,history of transient ischaemic attack,33720,Personal history of transient ischaemic attack,0.9532940983772278
+2993,fallot's tetralogy,17538,Tetralogy of Fallot,0.9556338787078857
+2994,[v]personal history of transient ischaemic attack,33720,Personal history of transient ischaemic attack,0.9606616497039795
+2997,thalamic haemorrhage,30976,Thalamic hemorrhage,0.9550660252571106
+2998,chronic myocardial disorder due to chemical or external agent,52655,Chronic myocardial disorder caused by chemical or external agent,0.9864943027496338
+2999,cortical haemorrhage,52328,Cortical hemorrhage,0.9255020022392273
+3022,tetralogy of fallot nos,17538,Tetralogy of Fallot,0.9357811808586121
+3023,carotid artery occluded,22642,Occlusion of carotid artery,0.9125416278839111
+3026,holt - oram syndrome,55268,Holt-Oram syndrome,0.9999998807907104
+3029,truncus arteriosus,47552,Common truncus arteriosus,0.9177746772766113
+3043,acute q-wave infarct,92964,Acute Q wave infarction - inferior,0.9588485360145569
+3044,coronary thrombosis,46953,Coronary artery thrombosis,0.9529376029968262
+3048,precerebral artery occlusion nos,62293,Precerebral arterial occlusion,0.9250927567481995
+3052,other specified cerebrovascular disease,5011,Cerebrovascular disease,0.9108481407165527
+3057,congenital aortic stenosis,237892,Congenital stenosis of aorta,0.9493643641471863
+3059,other emergency bypass of femoral artery,26862,Femoral artery bypass,0.9045863151550293
+3063,total anomalous pulmonary venous connection,45482,Partial anomalous pulmonary venous connection,0.9804778695106506
+3069,pulmonary valve anomalies,234125,Abnormality of pulmonary valve,0.9207155108451843
+3074,bypass of iliac artery by anastomosis of iliac artery to femoral artery,151814,Bypass of iliac artery by anastomosis of iliac artery to iliac artery,0.9613173007965088
+3075,thrombosis - coronary,46953,Coronary artery thrombosis,0.9122442603111267
+3077,other cerebrovascular disease nos,5011,Cerebrovascular disease,0.9080924391746521
+3081,other specified ostium secundum atrial septal defect,57649,Ostium secundum atrial septal defect resolved,0.970350444316864
+3089,truncus arteriosus,47552,Common truncus arteriosus,0.9177746772766113
+3091,haemorrhagic cerebral infarction,23615,Hemorrhagic cerebral infarction,0.9277313351631165
+3092,allograft replacement of three coronary arteries,77090,Allograft bypass of three coronary arteries,0.9141467213630676
+3094,persistent right aortic arch,133174,Left aortic arch,0.9006885886192322
+3105,subarachnoid haemorrhage from basilar artery,58899,Subarachnoid hemorrhage from basilar artery aneurysm,0.9018077850341797
+3107,congenital coronary arterio-venous fistula,80358,Congenital coronary arteriovenous fistula,0.9553288221359253
+3110,other specified chronic rheumatic heart disease,38595,Chronic rheumatic heart disease,0.9325494766235352
+3117,cerebral embolus,37654,Cerebral embolism,0.9419655799865723
+3119,post-myocardial infarction syndrome,43889,Postmyocardial infarction syndrome,0.9608827233314514
+3122,"tetralogy of fallot, unspecified",17538,Tetralogy of Fallot,0.9730040431022644
+3126,aneurysm of sinus of valsalva,125767,Sinus of Valsalva aneurysm with rupture,0.9386232495307922
+3127,post infarction pericarditis,59776,Post-infarction pericarditis,0.9915924072265625
+3133,vertebral artery compression syndrome,84276,Anterior spinal and vertebral artery compression syndromes,0.916028618812561
+3150,bypass aorta by anastomosis axillary to femoral artery nec,96321,Emergency bypass of aorta by anastomosis of axillary artery to femoral artery,0.9293093085289001
+3163,sequelae of subarachnoid haemorrhage,88822,Sequelae of subarachnoid hemorrhage,0.9383490085601807
+3171,atresia of pulmonary vein,53313,Pulmonary vein atresia,0.9773601293563843
+3183,stenosis of aortic arch,87078,Congenital stenosis of aortic arch,0.9174719452857971
+3185,acyanotic congenital heart disease nos,210427,Acyanotic congenital heart disease,0.9774778485298157
+3186,cardiac rupture after acute myocardial infarction,97358,Cardiac rupture due to and following acute myocardial infarction,0.9587158560752869
+3190,small ventricular septal defect,8020,Ventricular septal defect,0.9294708371162415
+3202,angina decubitus nos,17989,Angina decubitus,0.9147772192955017
+3203,"pulmonary valve anomaly, unspecified",234125,Abnormality of pulmonary valve,0.9164247512817383
+3205,congenital mitral stenosis,68503,Congenital stenosis of mitral valve,0.9147616028785706
+3206,"thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction",83849,"Thrombosis of atrium, auricular appendage, and ventricle due to and following acute myocardial infarction",0.9669248461723328
+3211,stenosis of superior vena cava,90555,Superior vena cava stenosis,0.9784930348396301
+3212,coronary artery spasm angina,20306,Coronary artery spasm,0.9217369556427002
+3216,nyha - new york heart association classification,15377,New York Heart Association Classification,0.9133671522140503
+3217,"intracerebral haemorrhage, multiple localised",53713,"Intracerebral hemorrhage, multiple localized",0.9115486145019531
+3218,lacunar stroke,234617,Sequela of lacunar stroke,0.9425516128540039
+3234,other precerebral artery occlusion,62293,Precerebral arterial occlusion,0.9351208806037903
+3239,subarachnoid hemorrhage,88822,Sequelae of subarachnoid hemorrhage,0.9468250870704651
+3244,other specified transposition of great vessels,81693,Complete transposition of great vessels,0.9490119218826294
+3247,bypass of aorta by anastomosis of axillary artery to bilateral femoral arteries,96321,Emergency bypass of aorta by anastomosis of axillary artery to femoral artery,0.9504275321960449
+3248,occlusion of mid left anterior descending coronary artery,60830,Occlusion of mid portion of anterior descending branch of left coronary artery,0.9385020136833191
+3252,other rheumatic heart disease nos,164600,Other and unspecified rheumatic heart disease,0.9279109239578247
+3256,allograft replacement of four or more coronary arteries,91989,Allograft bypass of four or more coronary arteries,0.9141435027122498
+3263,"intracerebral haemorrhage, multiple localized",53713,"Intracerebral hemorrhage, multiple localized",0.9447087645530701
+3276,atresia of aorta,72900,Atresia and stenosis of aorta,0.9210903644561768
+3282,sinus of valsalva aneurysm,125767,Sinus of Valsalva aneurysm with rupture,0.9470285177230835
+3287,other replacement of aneurysmal femoral artery,188523,Emergency replacement of aneurysmal femoral artery,0.9073300957679749
+3289,other specified other transplantation of heart,114009,Other transplantation of heart,0.9394407272338867
+3290,atresia or stenosis of aorta nos,72900,Atresia and stenosis of aorta,0.9350889325141907
+3292,revascularisation of toe,71031,Revascularization of toe,0.990529477596283
+3301,external capsule haemorrhage,75919,External capsule hemorrhage,0.9496577978134155
+3313,occlusion of proximal left anterior descending coronary artery,65961,Occlusion of proximal portion of anterior descending branch of left coronary artery,0.9315431714057922
+3318,cerebral ischaemic stroke due to small artery occlusion,71040,Cerebral ischemic stroke due to small artery occlusion,0.9397400617599487
+3319,pfo - patent foramen ovale,10205,Patent foramen ovale,0.9058926701545715
+3325,stenosis of inferior vena cava,90544,Inferior vena cava stenosis,0.9772812128067017
+3331,posterior cerebral circulation stroke,17050,Posterior cerebral circulation infarction,0.9209374785423279
+3333,ischaemic dilated cardiomyopathy due to coronary artery disease,68500,Ischemic dilated cardiomyopathy due to coronary artery disease,0.9060924649238586
+3340,partial anterior cerebral circulation stroke,13027,Partial anterior cerebral circulation infarction,0.9264349937438965
+3346,ostium secundum type atrial septal defect,57649,Ostium secundum atrial septal defect resolved,0.9724268913269043
+3363,left ventricle to right atrial communication,80840,Left ventricular-right atrial communication,0.9770457744598389
+3368,allograft replacement of two coronary arteries,94640,Allograft bypass of two coronary arteries,0.912626326084137
+3370,atrial septal defect as current complication following acute myocardial infarction,95997,Atrial septal defect due to and following acute myocardial infarction,0.9477535486221313
+3373,congenital tricuspid atresia or stenosis nos,64448,Congenital tricuspid atresia and stenosis,0.9704087376594543
+3379,"postoperative myocardial infarction, unspecified",53888,Postoperative myocardial infarction,0.913815975189209
+3380,sequelae of intracerebral haemorrhage,81130,Sequelae of intracerebral hemorrhage,0.9365409016609192
+3384,subarachnoid hemorrhage,88822,Sequelae of subarachnoid hemorrhage,0.9468250870704651
+3386,malignant hypertensive heart disease nos,63570,Malignant hypertensive heart disease,0.9612400531768799
+3391,intrapontine haemorrhage,31557,Intrapontine hemorrhage,0.9318991303443909
+3397,brain stem haemorrhage,56195,Brain stem hemorrhage,0.9294000864028931
+3414,cerebral ischaemic stroke due to global hypoperfusion with watershed infarct,68847,Cerebral ischemic stroke due to global hypoperfusion with watershed infarct,0.9647318124771118
+3421,"congenital malformation of tricuspid valve, unspecified",64945,Congenital anomaly of tricuspid valve,0.9079554080963135
+3424,vertebral artery occluded,36790,Vertebral artery occlusion,0.928663432598114
+3439,spontaneous haemorrhage of cortical intracerebral hemisphere,75454,Spontaneous hemorrhage of cortical intracerebral hemisphere,0.9661733508110046
+3445,congenital tricuspid stenosis,86015,Congenital stenosis of tricuspid valve,0.9365838766098022
+3449,history of subarachnoid haemorrhage,37636,History of subarachnoid hemorrhage,0.9394832253456116
+3455,heart and lung transplant,200506,Transplanted heart-lung present,0.9210420846939087
+3461,occlusion of distal left anterior descending coronary artery,76900,Occlusion of distal portion of anterior descending branch of left coronary artery,0.9396588802337646
+3465,type ii diabetes mellitus with peripheral angiopathy,100587,Type 2 diabetes mellitus with peripheral angiopathy,0.9641991257667542
+3466,coronary endarterectomy,59143,Endarterectomy of coronary artery,0.9515497088432312
+3479,myocardial infarct,8293,Myocardial infarction,0.9849605560302734
+3485,cerebral ischaemic stroke due to dissection of artery,84991,Cerebral ischemic stroke due to dissection of artery,0.9368777275085449
+3488,allograft replacement of one coronary artery,105164,Allograft bypass of one coronary artery,0.9044066071510315
+3495,total anterior cerebral circulation stroke,19885,Total anterior cerebral circulation infarction,0.9224967956542969
+3498,intracerebellar and posterior fossa haemorrhage,65772,Intracerebellar and posterior fossa hemorrhage,0.9651049971580505
+3501,vertebrobasilar territory transient ischaemic attack,49180,Vertebrobasilar territory transient ischemic attack,0.9098726511001587
+3502,congenital left ventricular diverticulum,96408,Congenital diverticulum of left ventricle,0.9841320514678955
+3515,revision of bypass for coronary artery nos,39805,Revision of bypass for coronary artery,0.9247834086418152
+3517,ischemic cardiomyopathy,75893,Ischemic congestive cardiomyopathy,0.9162864089012146
+3519,other heart bulb and septal closure defect,168994,Heart bulb or septal closure defects NOS,0.9324589967727661
+3521,basilar artery occluded,48418,Basilar artery occlusion,0.9262142777442932
+3522,subarachnoid haemorrhage from carotid siphon and bifurcation,106389,Subarachnoid hemorrhage from carotid siphon and bifurcation,0.9690812826156616
+3529,posterior cerebral circulation haemorrhagic infarction,58383,Posterior cerebral circulation hemorrhagic infarction,0.9631655216217041
+3532,"congenital aortic valve insufficiency, unspecified",65581,Congenital insufficiency of aortic valve,0.9666898250579834
+3533,malignant hypertensive heart disease with congestive cardiac failure,98113,Malignant hypertensive heart disease with congestive heart failure,0.9903284311294556
+3535,congenital insufficiency of the pulmonary valve,88018,Congenital insufficiency of pulmonary valve,0.9955964684486389
+3540,percutaneous transluminal coronary thrombolytic using streptokinase,76541,Percutaneous transluminal coronary thrombolysis using streptokinase,0.9776022434234619
+3548,postcardiotomy syndrome - post-operative,84140,Postcardiotomy syndrome,0.9240343570709229
+3551,hypertensive renal + heart dis,51233,Hypertensive heart AND renal disease,0.9084154963493347
+3554,microinfarction of heart,108365,Microinfarct of heart,0.9887418150901794
+3559,intracerebral hemorrhage,81130,Sequelae of intracerebral hemorrhage,0.9405000805854797
+3565,spontaneous haemorrhage of cerebral hemisphere,99634,Spontaneous hemorrhage of cerebral hemisphere,0.9614716172218323
+3568,acute st segment elevation myocardial infarction due to mid left anterior descending coronary artery occlusion,123901,Acute ST segment elevation myocardial infarction due to occlusion of anterior descending branch of left coronary artery,0.9613698124885559
+3578,transient cerebral ischemia,110396,Transient cerebral ischemia NOS,0.9508529901504517
+3599,aortic coarctation,16609,Coarctation of aorta,0.911012589931488
+3607,congenital aortic valve insufficiency nos,65581,Congenital insufficiency of aortic valve,0.9433576464653015
+3609,peripheral artery disease,15942,Peripheral arterial disease,0.9526241421699524
+3614,other chronic pulmonary heart disease nos,227785,Other chronic pulmonary heart disease,0.9434803128242493
+3617,double outlet right ventricle nos,39285,Double outlet right ventricle,0.9454765915870667
+3620,allotransplantation of heart and lung,78940,Allotransplant of heart and lung,0.9586450457572937
+3626,cerebrovascular accident with intracranial haemorrhage,84338,Cerebrovascular accident with intracranial hemorrhage,0.9691004157066345
+3629,anomalous origin of coronary artery from pulmonary trunk,134838,Anomalous origin of coronary artery from pulmonary arterial tree,0.913730800151825
+3631,acute cerebrovascular accident of basal ganglia,72121,Cerebrovascular accident of basal ganglia,0.9811187386512756
+3647,type 1 diabetes mellitus with peripheral angiopathy,117329,Peripheral angiopathy due to type 1 diabetes mellitus,0.9771026372909546
+3649,"anomaly of great veins, unspecified",77903,Anomalies of great veins,0.9453368186950684
+3652,single vessel coronary artery disease,13844,Single coronary vessel disease,0.9721845388412476
+3656,laci - lacunar infarction,8576,Lacunar infarction,0.9504261612892151
+3665,lacunar haemorrhage,65437,Lacunar hemorrhage,0.9398816823959351
+3680,hypertensive heart and renal disease nos,51233,Hypertensive heart AND renal disease,0.944442629814148
+3681,muscular ventricular septal defect,43595,Muscular ventricular septum defect,0.9771257042884827
+3686,cerebrovascular accident due to right carotid artery stenosis,114295,Cerebrovascular accident due to stenosis of right carotid artery,0.9902124404907227
+3690,other great vein anomalies,77903,Anomalies of great veins,0.9238376617431641
+3703,other specified revision of bypass for coronary artery,39805,Revision of bypass for coronary artery,0.93705815076828
+3707,other pulmonary heart disease,227785,Other chronic pulmonary heart disease,0.9507495760917664
+3709,benign hypertensive heart disease nos,87436,Benign hypertensive heart disease,0.9352220892906189
+3710,[x]other congenital malformations of tricuspid valve,64945,Congenital anomaly of tricuspid valve,0.9012094736099243
+3713,acute inferior st segment elevation myocardial infarction,67254,Acute inferior non-ST segment elevation myocardial infarction,0.967255711555481
+3714,left posterior cerebral artery thrombosis,124190,Thrombosis of left posterior cerebral artery,0.9865731000900269
+3724,"past myocardial infarction diagnosed on ecg and/or other special investigation, but currently presenting no symptoms",117413,"Past myocardial infarction diagnosed on electrocardiogram AND/OR other special investigation, but currently presenting no symptoms",0.9480870366096497
+3728,diverticulum of kommerell,74879,Kommerell's diverticulum,0.9728226065635681
+3731,balloon angioplasty of the superficial femoral artery,76305,Percutaneous balloon angioplasty of common femoral artery,0.9192361235618591
+3740,fused commissure of the mitral valve,121588,Fused commissures of mitral valve,0.9868842959403992
+3743,cerebrovascular accident due to left carotid artery stenosis,120217,Cerebrovascular accident due to stenosis of left carotid artery,0.9856485724449158
+3746,type ii diabetes mellitus with peripheral angiopathy,100587,Type 2 diabetes mellitus with peripheral angiopathy,0.9641991257667542
+3752,other replacement of aneurysmal common femoral artery,107814,Emergency replacement of aneurysmal common femoral artery,0.925132155418396
+3754,double vessel coronary artery disease,16194,Double coronary vessel disease,0.9695183038711548
+3756,congenital stenosis of ascending aorta,237892,Congenital stenosis of aorta,0.9221149682998657
+3765,acute cerebrovascular accident of brainstem,81186,Cerebrovascular accident of brainstem,0.9758333563804626
+3768,congenital superior vena cava stenosis,87581,Congenital stenosis of superior vena cava,0.9891968965530396
+3773,"double outlet right ventricle, unspecified",39285,Double outlet right ventricle,0.9574691653251648
+3781,mixed myocardial ischaemia and infarction,100863,Mixed myocardial ischemia and infarction,0.9114819169044495
+3784,recurrent angina after coronary stent placement,120189,Recurrent angina following placement of coronary artery stent,0.9689633250236511
+3785,chronic left ventricular systolic dysfunction,68361,Chronic systolic dysfunction of left ventricle,0.9772125482559204
+3786,pre-infarction syndrome,6898,Preinfarction syndrome,0.9299776554107666
+3794,connection of mammary artery to coronary artery os,56406,Connection of mammary artery to coronary artery,0.9360358119010925
+3804,discordant ventriculoarterial connection with discordant atrioventricular connection,26994,Discordant ventriculoarterial connection,0.9414047598838806
+3805,acute st segment elevation myocardial infarction due to proximal left anterior descending coronary artery occlusion,131768,Acute ST segment elevation myocardial infarction due to occlusion of proximal portion of anterior descending branch of left coronary artery,0.9576520323753357
+3809,pulmonary artery agenesis,87162,Agenesis of pulmonary artery,0.9823770523071289
+3810,rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction,128925,Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction,0.9775422811508179
+3812,spontaneous haemorrhage of brain stem,118181,Spontaneous hemorrhage of brain stem,0.9528191685676575
+3819,endocardial cushion defects nos,92694,Endocardial cushion defect,0.9260537624359131
+3828,dextratransposition of aorta,102114,Dextrotransposition of aorta,0.9649990200996399
+3833,anterior cerebral circulation haemorrhagic infarction,61710,Anterior cerebral circulation hemorrhagic infarction,0.9585944414138794
+3835,indirect heart revascularisat.,134061,Indirect heart revascularization,0.9031120538711548
+3837,other bypass of iliac artery by anastomosis,151814,Bypass of iliac artery by anastomosis of iliac artery to iliac artery,0.9377349019050598
+3841,endarterectomy of femoral artery,30407,Endarterectomy of common femoral artery,0.9570421576499939
+3844,other replacement aneurysmal femoral artery by anastomosis,199451,Emergency replacement of aneurysmal femoral artery by anastomosis,0.9428074359893799
+3851,chronic rheumatic pericarditis nos,161162,Chronic rheumatic pericarditis,0.9623316526412964
+3855,atrioventricular septal defect,207161,Acquired atrioventricular septal defect,0.9806338548660278
+3863,transient ischaemic attacks,52343,High risk of transient ischaemic attack,0.9177318811416626
+3886,ischaemic ulcer of toe of right foot due to atherosclerotic disease,119485,Ischemic ulcer of toe of right foot due to atherosclerotic disease,0.9297661781311035
+3891,ebstein's malformation of tricuspid valve,33047,Ebstein's anomaly of tricuspid valve,0.9125396609306335
+3895,"mental retardation, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth",72726,"Intellectual disability, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth",0.9115597605705261
+3899,angina associated with type 2 diabetes mellitus,169687,Angina associated with type II diabetes mellitus,0.9703925251960754
+3903,recurrent angina after percutaneous transluminal coronary angioplasty,127782,Recurrent angina status post percutaneous transluminal coronary angioplasty,0.9557567834854126
+3906,acute st segment elevation myocardial infarction due to distal left anterior descending coronary artery occlusion,121220,Acute ST segment elevation myocardial infarction due to occlusion of distal portion of anterior descending branch of left coronary artery,0.9635796546936035
+3908,pulmonary embolism as current complication following acute myocardial infarction,131019,Pulmonary embolism due to and following acute myocardial infarction,0.939353346824646
+3914,right posterior cerebral artery thrombosis,133305,Thrombosis of right posterior cerebral artery,0.9854395389556885
+3923,percutaneous transluminal coronary balloon angioplasty,34511,Percutaneous transluminal balloon angioplasty,0.9260704517364502
+3928,revascularisation of lower limb,76845,Revascularization of lower limb,0.9915452003479004
+3939,cor - chronic cor pulmonale,19696,Chronic cor pulmonale,0.9754213690757751
+3949,recurrent angina after coronary artery bypass graft,127773,Recurrent angina status post coronary artery bypass graft,0.9322100877761841
+3958,intracerebral haemorrhage with intraventricular haemorrhage,26277,Intracerebral hemorrhage with intraventricular hemorrhage,0.9383894801139832
+3962,left cerebellar artery thrombosis,142547,Thrombosis of left cerebellar artery,0.9843494892120361
+3972,cfa - endarterectomy of the common femoral artery,30407,Endarterectomy of common femoral artery,0.9440043568611145
+3974,other replacement of aneurysmal superficial femoral artery,125399,Emergency replacement of aneurysmal superficial femoral artery,0.9354982376098633
+3986,tof - tetralogy of fallot,17538,Tetralogy of Fallot,0.9120199084281921
+3990,right cerebellar artery thrombosis,142549,Thrombosis of right cerebellar artery,0.9816992878913879
+3992,cerebral venous sinus thrombosis in pregnancy,78404,Cerebral venous thrombosis in pregnancy,0.93535977602005
+3998,single anastomosis of thoracic artery to coronary artery nec,194741,"Anastomosis of thoracic artery to coronary artery, single",0.9319762587547302
+4003,percutaneous transluminal coronary angioplasty using drug eluting balloon catheter,139284,Percutaneous transluminal angioplasty of coronary artery using drug eluting balloon catheter,0.982801079750061
+4027,cerebrovascular accident due to right carotid artery occlusion,109133,Cerebrovascular accident due to occlusion of right carotid artery,0.9933720827102661
+4030,ischaemic ulcer of left heel due to atherosclerotic disease,135114,Ischemic ulcer of left heel due to atherosclerotic disease,0.9411434531211853
+4031,stroke/cerebrovascular accident 6 month review,17569,Cerebrovascular accident 6 month review,0.9418761134147644
+4037,femoral-popliteal artery vascular bypass,25194,Femoral-popliteal artery bypass graft,0.9592202305793762
+4055,congenital inferior vena cava stenosis,81375,Congenital stenosis of inferior vena cava,0.9900152683258057
+4060,left ventricular failure with normal ejection fraction due to coronary artery disease,140104,Left ventricular failure with normal ejection fraction due to coronary arteriosclerosis,0.9353749752044678
+4064,occlusion of left anterior descending coronary artery,77084,Occlusion of anterior descending branch of left coronary artery,0.9494554400444031
+4070,stroke due to thrombosis of left posterior cerebral artery,124190,Thrombosis of left posterior cerebral artery,0.9632350206375122
+4071,bilateral embolism of middle cerebral arteries,164843,Embolism of bilateral middle cerebral arteries,0.9971869587898254
+4090,right sided atrium connecting to left ventricle,174380,Right sided atrium connecting to right ventricle,0.9956545829772949
+4094,cardiorenal disease,88157,Cardiorenal syndrome,0.9249769449234009
+4097,acute papillary muscle infarction,138802,Acute infarction of papillary muscle,0.9817480444908142
+4098,right ventricular failure due to pulmonary disease,168853,Right ventricular failure due to disorder of pulmonary circulation,0.9360747337341309
+4102,anomalous communication of coronary artery,65887,Anomalous coronary artery communication,0.9646186232566833
+4105,eisenmenger syndrome,67294,Eisenmenger's syndrome,0.9823826551437378
+4109,pericarditis secondary to acute myocardial infarction,171475,Pericarditis due to acute myocardial infarction,0.9346210360527039
+4111,haemorrhagic cerebral infarction due to hypertension,163420,Hemorrhagic cerebral infarction due to hypertension,0.9613306522369385
+4115,cerebral venous sinus thrombosis in puerperium,98325,Cerebral venous thrombosis in puerperium,0.9536387324333191
+4119,peripheral artery occlusive disease,20183,Peripheral arterial occlusive disease,0.962077260017395
+4120,peripheral arterial vascular disease,15942,Peripheral arterial disease,0.9611220955848694
+4121,ischaemic ulcer of right lower leg due to atherosclerotic disease,99561,Ischemic ulcer of right lower leg due to atherosclerotic disease,0.9300480484962463
+4124,sequelae of cerebrovascular disease,5011,Cerebrovascular disease,0.9249821305274963
+4137,heart revascularisation,146626,Heart revascularization,0.9863558411598206
+4141,other specified endocardial cushion defects,92694,Endocardial cushion defect,0.906606912612915
+4143,ebstein anomaly of tricuspid valve,33047,Ebstein's anomaly of tricuspid valve,0.9811342358589172
+4156,pulmonary artery dilatation,39080,Dilatation of pulmonary artery,0.9789098501205444
+4172,anginal chest pain at rest,107958,Chest pain at rest,0.9127916693687439
+4179,coronary arteriosclerosis of coronary artery bypass graft,201227,Coronary arteriosclerosis following coronary artery bypass graft,0.9828271269798279
+4183,dysphagia due to and following non-traumatic intracerebral haemorrhage,168992,Dysphagia due to and following non-traumatic intracerebral hemorrhage,0.9718918204307556
+4186,bilateral occlusion of pontine arteries,163129,Occlusion of bilateral pontine arteries,0.9950882196426392
+4191,brain stem infarct,26420,Brain stem infarction,0.9846797585487366
+4192,bilateral intermittent claudication of lower limbs due to atherosclerosis of nonbiological bypass graft,144750,Intermittent claudication of bilateral lower limbs due to atherosclerosis of nonbiological bypass graft,0.9961373805999756
+4193,subarachnoid haemorrhage from basilar artery aneurysm,58899,Subarachnoid hemorrhage from basilar artery aneurysm,0.9784689545631409
+4212,percutaneous transluminal angioplasty of lower limb,226669,Percutaneous transluminal angioplasty of artery of lower limb,0.9618414044380188
+4214,postmyocardial infarction pericardial effusion,164670,Pericardial effusion following myocardial infarction,0.9430152177810669
+4215,"endocardial cushion defects, unspecified",92694,Endocardial cushion defect,0.9532970190048218
+4216,endocardial cushion defects nos,92694,Endocardial cushion defect,0.9260537624359131
+4217,holt oram syndrome,55268,Holt-Oram syndrome,0.9933187961578369
+4218,atrial septal defect of fossa ovalis,25463,Atrial septal defect within oval fossa,0.9716342091560364
+4230,heart transplantation,24131,Transplantation of heart,0.9648429155349731
+4238,coronary artery occlusion,31850,Coronary occlusion,0.9508328437805176
+4244,postoperative transmural myocardial infarction other sites,205213,Postoperative transmural myocardial infarction,0.9253442287445068
+4257,right ventricular hypoplasia,93259,Left ventricular hypoplasia,0.9701427817344666
+4276,rupture of chordae tendinae as current complication following acute myocardial infarction,146862,Rupture of chordae tendinae due to and following acute myocardial infarction,0.9723801612854004
+4278,ventricular aneurysm as current complication following acute myocardial infarction,144768,Ventricular aneurysm due to and following acute myocardial infarction,0.9005874395370483
+4279,arrhythmia as current complication following acute myocardial infarction,166273,Arrhythmia due to and following acute myocardial infarction,0.9090674519538879
+4281,spontaneous haemorrhage of deep cerebral hemisphere,172019,Spontaneous hemorrhage of deep cerebral hemisphere,0.9613776803016663
+4283,subcortical hemorrhage,63060,Subcortical cerebral hemorrhage,0.9530127048492432
+4289,bilateral occlusion of middle cerebral arteries,154903,Occlusion of bilateral middle cerebral arteries,0.9960983991622925
+4291,multi infarct dementia,14801,Multi-infarct dementia,0.9925678968429565
+4292,right middle cerebral artery thrombosis,71967,Thrombosis of right middle cerebral artery,0.986494243144989
+4293,cerebral ischaemic stroke due to aortic arch embolism,179349,Cerebral ischemic stroke due to aortic arch embolism,0.9420918226242065
+4296,stroke due to embolism of left anterior cerebral artery,164671,Embolism of left anterior cerebral artery,0.9590697288513184
+4301,ischaemic ulcer of left lower leg due to atherosclerotic disease,119439,Ischemic ulcer of left lower leg due to atherosclerotic disease,0.9279982447624207
+4308,ischaemic ulcer of toe of left foot due to atherosclerotic disease,135105,Ischemic ulcer of toe of left foot due to atherosclerotic disease,0.9275874495506287
+4309,diabetic peripheral vascular disease,52906,Peripheral vascular disorder due to diabetes mellitus,0.9187474250793457
+4314,fluoroscopic angioplasty of bilateral iliac arteries and insertion of bilateral iliac artery stents,187889,Angioplasty of bilateral iliac arteries and insertion of bilateral iliac artery stents using fluoroscopic guidance with contrast,0.9501545429229736
+4315,balloon angioplasty of the common femoral artery,76305,Percutaneous balloon angioplasty of common femoral artery,0.9541072249412537
+4323,revascularisation of whole leg,99672,Revascularization of whole leg,0.992458164691925
+4325,femoral-distal bypass with anterior tibial artery,194466,Femoral-distal bypass with posterior tibial artery,0.9485697746276855
+4333,angioplasty of right tibial artery using fluoroscopic guidance,235834,Angioplasty of right tibial artery using fluoroscopic guidance with contrast,0.9714639782905579
+4344,femoropopliteal reversed vein bypass graft,96360,Femoroperoneal reversed vein bypass graft,0.9315516948699951
+4345,fluoroscopy guided angioplasty of artery of right lower limb,180499,Angioplasty of artery of right lower limb using fluoroscopic guidance with contrast,0.9104085564613342
+4348,right ventricular failure due to pulmonary vascular disease,168853,Right ventricular failure due to disorder of pulmonary circulation,0.9195719361305237
+4362,partial atrioventricular septal defect,207161,Acquired atrioventricular septal defect,0.9613756537437439
+4375,left superior vena cava persisting to coronary sinus,166803,Left superior vena cava persisting to coronary sinus and right atrium,0.968386709690094
+4376,left superior caval vein (svc) persisting to left sided atrium,192974,Left superior caval vein persisting to left sided atrium,0.911909818649292
+4383,haemodynamically insignificant ventricular septal defect,171454,Hemodynamically insignificant ventricular septal defect,0.9740513563156128
+4402,pericarditis following myocardial infarction,171475,Pericarditis due to acute myocardial infarction,0.9461050629615784
+4417,chronic rheumatic mitral valvulitis,119259,Chronic mitral valvulitis due to rheumatic heart disease,0.9394457340240479
+4419,pulmonary artery congenital abnormality,47976,Congenital anomaly of pulmonary artery,0.9699746370315552
+4428,hlh - hypoplastic left heart syndrome,27481,Hypoplastic left heart syndrome,0.9358968734741211
+4429,hlhs - hypoplastic left heart syndrome,27481,Hypoplastic left heart syndrome,0.9109973311424255
+4439,left-sided heart failure,145084,Acute left-sided heart failure,0.9588954448699951
+4441,chronic rheumatic mediastinopericarditis,198925,Chronic mediastinopericarditis due to rheumatic heart disease,0.9493822455406189
+4451,haemorrhage of medulla oblongata,97131,Hemorrhage of medulla oblongata,0.9560955762863159
+4458,bilateral embolism of cerebellar arteries,209082,Embolism of bilateral cerebellar arteries,0.9969022274017334
+4461,acute stroke due to occlusion of right middle cerebral artery,71527,Occlusion of right middle cerebral artery,0.9233166575431824
+4464,acute stroke due to occlusion of left posterior cerebral artery,107521,Occlusion of left posterior cerebral artery,0.9260754585266113
+4465,stroke due to thrombosis of right cerebellar artery,142549,Thrombosis of right cerebellar artery,0.9512779116630554
+4467,stroke and migraine,149734,Stroke co-occurrent with migraine,0.9074055552482605
+4469,cerebral ischaemic stroke due to hypercoagulable state,164515,Cerebral ischemic stroke due to hypercoagulable state,0.9446284770965576
+4472,infarction of brain stem,26420,Brain stem infarction,0.9776471853256226
+4473,ischaemic ulcer of left foot due to atherosclerotic disease,174592,Ischemic ulcer of left foot due to atherosclerotic disease,0.9180688858032227
+4474,bilateral atherosclerosis of lower limbs with gangrene,167382,Gangrene of bilateral lower limbs co-occurrent and due to atherosclerosis,0.9487096071243286
+4475,type i diabetes mellitus with peripheral angiopathy,28457,Peripheral angiopathy due to diabetes mellitus,0.9040453433990479
+4484,revision of bypass of femoral artery with anastomosis of femoral artery to femoral artery,175185,Anastomosis of femoral artery to femoral artery for revision of existing femoral bypass,0.9706777930259705
+4485,revision of bypass of femoral artery with anastomosis of femoral artery to femoral artery using prosthesis,199282,Anastomosis of femoral artery to femoral artery using prosthesis for revision of existing femoral bypass,0.9778710603713989
+4486,coronary artery bypass grafting using free right internal thoracic artery graft from aorta to posterolateral branch of circumflex branch of left coronary artery,199280,Coronary artery bypass grafting using free right internal thoracic artery graft from aorta to posterior lateral branch of circumflex branch of left coronary artery,0.9481641054153442
+4489,percutaneous embolectomy of aortoiliac segment,118595,Embolectomy of aortoiliac segment,0.948712170124054
+4490,fluoroscopic angioplasty of right iliac artery and insertion of stent,186481,Angioplasty of right iliac artery and insertion of stent using fluoroscopic guidance with contrast,0.9445666074752808
+4491,cia - balloon angioplasty of the common iliac artery,64443,Percutaneous balloon angioplasty of common iliac artery,0.9073716402053833
+4493,femfem x over - femorofemoral crossover bypass graft,47081,Femorofemoral crossover bypass graft,0.9023687243461609
+4494,coronary atherectomy,166856,Coronary artery atherectomy,0.9608490467071533
+4502,fluoroscopic angioplasty of infrapopliteal artery,212454,Angioplasty of infrapopliteal artery using fluoroscopic guidance with contrast,0.9199736714363098
+4506,percutaneous transluminal angioplasty of common femoral artery using fluoroscopic guidance,83474,Percutaneous transluminal angioplasty of common femoral artery using fluoroscopic guidance with contrast,0.971479594707489
+4507,angioplasty of common femoral artery using fluoroscopic guidance,167366,Angioplasty of common femoral artery using fluoroscopic guidance with contrast,0.9598197340965271
+4512,above knee femoral-popliteal artery bypass using autogenous vein graft,186972,Femoral-popliteal artery bypass using autogenous vein graft,0.9395427703857422
+4513,percutaneous transluminal angioplasty of lower limb artery,226669,Percutaneous transluminal angioplasty of artery of lower limb,0.9911142587661743
+4515,insertion of endovascular stent into artery of lower limb,194872,Endovascular insertion of stent into artery of lower limb,0.9946156740188599
+4518,femoropopliteal bypass graft,37715,Femoropopliteal prosthetic bypass graft,0.9205984473228455
+4520,endarterectomy of vertebral artery nec,168768,Endarterectomy of vertebral artery,0.9279457926750183
+4525,eia - endarterectomy of the external iliac artery,96102,Endarterectomy of external iliac artery,0.9264867305755615
+4527,aortic bifurcation graft,31175,Aortic bifurcation bypass graft,0.9365693926811218
+4529,revascularisation of foot,111301,Revascularization of foot,0.9902080297470093
+4530,myocardial revascularisation,83453,Myocardial revascularization,0.988616943359375
+4541,other replacement of aneurysmal deep femoral artery,160009,Emergency replacement of aneurysmal deep femoral artery,0.9281891584396362
+4547,fluoroscopic percutaneous transluminal angioplasty of coronary artery,192322,Percutaneous transluminal angioplasty of coronary artery using fluoroscopic guidance with contrast,0.9210512042045593
+4548,percutaneous transluminal angioplasty of profunda femoris artery using fluoroscopic guidance,109978,Percutaneous transluminal angioplasty of profunda femoris artery using fluoroscopic guidance with contrast,0.9807594418525696
+4550,angioplasty of artery of right lower limb using fluoroscopic guidance,180499,Angioplasty of artery of right lower limb using fluoroscopic guidance with contrast,0.9640669822692871
+4555,fluoroscopic angioplasty of iliac artery and insertion of stent,231473,Angioplasty of iliac artery and insertion of stent using fluoroscopic guidance with contrast,0.9344556331634521
+4556,angiogram of popliteal artery with insertion of stent,52213,Insertion of popliteal artery stent,0.9115074276924133
+4559,carotid-carotid bypass graft with vein,190434,Bypass of carotid artery to carotid artery using vein graft,0.9225709438323975
+4562,congenital pulmonary vein stenosis,101955,Congenital stenosis of pulmonary veins,0.9640710353851318
+4565,chronic disease of heart,134380,Chronic heart disease,0.9718669652938843
+4566,congenital aortic valve abnormality,82711,Congenital anomaly of aortic valve,0.9636492133140564
+4567,arteriosclerosis of autologous vein coronary artery bypass graft with angina,191898,Arteriosclerosis of autologous vein coronary artery bypass graft,0.9800403714179993
+4569,pa - pulmonary vein atresia,53313,Pulmonary vein atresia,0.9272146821022034
+4577,double-chambered right ventricle,98824,Two chambered right ventricle,0.9277761578559875
+4600,abnormal origin of dual left anterior descending coronary arteries from right coronary artery and left coronary artery,234951,Anomalous origin of dual left anterior descending coronary arteries from right coronary artery and left coronary artery,0.9790492057800293
+4603,partial anomalous pulmonary venous return,45179,Total anomalous pulmonary venous return,0.9803757667541504
+4604,acute anterior st segment elevation myocardial infarction with right ventricular involvement,205988,Acute anterior non-ST segment elevation myocardial infarction with right ventricular involvement,0.9739623665809631
+4617,congenital narrowed subclavian artery,207663,Congenital absence of subclavian artery,0.916465163230896
+4619,chronic rheumatic carditis,157544,Chronic carditis due to rheumatic heart disease,0.929534912109375
+4622,congenital anomaly of heart,51089,Congenital anomaly of heart valve,0.9031049013137817
+4625,ap - aortopulmonary window,59373,Aortopulmonary window,0.9243908524513245
+4636,complete atrioventricular septal defect,207161,Acquired atrioventricular septal defect,0.9697898030281067
+4653,past history of myocardial infarction,26713,History of myocardial infarction,0.9736636877059937
+4661,abnormal origin of right coronary artery from left coronary artery,234962,Anomalous origin of right coronary artery from left coronary artery,0.9650136828422546
+4662,dilation of left atrioventricular (not morphologically mitral) valve in double inlet ventricle,190963,Dilatation of left atrioventricular (not morphologically mitral) valve in double inlet ventricle,0.9768500328063965
+4665,anomalous pulmonary venous connection,45482,Partial anomalous pulmonary venous connection,0.98102205991745
+4667,chronic rheumatic myocarditis,169683,Chronic myocarditis due to rheumatic heart disease,0.9542788863182068
+4668,hypertensive cardiovascular disease,19366,Hypertensive heart disease,0.9523746371269226
+4677,kommerell diverticulum,74879,Kommerell's diverticulum,0.9757831692695618
+4682,inferior vena cava abnormality,72771,Inferior vena cava syndrome,0.910815417766571
+4686,congenital dysplastic truncal valve,197806,Congenital dysplasia of truncal valve,0.9379047155380249
+4696,coronary artery bypass grafting planned,36018,Coronary artery bypass graft operation planned,0.9443762898445129
+4699,coronary arteriosclerosis due to radiation,158493,Coronary arteriosclerosis caused by radiation,0.9824051856994629
+4701,massive supratentorial cerebral haemorrhage,118555,Massive supratentorial cerebral hemorrhage,0.9613339304924011
+4702,cerebral haemorrhage,7356,Cerebral hemorrhage,0.9153422713279724
+4707,subcortical cerebral haemorrhage,63060,Subcortical cerebral hemorrhage,0.9441060423851013
+4712,bilateral embolism of carotid arteries,195205,Embolism of bilateral carotid arteries,0.9950054883956909
+4715,stroke due to thrombosis of left anterior cerebral artery,187288,Thrombosis of left anterior cerebral artery,0.9582825899124146
+4718,mid - multi-infarct dementia,14801,Multi-infarct dementia,0.9791392683982849
+4719,acute stroke due to occlusion of left middle cerebral artery,68776,Occlusion of left middle cerebral artery,0.9266453385353088
+4720,stroke due to occlusion of right anterior cerebral artery,160008,Occlusion of right anterior cerebral artery,0.9541525840759277
+4722,cerebral arterial embolism,37654,Cerebral embolism,0.9294673204421997
+4728,history of embolic stroke,204389,History of embolic stroke without deficits,0.9362979531288147
+4729,stroke due to occlusion of left anterior cerebral artery,150904,Occlusion of left anterior cerebral artery,0.9559642672538757
+4732,bilateral occlusion of anterior cerebral arteries,233043,Occlusion of bilateral anterior cerebral arteries,0.9956166744232178
+4735,stroke due to embolism of left carotid artery,164698,Embolism of left carotid artery,0.9496416449546814
+4736,stroke due to embolism of bilateral middle cerebral arteries,164843,Embolism of bilateral middle cerebral arteries,0.9587328433990479
+4737,stroke due to thrombosis of left cerebellar artery,142547,Thrombosis of left cerebellar artery,0.9529385566711426
+4738,ischaemic ulcer of left ankle due to atherosclerotic disease,147255,Ischemic ulcer of left ankle due to atherosclerotic disease,0.925629198551178
+4739,bilateral lower limb atherosclerosis pain at rest co-occurrent and due to atherosclerosis,179691,Pain at rest of bilateral lower limbs co-occurrent and due to atherosclerosis,0.9442620277404785
+4747,occlusion of basilar artery,48418,Basilar artery occlusion,0.9867870807647705
+4749,pure hypercholesterolaemia,1538,Pure hypercholesterolemia,0.9546595215797424
+4750,mixed hyperlipidaemia,4442,Mixed hyperlipidemia,0.9246460199356079
+4751,familial hypercholesterolaemia,5708,Familial hypercholesterolemia,0.9756792783737183
+4752,pure hypercholesterolaemia nos,1538,Pure hypercholesterolemia,0.906704843044281
+4753,familial hypercholesterolaemia,5708,Familial hypercholesterolemia,0.9756792783737183
+4754,possible familial hypercholesterolaemia,24760,Probable familial hypercholesterolaemia,0.9834545254707336
+4755,familial combined hyperlipidaemia,20123,Familial combined hyperlipidemia,0.9588820934295654
+4757,polygenic hypercholesterolaemia,20919,Polygenic hypercholesterolemia,0.9729546904563904
+4758,secondary hyperlipidaemia,24106,Secondary hyperlipidemia,0.9400140643119812
+4759,"hyperlipidaemia, group a",36309,"Hyperlipidemia, group A",0.9367291927337646
+4760,secondary hypercholesterolaemia,22376,Secondary hypercholesterolemia,0.9633920788764954
+4763,"fredrickson's hyperlipoproteinaemia, type iia",55848,Fredrickson type IIa hyperlipoproteinemia,0.9512172937393188
+4764,primary hypercholesterolaemia,21737,Primary hypercholesterolemia,0.96181720495224
+4766,familial hypercholesterolaemia - heterozygous,24084,Familial hypercholesterolemia - heterozygous,0.9817501902580261
+4767,suspected heterozygous familial hypercholesterolaemia,43770,Suspected heterozygous familial hypercholesterolemia,0.9830581545829773
+4769,hyperlipidaemia due to type 2 diabetes mellitus,38768,Hyperlipidemia due to type 2 diabetes mellitus,0.9421559572219849
+4770,low density lipoproteinaemia,26034,Low density lipoprotein,0.9533681869506836
+4771,hyperbetalipoproteinaemia,72185,Hyperbetalipoproteinemia,0.9713567495346069
+4772,secondary combined hyperlipidaemia,56910,Secondary combined hyperlipidemia,0.9383251070976257
+4773,familial hypercholesterolaemia due to heterozygous ldl receptor mutation,51705,Familial hypercholesterolemia due to heterozygous low density lipoprotein receptor mutation,0.9079721570014954
+4775,fredrickson type iia hyperlipoproteinaemia,55848,Fredrickson type IIa hyperlipoproteinemia,0.9780686497688293
+4776,familial hypercholesterolaemia - homozygous,44016,Familial hypercholesterolemia - homozygous,0.9783022403717041
+4777,chemically induced hyperlipidaemia,77452,Chemically induced hyperlipidemia,0.9542608261108398
+4778,mixed hyperlipidaemia due to type 2 diabetes mellitus,53654,Mixed hyperlipidemia due to type 2 diabetes mellitus,0.9480836391448975
+4780,hyperlipidaemia due to type 1 diabetes mellitus,68159,Hyperlipidemia due to type 1 diabetes mellitus,0.9432267546653748
+4782,familial type 3 hyperlipoproteinaemia,65335,Familial type 3 hyperlipoproteinemia,0.9809258580207825
+4786,familial hypercholesterolaemia due to homozygous ldl receptor mutation,72491,Familial hypercholesterolemia due to homozygous low density lipoprotein receptor mutation,0.906256914138794
+4788,familial hyperlipoproteinaemia,63652,Familial hyperlipoproteinemia,0.9772682785987854
+4789,hyperlipidaemia caused by steroid,91740,Hyperlipidemia caused by steroid,0.9670597314834595
+4790,primary hypertriglyceridaemia,51854,Primary hypertriglyceridemia,0.9460040926933289
+4791,familial hypertriglyceridaemia,63390,Familial hypertriglyceridemia,0.9597621560096741
+4794,primary combined hyperlipidaemia,57711,Primary combined hyperlipidemia,0.9327993392944336
+4795,familial hypercholesterolaemia due to genetic defect of apolipoprotein b,85259,Familial hypercholesterolemia due to genetic defect of apolipoprotein B,0.9906678795814514
+4796,lipoprotein (a) hyperlipoproteinaemia,65793,Lipoprotein (a) hyperlipoproteinemia,0.963722825050354
+4797,mixed hyperlipidaemia due to type 1 diabetes mellitus,98116,Mixed hyperlipidemia due to type 1 diabetes mellitus,0.9499869346618652
+4798,familial multiple lipoprotein-type hyperlipidaemia,123825,Familial multiple lipoprotein-type hyperlipidemia,0.9735198020935059
+4799,fredrickson type iib hyperlipoproteinaemia,55848,Fredrickson type IIa hyperlipoproteinemia,0.9575341939926147
+4803,double heterozygous familial hypercholesterolaemia,57759,Possible heterozygous familial hypercholesterolaemia,0.9473844170570374
+4811,familial type 5 hyperlipoproteinaemia,116956,Familial type 5 hyperlipoproteinemia,0.9799644947052002
+4813,hypercholesterolaemia due to cholesterol 7alpha-hydroxylase deficiency,148725,Hypercholesterolemia due to cholesterol 7alpha-hydroxylase deficiency,0.9852968454360962
+4818,familial homozygous hypercholesterolaemia,44016,Familial hypercholesterolemia - homozygous,0.9702256321907043
+4819,familial hypercholesterolaemia due to genetic defect of apolipoprotein b-100,85259,Familial hypercholesterolemia due to genetic defect of apolipoprotein B,0.97352135181427
+4827,hyperlipidaemia,1522,Hyperlipidemia,0.9149483442306519
+4828,hypercholesterolaemia,2080,Hypercholesterolemia,0.9513416290283203
+4831,hypertriglyceridaemia,7784,Hypertriglyceridemia,0.9374822378158569
+4832,dyslipidaemia,7220,Dyslipidemia,0.9168359637260437
+4836,disorders of lipid metabolism,8455,Disorder of lipid metabolism,0.9487054944038391
+4844,abetalipoproteinaemia,73809,Abetalipoproteinemia,0.9658614993095398
+4852,hypoalphalipoproteinaemia,90277,Hypoalphalipoproteinemia,0.9662327766418457
+4853,hypocholesterolaemia,109532,Hypocholesterolemia,0.9423692226409912
+4854,secondary hypertriglyceridaemia,60489,Secondary hypertriglyceridemia,0.9536124467849731
+4864,apolipoprotein b deficiency,92648,Apolipoprotein B,0.912134051322937
+4867,disorder of lipid and lipoprotein metabolism,77750,Disorder of lipoprotein AND/OR lipid metabolism,0.9841147661209106
+4868,mucolipidosis type ii,93058,Mucolipidosis type IV,0.9353594183921814
+4869,mixed hypercholesterolaemia and hypertriglyceridaemia,171277,Mixed hypercholesterolemia and hypertriglyceridemia,0.9501027464866638
+5160,serum fasting hdl (high density lipoprotein) cholesterol level,10601,Serum fasting high density lipoprotein cholesterol level,0.919771134853363
+5162,plasma fasting hdl (high density lipoprotein) cholesterol level,23185,Plasma fasting high density lipoprotein cholesterol level,0.9273707866668701
+5163,plasma random hdl (high density lipoprotein) cholesterol level,17515,Plasma random high density lipoprotein cholesterol level,0.9122366905212402
+5180,hypertension monitored,267,Hypertension monitoring,0.9465851783752441
+5184,pulmonary arterial hypertension,228326,Associated pulmonary arterial hypertension,0.9648594856262207
+5189,stage 1 hypertension (nice - national institute for health and clinical excellence 2011),5908,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011),0.9692369699478149
+5190,stage 2 hypertension (nice - national institute for health and clinical excellence 2011),7358,Stage 2 hypertension (National Institute for Health and Clinical Excellence 2011),0.9699782729148865
+5195,stage 1 hypertension (nice 2011) without evidence of end organ damage,9366,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011) without evidence of end organ damage,0.9529299139976501
+5196,gestational hypertension,61013,Discussion about gestational hypertension,0.9553535580635071
+5203,stage 1 hypertension (nice 2011) with evidence of end organ damage,22062,Stage 1 hypertension (National Institute for Health and Clinical Excellence 2011) with evidence of end organ damage,0.9601277709007263
+5204,hypertension induced by oral contraceptive pill,49294,Hypertension caused by oral contraceptive pill,0.9744171500205994
+5207,severe hypertension (nice - national institute for health and clinical excellence 2011),20342,Severe hypertension (National Institute for Health and Clinical Excellence 2011),0.9580379128456116
+5208,hypertension secondary to endocrine disorders,47570,Hypertension secondary to endocrine disorder,0.9877987504005432
+5219,secondary benign renovascular hypertension,61601,Benign secondary renovascular hypertension,0.9934029579162598
+5223,pre-eclampsia or eclampsia + pre-existing hypertension nos,35766,Pre-eclampsia or eclampsia with pre-existing hypertension,0.9268679022789001
+5228,benign secondary hypertension,64349,Secondary benign hypertension,0.9872220754623413
+5237,secondary malignant hypertension nos,54099,Malignant secondary hypertension,0.9487187266349792
+5264,diastolic hypertension and systolic hypertension,93729,Diastolic hypertension co-occurrent with systolic hypertension,0.9245998859405518
+5269,renal hypertension in pregnancy/childbirth/puerperium nos,91039,"Renal hypertension complicating pregnancy, childbirth and the puerperium",0.9471243619918823
+5291,hypertension due to renovascular disease,40054,Renovascular hypertension,0.9192034602165222
+5312,plasma ldl (low density lipoprotein) cholesterol level,1211,Plasma low density lipoprotein cholesterol level,0.9039673805236816
+5313,serum fasting ldl (low density lipoprotein) cholesterol level,12463,Serum fasting low density lipoprotein cholesterol level,0.9303828477859497
+5314,serum random ldl (low density lipoprotein) cholesterol level,17421,Serum random low density lipoprotein cholesterol level,0.922548234462738
+5315,plasma fasting ldl (low density lipoprotein) cholesterol level,22242,Plasma fasting low density lipoprotein cholesterol level,0.9277240037918091
+5316,plasma random ldl (low density lipoprotein) cholesterol level,49479,Plasma random low density lipoprotein cholesterol level,0.9219438433647156
+5318,serum ldl (low density lipoprotein) cholesterol level,68,Serum low density lipoprotein cholesterol level,0.9015662670135498
+5498,obstructive sleep apnoea,169417,Sleep apnoea (& [obstructive]),0.924328625202179
+5499,obstructive sleep apnoea,169417,Sleep apnoea (& [obstructive]),0.924328625202179
+5505,hypersomnia with sleep apnoea,39866,Hypersomnia with sleep apnea,0.9130924940109253
+5508,[d]syndrome sleep apnoea,13385,[D]Sleep apnoea syndrome,0.9776691198348999
+5515,obstructive sleep apnea,2791,Obstructive sleep apnea syndrome,0.9313504695892334
+5518,sleep apnoea syndrome,13385,[D]Sleep apnoea syndrome,0.9149563312530518
+5525,single-level positive airway pressure therapy,76511,Positive airway pressure therapy,0.9372379183769226
+5534,bi-level positive airway pressure therapy,76511,Positive airway pressure therapy,0.9442422986030579
+5536,dependence on biphasic positive airway pressure (bipap) ventilation,132468,Dependence on biphasic positive airway pressure ventilation,0.9217702150344849
+5539,sleep apnea syndrome,35884,Central sleep apnea syndrome,0.9259471297264099
+5541,continuing positive airway pressure unit,148395,"Continuing positive airway pressure unit, device",0.9555526375770569
+5545,central sleep apnea,35884,Central sleep apnea syndrome,0.9258269667625427
+5551,type 2 diabetes mellitus,151,Diabetes mellitus type 2,0.9847900867462158
+5557,type 2 diabetes mellitus,151,Diabetes mellitus type 2,0.9847900867462158
+5559,"diabetes mellitus, adult onset, no mention of complication",47135,"Diabetes mellitus, adult onset, with no mention of complication",0.9950572848320007
+5560,persistent microalbuminuria associated with type 2 diabetes mellitus,9845,Persistent microalbuminuria due to type 2 diabetes mellitus,0.9888309836387634
+5566,persistent proteinuria associated with type 2 diabetes mellitus,16974,Persistent proteinuria due to type 2 diabetes mellitus,0.9881784915924072
+5567,maturity onset diabetes,27700,Maturity-onset diabetes of the young,0.9454086422920227
+5569,type 2 diabetes mellitus in remission,7582,Type II diabetes mellitus in remission,0.9608128666877747
+5570,type ii diabetes mellitus poorly controlled,216989,Type II diabetes mellitus well controlled,0.9317110776901245
+5571,type 2 diabetic dietary review,693,Type II diabetic dietary review,0.9484318494796753
+5572,type 2 diabetes mellitus without complication,11895,Type II diabetes mellitus without complication,0.9574210047721863
+5575,retinopathy with type 2 diabetes mellitus,27589,Retinopathy due to type 2 diabetes mellitus,0.9861568212509155
+5578,gastroparesis with type 2 diabetes mellitus,26640,Gastroparesis due to type 2 diabetes mellitus,0.9796026945114136
+5579,renal disorder associated with type ii diabetes mellitus,22104,Renal disorder due to type 2 diabetes mellitus,0.9617434144020081
+5580,type 2 diabetes mellitus with multiple complications,41450,Multiple complications due to type 2 diabetes mellitus,0.9764916896820068
+5581,ketoacidosis in type 2 diabetes mellitus,59055,Ketoacidosis in type II diabetes mellitus,0.9824362397193909
+5584,type ii diabetes mellitus with persistent microalbuminuria,19012,Persistent microalbuminuria associated with type II diabetes mellitus,0.9859175086021423
+5587,insulin treated type ii diabetes mellitus,3184,Insulin treated type 2 diabetes mellitus,0.961853563785553
+5588,insulin treated type ii diabetes mellitus,3184,Insulin treated type 2 diabetes mellitus,0.961853563785553
+5589,disorder of eye with type 2 diabetes mellitus,41835,Disorder of eye due to type 2 diabetes mellitus,0.9863198399543762
+5590,exudative maculopathy associated with type 2 diabetes mellitus,44687,Exudative maculopathy due to type 2 diabetes mellitus,0.9885833859443665
+5594,type 2 diabetes mellitus with ulcer,44045,Type II diabetes mellitus with ulcer,0.9750801920890808
+5600,type 2 diabetes mellitus with neuropathic arthropathy,145744,Neuropathic arthropathy due to type 2 diabetes mellitus,0.9807537198066711
+5601,"diabetes mellitus, adult onset, with ketoacidosis",7457,Ketoacidosis due to diabetes mellitus,0.9518412351608276
+5605,type ii diabetes on diet only,11313,Type 2 diabetic on diet only,0.9233850836753845
+5607,non-insulin-dependent diabetes mellitus with retinopathy,17432,Moderate nonproliferative retinopathy due to diabetes mellitus,0.9193333387374878
+5609,type ii diabetes mellitus with persistent proteinuria,29645,Persistent proteinuria associated with type II diabetes mellitus,0.981940507888794
+5610,"diabetes mellitus, adult, + peripheral circulatory disorder",212416,Peripheral circulatory disorder associated with type I diabetes mellitus,0.9341638088226318
+5613,type 2 diabetes mellitus with diabetic cataract,54775,Cataract of eye due to diabetes mellitus type 2,0.9307470321655273
+5615,peripheral circulatory disorder associated with type 2 diabetes mellitus,74182,Peripheral circulatory disorder due to type 2 diabetes mellitus,0.9880264401435852
+5616,type ii diabetes mellitus with gastroparesis,26640,Gastroparesis due to type 2 diabetes mellitus,0.9449000358581543
+5617,hyperlipidaemia due to type 2 diabetes mellitus,38768,Hyperlipidemia due to type 2 diabetes mellitus,0.9421559572219849
+5623,type 2 diabetes mellitus with mononeuropathy,63058,Mononeuropathy due to type 2 diabetes mellitus,0.9765308499336243
+5626,type 2 diabetes mellitus with gangrene,69023,Gangrene due to type 2 diabetes mellitus,0.9757105112075806
+5627,"diabetes mellitus, adult with gangrene",70359,Gangrene due to diabetes mellitus,0.9406085014343262
+5628,exudative maculopathy with type 2 diabetes mellitus,44687,Exudative maculopathy due to type 2 diabetes mellitus,0.9904298782348633
+5629,type 2 diabetes mellitus with hypoglycaemic coma,30310,Hypoglycemic coma due to type 2 diabetes mellitus,0.9239146113395691
+5630,type 2 diabetes mellitus with arthropathy,103229,Type II diabetes mellitus with arthropathy,0.9751358032226562
+5631,type 2 diabetes mellitus with renal complications,22104,Renal disorder due to type 2 diabetes mellitus,0.9244467616081238
+5636,type 2 diabetes mellitus with multiple complications,41450,Multiple complications due to type 2 diabetes mellitus,0.9764916896820068
+5637,type ii diabetes mellitus with retinopathy,27589,Retinopathy due to type 2 diabetes mellitus,0.9538745880126953
+5638,cataract due to diabetes mellitus type 2,92775,Cataract co-occurrent and due to diabetes mellitus type 2,0.9700281023979187
+5639,type 2 diabetes mellitus with retinopathy,27589,Retinopathy due to type 2 diabetes mellitus,0.9759818911552429
+5641,type 2 diabetes mellitus with neurological complications,82519,Neurological disorder co-occurrent and due to type 2 diabetes mellitus,0.9016237258911133
+5642,gangrene associated with type 2 diabetes mellitus,141666,Gangrene associated with type II diabetes mellitus,0.9853153228759766
+5644,type ii diabetes mellitus with retinopathy,27589,Retinopathy due to type 2 diabetes mellitus,0.9538745880126953
+5645,type 2 diabetes mellitus with diabetic cataract,54775,Cataract of eye due to diabetes mellitus type 2,0.9307470321655273
+5646,type ii diabetes mellitus with diabetic cataract,92775,Cataract co-occurrent and due to diabetes mellitus type 2,0.9040651917457581
+5647,type 2 diabetes mellitus with ulcer,44045,Type II diabetes mellitus with ulcer,0.9750801920890808
+5648,type 2 diabetes mellitus without complication,11895,Type II diabetes mellitus without complication,0.9574210047721863
+5650,hyperosmolar non-ketotic state in type ii diabetes mellitus,70412,Hyperosmolar non-ketotic state in type 2 diabetes mellitus,0.9848108887672424
+5652,"diabetes mellitus, adult onset, with hyperosmolar coma",106527,Hyperosmolar coma associated with diabetes mellitus,0.9544636011123657
+5654,type ii diabetes mellitus with ketoacidosis,59055,Ketoacidosis in type II diabetes mellitus,0.9860302805900574
+5655,diabetes type 2 with retinopathy,58721,Diabetes mellitus type 2 without retinopathy,0.9616661071777344
+5659,mixed hyperlipidaemia due to type 2 diabetes mellitus,53654,Mixed hyperlipidemia due to type 2 diabetes mellitus,0.9480836391448975
+5660,hypoglycaemic coma co-occurrent and due to diabetes mellitus type ii,162673,Hypoglycemic coma co-occurrent and due to diabetes mellitus type II,0.944405198097229
+5662,type ii diabetes mellitus with peripheral angiopathy,100587,Type 2 diabetes mellitus with peripheral angiopathy,0.9641991257667542
+5667,non-insulin dependent diabetes mellitus with polyneuropathy,27619,Polyneuropathy due to diabetes mellitus,0.9392253756523132
+5671,neurological disorder with diabetes type 2,82519,Neurological disorder co-occurrent and due to type 2 diabetes mellitus,0.9316791892051697
+5672,disorder of eye with type 2 diabetes mellitus,41835,Disorder of eye due to type 2 diabetes mellitus,0.9863198399543762
+5673,ketoacidotic coma in type 2 diabetes mellitus,158144,Ketoacidotic coma in type II diabetes mellitus,0.989170253276825
+5678,type ii diabetes mellitus with mononeuropathy,63058,Mononeuropathy due to type 2 diabetes mellitus,0.9592949748039246
+5679,type ii diabetes mellitus with polyneuropathy,43614,Polyneuropathy due to type 2 diabetes mellitus,0.9716689586639404
+5681,non-insulin dependent diabetes mellitus with mononeuropathy,50166,Mononeuropathy due to diabetes mellitus,0.9213238954544067
+5684,mononeuropathy with type 2 diabetes mellitus,63058,Mononeuropathy due to type 2 diabetes mellitus,0.9887462258338928
+5687,type 2 diabetes mellitus with hypoglycaemic coma,30310,Hypoglycemic coma due to type 2 diabetes mellitus,0.9239146113395691
+5690,type ii diabetes mellitus with polyneuropathy,43614,Polyneuropathy due to type 2 diabetes mellitus,0.9716689586639404
+5691,"diabetes mellitus, adult onset, with ketoacidotic coma",69890,Ketoacidotic coma due to diabetes mellitus,0.9650540947914124
+5692,type 2 diabetes mellitus with neuropathic arthropathy,145744,Neuropathic arthropathy due to type 2 diabetes mellitus,0.9807537198066711
+5693,type 2 diabetes mellitus uncontrolled,13068,Uncontrolled type 2 diabetes mellitus,0.978477418422699
+5694,type ii diabetes mellitus with peripheral angiopathy,100587,Type 2 diabetes mellitus with peripheral angiopathy,0.9641991257667542
+5695,non-insulin dependent diabetes mellitus with neuropathic arthropathy,22189,Neuropathic arthropathy due to diabetes mellitus,0.9273057579994202
+5696,type 2 diabetes mellitus with mononeuropathy,63058,Mononeuropathy due to type 2 diabetes mellitus,0.9765308499336243
+5697,type 2 diabetes mellitus with gangrene,69023,Gangrene due to type 2 diabetes mellitus,0.9757105112075806
+5698,diabetes mellitus type ii,89080,Type II diabetes mellitus,0.9849472641944885
+5706,type 2 diabetes mellitus with arthropathy,103229,Type II diabetes mellitus with arthropathy,0.9751358032226562
+5707,type 2 diabetes mellitus with polyneuropathy,43614,Polyneuropathy due to type 2 diabetes mellitus,0.9834025502204895
+5710,foot ulcer due to type 2 diabetes mellitus,116463,Ulcer of foot due to type 2 diabetes mellitus,0.9902963042259216
+5712,angina associated with type 2 diabetes mellitus,169687,Angina associated with type II diabetes mellitus,0.9703925251960754
+5716,diabetes type ii review,1118,Diabetes type 2 review,0.9450175166130066
+5717,type ii diabetes mellitus with gangrene,141666,Gangrene associated with type II diabetes mellitus,0.9763748049736023
+5718,type ii diabetes mellitus with gangrene,141666,Gangrene associated with type II diabetes mellitus,0.9763748049736023
+5723,diabetes type 2 with diabetic ulcer of left foot,128308,Ulcer of left foot due to type 2 diabetes mellitus,0.9520069360733032
+5724,diabetes type 2 with neurological disorder,82519,Neurological disorder co-occurrent and due to type 2 diabetes mellitus,0.9326441287994385
+5726,type ii diabetes mellitus with hypoglycaemic coma,70391,Type I diabetes mellitus with hypoglycemic coma,0.9119890332221985
+5727,diabetes type 2 on insulin,11477,Type 2 diabetic on insulin,0.9529950022697449
+5732,ketoacidotic coma in type 2 diabetes mellitus,158144,Ketoacidotic coma in type II diabetes mellitus,0.989170253276825
+5733,proliferative diabetic retinopathy due to type 2 diabetes mellitus,102633,Proliferative retinopathy due to type 2 diabetes mellitus,0.9773649573326111
+5734,bilateral nonproliferative retinopathy due to diabetes mellitus type 2,225787,Severe nonproliferative retinopathy of bilateral eyes due to diabetes mellitus type 2,0.9610642194747925
+5736,diabetes type 2 with cataract,54775,Cataract of eye due to diabetes mellitus type 2,0.9259291291236877
+5738,ischaemic foot ulcer due to type 2 diabetes mellitus,184922,Ischemic ulcer of foot due to type 2 diabetes mellitus,0.9420187473297119
+5740,hypoglycaemic coma due to type 2 diabetes mellitus,30310,Hypoglycemic coma due to type 2 diabetes mellitus,0.9455960988998413
+5741,macular oedema and retinopathy due to type 2 diabetes mellitus,148052,Macular edema and retinopathy due to type 2 diabetes mellitus,0.9131057858467102
+5742,neuropathic toe ulcer due to type 2 diabetes mellitus,67667,Neuropathic ulcer of toe due to type 2 diabetes mellitus,0.9940266609191895
+5743,leg ulcer due to type 2 diabetes mellitus,174690,Ulcer of lower limb due to type 2 diabetes mellitus,0.9048386812210083
+5746,diabetic vitreous haemorrhage associated with type ii diabetes mellitus,161156,Vitreous hemorrhage due to type 2 diabetes mellitus,0.9129988551139832
+5747,bilateral proliferative retinopathy due to diabetes mellitus type 2,150482,Proliferative retinopathy of bilateral eyes due to diabetes mellitus type 2,0.9579484462738037
+5748,exudative maculopathy associated with type ii diabetes mellitus,44687,Exudative maculopathy due to type 2 diabetes mellitus,0.9711529612541199
+5750,forefoot ulcer due to type 2 diabetes mellitus,192938,Ulcer of forefoot due to type 2 diabetes mellitus,0.9896775484085083
+5752,peripheral neuropathy with type 2 diabetes,160703,Peripheral neuropathy due to type 2 diabetes mellitus,0.9734920263290405
+5755,hyperglycaemia due to type 2 diabetes mellitus,144569,Hyperglycemia due to type 2 diabetes mellitus,0.9223392605781555
+5756,diabetes type 2 with ketoacidosis,33442,Ketoacidosis due to type 2 diabetes mellitus,0.9612268805503845
+5759,diabetic vitreous hemorrhage associated with type ii diabetes mellitus,161156,Vitreous hemorrhage due to type 2 diabetes mellitus,0.9582686424255371
+5762,type 2 diabetes mellitus well controlled,165378,Well controlled type 2 diabetes mellitus,0.973670482635498
+5763,diabetic ulcer of left foot due to diabetes mellitus type 2,128308,Ulcer of left foot due to type 2 diabetes mellitus,0.9694508910179138
+5766,diabetic peripheral neuropathy associated with type ii diabetes mellitus,160703,Peripheral neuropathy due to type 2 diabetes mellitus,0.9492025375366211
+5767,nonproliferative diabetic retinopathy due to type 2 diabetes mellitus,162740,Nonproliferative retinopathy due to type 2 diabetes mellitus,0.9803081750869751
+5770,type ii diabetes on insulin,11477,Type 2 diabetic on insulin,0.9006510376930237
+5779,triglyceride substance concentration in serum,197289,Substance concentration of triglyceride in serum,0.9877359867095947
+5780,triglyceride substance concentration in plasma,197314,Substance concentration of triglyceride in plasma,0.9898483753204346

@@ -1,0 +1,1193 @@
+ProdCodeId	TermfromEMIS	drugsubstancename
+3083141000033112	Bendroflumethiazide 2.5mg tablets	Bendroflumethiazide
+3038041000033111	Amlodipine 5mg tablets	Amlodipine
+3092341000033115	Furosemide 40mg tablets	Furosemide
+3038141000033110	Amlodipine 10mg tablets	Amlodipine
+1769841000033111	Ramipril 10mg capsules	Ramipril
+91141000033119	Atenolol 50mg tablets	Atenolol
+1151541000033112	Ramipril 5mg capsules	Ramipril
+1951741000033119	Bisoprolol 2.5mg tablets	Bisoprolol fumarate
+1151441000033111	Ramipril 2.5mg capsules	Ramipril
+3092241000033113	Furosemide 20mg tablets	Furosemide
+151341000033117	Bisoprolol 5mg tablets	Bisoprolol fumarate
+90641000033116	Atenolol 25mg tablets	Atenolol
+1951641000033111	Bisoprolol 1.25mg tablets	Bisoprolol fumarate
+838041000033116	Lisinopril 20mg tablets	Lisinopril
+1067941000033111	Perindopril erbumine 4mg tablets	Perindopril erbumine
+837841000033110	Lisinopril 10mg tablets	Lisinopril
+851941000033113	Losartan 50mg tablets	Losartan potassium
+480841000033112	Doxazosin 4mg tablets	Doxazosin mesilate
+2720141000033115	Losartan 100mg tablets	Losartan potassium
+91041000033118	Atenolol 100mg tablets	Atenolol
+838141000033117	Lisinopril 5mg tablets	Lisinopril
+1151341000033117	Ramipril 1.25mg capsules	Ramipril
+768641000033118	Indapamide 2.5mg tablets	Indapamide hemihydrate
+1135241000033113	Propranolol 40mg tablets	Propranolol hydrochloride
+211841000033117	Candesartan 8mg tablets	Candesartan cilexetil
+1374241000033118	Spironolactone 25mg tablets	Spironolactone
+1067841000033115	Perindopril erbumine 2mg tablets	Perindopril erbumine
+569141000033116	Felodipine 5mg modified-release tablets	Felodipine
+2846741000033119	Perindopril erbumine 8mg tablets	Perindopril erbumine
+514741000033117	Bisoprolol 10mg tablets	Bisoprolol fumarate
+480741000033119	Doxazosin 2mg tablets	Doxazosin mesilate
+172441000033118	Bumetanide 1mg tablets	Bumetanide
+211541000033119	Candesartan 16mg tablets	Candesartan cilexetil
+1135041000033117	Propranolol 10mg tablets	Propranolol hydrochloride
+211741000033110	Candesartan 4mg tablets	Candesartan cilexetil
+851841000033117	Losartan 25mg tablets	Losartan potassium
+765741000033116	Indapamide 1.5mg modified-release tablets	Indapamide
+825941000033112	Lercanidipine 10mg tablets	Lercanidipine hydrochloride
+569041000033115	Felodipine 10mg modified-release tablets	Felodipine
+376641000033112	Co-amilofruse 5mg/40mg tablets	Amiloride hydrochloride/ Furosemide
+837941000033119	Lisinopril 2.5mg tablets	Lisinopril
+522741000033118	Enalapril 20mg tablets	Enalapril maleate
+1130041000033112	Propranolol 80mg modified-release capsules	Propranolol hydrochloride
+568041000033111	Felodipine 2.5mg modified-release tablets	Felodipine
+3083241000033117	Bendroflumethiazide 5mg tablets	Bendroflumethiazide
+522641000033110	Enalapril 10mg tablets	Enalapril maleate
+480641000033111	Doxazosin 1mg tablets	Doxazosin mesilate
+775441000033117	Irbesartan 150mg tablets	Irbesartan
+775541000033116	Irbesartan 300mg tablets	Irbesartan
+57241000033113	Amlodipine Besilate  Tablets  5 mg	
+522841000033111	Enalapril 5mg tablets	Enalapril maleate
+3908741000033114	Lercanidipine 20mg tablets	Lercanidipine hydrochloride
+897841000033118	Metoprolol 50mg tablets	Metoprolol tartrate
+17141000033112	Adalat LA 30mg tablets (Bayer Plc)	Nifedipine
+3227241000033111	Candesartan 32mg tablets	Candesartan cilexetil
+2273841000033111	Doxazosin 4mg modified-release tablets	Doxazosin mesilate
+2273941000033115	Doxazosin 8mg modified-release tablets	Doxazosin mesilate
+1951841000033112	Bisoprolol 3.75mg tablets	Bisoprolol fumarate
+1498441000033112	Valsartan 80mg capsules	Valsartan
+1951941000033116	Bisoprolol 7.5mg tablets	Bisoprolol fumarate
+60741000033111	Amlodipine Besilate  Tablets  10 mg	
+970941000033113	Nifedipine 20mg modified-release tablets	Nifedipine
+211641000033118	Candesartan 2mg tablets	Candesartan cilexetil
+1367441000033117	Sotalol 40mg tablets	Sotalol hydrochloride
+1796041000033113	Nebivolol 5mg tablets	Nebivolol hydrochloride
+3198841000033117	Eplerenone 25mg tablets	Eplerenone
+775641000033115	Irbesartan 75mg tablets	Irbesartan
+1498241000033111	Valsartan 160mg capsules	Valsartan
+57141000033118	Amiloride 5mg tablets	Amiloride hydrochloride
+817641000033118	Lacidipine 4mg tablets	Lacidipine
+1374341000033111	Spironolactone 50mg tablets	Spironolactone
+17241000033117	Adalat LA 60mg tablets (Bayer Plc)	Nifedipine
+2989841000033118	Ramipril 10mg tablets	Ramipril
+1367541000033116	Sotalol 80mg tablets	Sotalol hydrochloride
+2989641000033119	Ramipril 2.5mg tablets	Ramipril
+19341000033119	Adalat retard 20mg tablets (Bayer Plc)	Nifedipine
+376841000033113	Co-amilofruse 2.5mg/20mg tablets	Amiloride hydrochloride/ Furosemide
+1124041000033116	Propranolol 160mg modified-release capsules	Propranolol hydrochloride
+369141000033118	Co-amilozide 5mg/50mg tablets	Amiloride hydrochloride/ Hydrochlorothiazide
+817541000033119	Lacidipine 2mg tablets	Lacidipine
+2989741000033111	Ramipril 5mg tablets	Ramipril
+376441000033110	Co-tenidone 50mg/12.5mg tablets	Atenolol/ Chlortalidone
+523541000033115	Enalapril 2.5mg tablets	Enalapril maleate
+376541000033111	Co-tenidone 100mg/25mg tablets	Atenolol/ Chlortalidone
+214441000033117	Captopril 25mg tablets	Captopril
+454041000033118	Diltiazem 60mg modified-release tablets	Diltiazem hydrochloride
+971841000033110	Nifedipine 10mg modified-release tablets	Nifedipine
+1441841000033112	Tildiem LA 200 capsules (Sanofi)	Diltiazem hydrochloride
+938541000033115	Moxonidine 200microgram tablets	Moxonidine
+1374141000033113	Spironolactone 100mg tablets	Spironolactone
+614641000033117	Frumil 40mg/5mg tablets (Sanofi)	Amiloride hydrochloride/ Furosemide
+19441000033113	Adalat retard 10mg tablets (Bayer Plc)	Nifedipine
+2944641000033112	Olmesartan medoxomil 20mg tablets	Olmesartan medoxomil
+213441000033119	Captopril 12.5mg tablets	Captopril
+1766341000033113	Adalat LA 20mg tablets (Bayer Plc)	Nifedipine
+971241000033111	Nifedipine 30mg modified-release tablets	Nifedipine
+658241000033117	Half Inderal LA 80mg capsules (AstraZeneca UK Ltd)	Propranolol hydrochloride
+2944541000033111	Olmesartan medoxomil 10mg tablets	Olmesartan medoxomil
+935541000033113	Moduretic 5mg/50mg tablets (Merck Sharp & Dohme (UK) Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide
+1849541000033118	Telmisartan 40mg tablets	Telmisartan
+1442841000033115	Tildiem Retard 90mg tablets (Sanofi)	Diltiazem hydrochloride
+1513241000033114	Verapamil 40mg tablets	Verapamil hydrochloride
+1426341000033110	Tenoretic 100mg/25mg tablets (Atnahs Pharma UK Ltd)	Atenolol/ Chlortalidone
+1498341000033118	Valsartan 40mg capsules	Valsartan
+768541000033119	Indoramin 20mg tablets	Indoramin hydrochloride
+1849641000033117	Telmisartan 80mg tablets	Telmisartan
+492341000033115	Dyazide 50mg/25mg tablets (Advanz Pharma)	Hydrochlorothiazide/ Triamterene
+1724941000033113	Coracten XL 30mg capsules (Teofarma S.r.l.)	Nifedipine
+1441741000033119	Tildiem LA 300 capsules (Sanofi)	Diltiazem hydrochloride
+974141000033119	Nifedipine 20mg modified-release capsules	Nifedipine
+214541000033116	Captopril 50mg tablets	Captopril
+1509141000033115	Verapamil 240mg modified-release tablets	Verapamil hydrochloride
+971141000033116	Nifedipine 10mg modified-release capsules	Nifedipine
+1135341000033115	Propranolol 80mg tablets	Propranolol hydrochloride
+967341000033116	Nifedipine 5mg capsules	Nifedipine
+3160941000033113	Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Lisinopril
+17941000033114	Adizem-XL 240mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+17741000033111	Adizem-XL 120mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+967241000033114	Nifedipine 10mg capsules	Nifedipine
+1581241000033110	Carvedilol 3.125mg tablets	Carvedilol
+1581341000033117	Carvedilol 6.25mg tablets	Carvedilol
+1442741000033113	Tildiem Retard 120mg tablets (Sanofi)	Diltiazem hydrochloride
+956741000033114	Navispare 2.5mg/250microgram tablets (Advanz Pharma)	Amiloride hydrochloride/ Cyclopenthiazide
+458841000033115	Diltiazem 90mg modified-release tablets	Diltiazem hydrochloride
+209941000033111	Carvedilol 12.5mg tablets	Carvedilol
+938641000033119	Moxonidine 400microgram tablets	Moxonidine
+897741000033111	Metoprolol 100mg tablets	Metoprolol tartrate
+2989541000033115	Ramipril 1.25mg tablets	Ramipril
+897441000033116	Methyldopa 250mg tablets	Methyldopa (anhydrous)
+1426541000033115	Tenormin LS 50mg tablets (Atnahs Pharma UK Ltd)	Atenolol
+1443841000033113	Tildiem 60mg modified-release tablets (Sanofi)	Diltiazem hydrochloride
+17841000033118	Adizem-XL 180mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+1509041000033119	Verapamil 120mg modified-release tablets	Verapamil hydrochloride
+452141000033112	Diltiazem 90mg modified-release capsules	Diltiazem hydrochloride
+1513341000033116	Verapamil 80mg tablets	Verapamil hydrochloride
+18241000033116	Adipine MR 20 tablets (Chiesi Ltd)	Nifedipine
+741941000033113	Hydralazine 25mg tablets	Hydralazine hydrochloride
+18041000033112	Adizem-XL 300mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+1725041000033113	Coracten XL 60mg capsules (Teofarma S.r.l.)	Nifedipine
+172941000033111	Burinex K modified-release tablets (LEO Pharma)	Bumetanide/ Potassium chloride
+3154841000033119	Cardioplen XL 5mg tablets (Chiesi Ltd)	Felodipine
+787941000033112	Istin 5mg tablets (Viatris UK Healthcare Ltd)	Amlodipine
+1426241000033117	Tenoret 50mg/12.5mg tablets (Atnahs Pharma UK Ltd)	Atenolol/ Chlortalidone
+4957541000033114	Losartan 12.5mg tablets	Losartan potassium
+376941000033117	Co-amilozide 2.5mg/25mg tablets	Amiloride hydrochloride/ Hydrochlorothiazide
+364241000033112	Coracten SR 20mg capsules (Teofarma S.r.l.)	Nifedipine
+451841000033110	Diltiazem 120mg modified-release capsules	Diltiazem hydrochloride
+210041000033115	Carvedilol 25mg tablets	Carvedilol
+2944741000033115	Olmesartan medoxomil 40mg tablets	Olmesartan medoxomil
+17641000033119	Adizem-SR 90mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+1454041000033118	Trandolapril 2mg capsules	Trandolapril
+1275141000033117	Securon SR 240mg tablets (Viatris UK Healthcare Ltd)	Verapamil hydrochloride
+468841000033112	Diltiazem Hydrochloride  Tablets  60 mg	
+336641000033114	Coracten SR 10mg capsules (Teofarma S.r.l.)	Nifedipine
+3161741000033117	Losartan 50mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Losartan potassium
+1426441000033116	Tenormin 100mg tablets (AstraZeneca UK Ltd)	Atenolol
+452941000033114	Diltiazem 60mg modified-release capsules	Diltiazem hydrochloride
+4898841000033112	Tadalafil 5mg tablets	Tadalafil
+3154941000033110	Cardioplen XL 10mg tablets (Chiesi Ltd)	Felodipine
+1511141000033118	Verapamil 120mg modified-release capsules	Verapamil hydrochloride
+2272641000033119	Telmisartan 20mg tablets	Telmisartan
+2036541000033110	Eprosartan 600mg tablets	Eprosartan mesilate
+459641000033113	Diltiazem 120mg modified-release tablets	Diltiazem hydrochloride
+451941000033119	Diltiazem 180mg modified-release capsules	Diltiazem hydrochloride
+2635641000033111	Moxonidine 300microgram tablets	Moxonidine
+971341000033118	Nifedipine 60mg modified-release tablets	Nifedipine
+453941000033115	Diltiazem 200mg modified-release capsules	Diltiazem hydrochloride
+236041000033111	Celiprolol 200mg tablets	Celiprolol hydrochloride
+609241000033116	Fosinopril 20mg tablets	Fosinopril sodium
+756541000033113	Inderal LA 160mg capsules (AstraZeneca UK Ltd)	Propranolol hydrochloride
+18341000033114	Adipine MR 10 tablets (Chiesi Ltd)	Nifedipine
+3161241000033111	Irbesartan 300mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Irbesartan
+1511341000033115	Verapamil 240mg modified-release capsules	Verapamil hydrochloride
+1512941000033111	Verapamil 120mg tablets	Verapamil hydrochloride
+814041000033119	Labetalol 100mg tablets	Labetalol hydrochloride
+5565341000033115	Nebivolol 2.5mg tablets	Nebivolol hydrochloride
+1346441000033111	Slozem 120mg capsules (Zentiva Pharma UK Ltd)	Diltiazem hydrochloride
+1346541000033112	Slozem 180mg capsules (Zentiva Pharma UK Ltd)	Diltiazem hydrochloride
+65341000033116	Angitil SR 90 capsules (Ethypharm UK Ltd)	Diltiazem hydrochloride
+1346641000033113	Slozem 240mg capsules (Zentiva Pharma UK Ltd)	Diltiazem hydrochloride
+609141000033111	Fosinopril 10mg tablets	Fosinopril sodium
+17341000033110	Adizem-SR 120mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+955341000033117	Natrilix 2.5mg tablets (Servier Laboratories Ltd)	Indapamide hemihydrate
+3346841000033117	Losartan 100mg / Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide/ Losartan potassium
+818641000033117	Labetalol 200mg tablets	Labetalol hydrochloride
+3160841000033117	Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Lisinopril
+742041000033119	Hydralazine 50mg tablets	Hydralazine hydrochloride
+172341000033112	Burinex A 5mg/1mg tablets (LEO Pharma)	Amiloride hydrochloride/ Bumetanide
+370241000033111	Co-triamterzide 50mg/25mg tablets	Hydrochlorothiazide/ Triamterene
+788041000033110	Istin 10mg tablets (Viatris UK Healthcare Ltd)	Amlodipine
+1778741000033118	Nifedipine 30mg modified-release capsules	Nifedipine
+1131441000033112	Prazosin 1mg tablets	Prazosin hydrochloride
+1149441000033112	Quinapril 20mg tablets	Quinapril hydrochloride
+3198941000033113	Eplerenone 50mg tablets	Eplerenone
+1552341000033118	Zestoretic 20 tablets (Atnahs Pharma UK Ltd)	Hydrochlorothiazide/ Lisinopril
+4152841000033112	Cardioplen XL 2.5mg tablets (Chiesi Ltd)	Felodipine
+1414941000033114	Tenif 50mg/20mg modified-release capsules (AstraZeneca UK Ltd)	Atenolol/ Nifedipine
+1429141000033119	Terazosin 5mg tablets	Terazosin hydrochloride
+452041000033113	Diltiazem 300mg modified-release capsules	Diltiazem hydrochloride
+453741000033118	Diltiazem 240mg modified-release capsules	Diltiazem hydrochloride
+10943841000033116	Sacubitril 97mg / Valsartan 103mg tablets	Sacubitril/ Valsartan
+10943641000033117	Sacubitril 24mg / Valsartan 26mg tablets	Sacubitril/ Valsartan
+4454541000033118	Perindopril arginine 5mg / Indapamide 1.25mg tablets	Indapamide/ Perindopril arginine
+1425341000033119	Terazosin 2mg tablets	Terazosin hydrochloride
+1131341000033118	Prazosin 500microgram tablets	Prazosin hydrochloride
+615041000033112	Frusene 50mg/40mg tablets (Orion Pharma (UK) Ltd)	Furosemide/ Triamterene
+172541000033117	Bumetanide 5mg tablets	Bumetanide
+1551941000033114	Zestril 10mg tablets (Atnahs Pharma UK Ltd)	Lisinopril
+3188741000033111	Amlostin 5mg tablets (Discovery Pharmaceuticals)	Amlodipine
+3086241000033111	Chlortalidone 50mg tablets	Chlortalidone
+3161641000033114	Perindopril erbumine 4mg / Indapamide 1.25mg tablets	Indapamide/ Perindopril erbumine
+897541000033115	Methyldopa 500mg tablets	Methyldopa (anhydrous)
+967741000033115	Nicardipine 20mg capsules	Nicardipine hydrochloride
+1149341000033118	Quinapril 10mg tablets	Quinapril hydrochloride
+660641000033112	Half Securon SR 120mg tablets (Viatris UK Healthcare Ltd)	Verapamil hydrochloride
+3161141000033116	Irbesartan 150mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Irbesartan
+65441000033110	Angitil SR 120 capsules (Ethypharm UK Ltd)	Diltiazem hydrochloride
+453141000033117	Dilzem XL 180 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+10943741000033114	Sacubitril 49mg / Valsartan 51mg tablets	Sacubitril/ Valsartan
+1552241000033111	Zestril 5mg tablets (Atnahs Pharma UK Ltd)	Lisinopril
+903541000033116	Metolazone 5mg tablets	Metolazone
+614341000033113	Frumil LS 20mg/2.5mg tablets (Sanofi)	Amiloride hydrochloride/ Furosemide
+216441000033110	Capozide 25mg/50mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril/ Hydrochlorothiazide
+17441000033116	Adizem-SR 180mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+90441000033118	Atenolol 25mg/5ml oral solution sugar free	Atenolol
+1149541000033113	Quinapril 40mg tablets	Quinapril hydrochloride
+2036341000033115	Eprosartan 300mg tablets	Eprosartan mesilate
+2261241000033118	Slozem 300mg capsules (Zentiva Pharma UK Ltd)	Diltiazem hydrochloride
+2653341000033118	Adizem-XL 200mg capsules (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+1552141000033116	Zestril 20mg tablets (Atnahs Pharma UK Ltd)	Lisinopril
+452641000033119	Dilzem SR 60 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+769041000033116	Innovace 10mg tablets (Organon Pharma (UK) Ltd)	Enalapril maleate
+935441000033112	Moduret 25 tablets (Organon Pharma (UK) Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide
+370841000033110	Cozaar-Comp 50mg/12.5mg tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide/ Losartan potassium
+3161441000033112	Valsartan 160mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Valsartan
+818941000033112	Lasoride 5mg/40mg tablets (Sanofi)	Amiloride hydrochloride/ Furosemide
+2274041000033118	Cardura XL 4mg tablets (Viatris UK Healthcare Ltd)	Doxazosin mesilate
+14041000033115	Adalat 10mg capsules (Bayer Plc)	Nifedipine
+1520241000033113	Viazem XL 180mg capsules (Thornton & Ross Ltd)	Diltiazem hydrochloride
+1453941000033115	Trandolapril 1mg capsules	Trandolapril
+3014741000033111	Trandolapril 4mg capsules	Trandolapril
+3225441000033117	Adipine XL 30mg tablets (Chiesi Ltd)	Nifedipine
+769341000033119	Innovace 5mg tablets (Organon Pharma (UK) Ltd)	Enalapril maleate
+214241000033118	Capoten 25mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+172741000033113	Burinex 1mg tablets (LEO Pharma)	Bumetanide
+1131541000033113	Prazosin 2mg tablets	Prazosin hydrochloride
+12682141000033115	Doxazosin 8mg tablets	Doxazosin mesilate
+1520141000033118	Viazem XL 120mg capsules (Thornton & Ross Ltd)	Diltiazem hydrochloride
+3092441000033114	Furosemide 500mg tablets	Furosemide
+1845641000033119	Amiloride 5mg / Bumetanide 1mg tablets	Amiloride hydrochloride/ Bumetanide
+453041000033116	Dilzem XL 120 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+2036441000033114	Eprosartan 400mg tablets	Eprosartan mesilate
+953141000033119	Natrilix SR 1.5mg tablets (Servier Laboratories Ltd)	Indapamide
+452741000033111	Dilzem SR 90 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+1444541000033113	Timolol 10mg tablets	Timolol maleate
+1903541000033116	Amiloride 2.5mg / Cyclopenthiazide 250microgram tablets	Amiloride hydrochloride/ Cyclopenthiazide
+769241000033112	Innovace 20mg tablets (Organon Pharma (UK) Ltd)	Enalapril maleate
+1778841000033111	Nifedipine 60mg modified-release capsules	Nifedipine
+977341000033113	Nifedipine  Tablets  10 mg	
+370541000033113	Cozaar 50mg tablets (Organon Pharma (UK) Ltd)	Losartan potassium
+3188841000033118	Amlostin 10mg tablets (Discovery Pharmaceuticals)	Amlodipine
+453241000033112	Dilzem XL 240 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+1428741000033112	Tenormin 25mg tablets (AstraZeneca UK Ltd)	Atenolol
+1520541000033110	Viazem XL 360mg capsules (Thornton & Ross Ltd)	Diltiazem hydrochloride
+1520341000033115	Viazem XL 240mg capsules (Thornton & Ross Ltd)	Diltiazem hydrochloride
+2979941000033119	Felotens XL 5mg tablets (Thornton & Ross Ltd)	Felodipine
+3162741000033111	Telmisartan 80mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Telmisartan
+233341000033116	Celiprolol 400mg tablets	Celiprolol hydrochloride
+1429041000033118	Terazosin 10mg tablets	Terazosin hydrochloride
+1347441000033114	Slow-Trasicor 160mg tablets (Advanz Pharma)	Oxprenolol hydrochloride
+65541000033111	Angitil SR 180 capsules (Ethypharm UK Ltd)	Diltiazem hydrochloride
+1833041000033110	Zemtard 120 XL capsules (Galen Ltd)	Diltiazem hydrochloride
+4424741000033110	Losartan 100mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Losartan potassium
+967141000033119	Nicardipine 30mg capsules	Nicardipine hydrochloride
+1469941000033114	Trasidrex modified-release tablets (Mercury Pharma Group Ltd)	Cyclopenthiazide/ Oxprenolol hydrochloride
+1094141000033115	Plendil 5mg modified-release tablets (AstraZeneca UK Ltd)	Felodipine
+124341000033119	Beta-Adalat modified-release capsules (Bayer Plc)	Atenolol/ Nifedipine
+1026041000033118	Oxprenolol 160mg modified-release tablets	Oxprenolol hydrochloride
+1833141000033114	Zemtard 180 XL capsules (Galen Ltd)	Diltiazem hydrochloride
+1149241000033111	Quinapril 5mg tablets	Quinapril hydrochloride
+2274141000033119	Cardura XL 8mg tablets (Viatris UK Healthcare Ltd)	Doxazosin mesilate
+1367141000033113	Sotalol 160mg tablets	Sotalol hydrochloride
+768841000033117	Inderal 40mg tablets (AstraZeneca UK Ltd)	Propranolol hydrochloride
+3092041000033117	Furosemide 40mg/5ml oral solution sugar free	Furosemide
+939241000033113	Monocor 10mg tablets (Wyeth Pharmaceuticals)	Bisoprolol fumarate
+974941000033117	Nifedipine  Tablets  20 mg	
+1551841000033118	Zestoretic 10 tablets (Atnahs Pharma UK Ltd)	Hydrochlorothiazide/ Lisinopril
+40941000033118	Aldomet 250mg tablets (Aspen Pharma Trading Ltd)	Methyldopa (anhydrous)
+956541000033118	Nadolol 80mg tablets	Nadolol
+816441000033118	Lasix 40mg tablets (Sanofi)	Furosemide
+14141000033116	Adalat 5mg capsules (Bayer Plc)	Nifedipine
+793741000033117	Kalten capsules (M & A Pharmachem Ltd)	Amiloride hydrochloride/ Atenolol/ Hydrochlorothiazide
+1511241000033113	Verapamil 180mg modified-release capsules	Verapamil hydrochloride
+3190741000033112	Valsartan 80mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Valsartan
+480541000033110	Doralese Tiltab 20mg tablets (Essential Generics Ltd)	Indoramin hydrochloride
+967041000033118	Neo-Naclex-K modified-release tablets (Mercury Pharma Group Ltd)	Bendroflumethiazide/ Potassium chloride
+939141000033118	Monocor 5mg tablets (Wyeth Pharmaceuticals)	Bisoprolol fumarate
+2958141000033112	Doxadura 4mg tablets (Dexcel-Pharma Ltd)	Doxazosin mesilate
+1026241000033114	Oxprenolol 40mg tablets	Oxprenolol hydrochloride
+1952341000033112	Cardicor 2.5mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+1845741000033111	Bumetanide 500microgram / Potassium chloride 573mg (potassium 7.7mmol) modified-release tablets	Bumetanide/ Potassium chloride
+214141000033113	Capoten 12.5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+1552041000033115	Zestril 2.5mg tablets (AstraZeneca UK Ltd)	Lisinopril
+40341000033117	Aldactide 50 tablets (Pfizer Ltd)	Hydroflumethiazide/ Spironolactone
+2980041000033115	Felotens XL 10mg tablets (Thornton & Ross Ltd)	Felodipine
+897341000033110	Methyldopa 125mg tablets	Methyldopa (anhydrous)
+3225541000033116	Adipine XL 60mg tablets (Chiesi Ltd)	Nifedipine
+1833241000033119	Zemtard 240 XL capsules (Galen Ltd)	Diltiazem hydrochloride
+768741000033110	Inderal 10mg tablets (AstraZeneca UK Ltd)	Propranolol hydrochloride
+770141000033115	Innozide 20mg/12.5mg tablets (Organon Pharma (UK) Ltd)	Enalapril maleate/ Hydrochlorothiazide
+1489541000033117	Univer 120mg modified-release capsules (Teva UK Ltd)	Verapamil hydrochloride
+395041000033117	Cyclopenthiazide 500microgram tablets	Cyclopenthiazide
+216841000033113	Cardura 2mg tablets (Viatris UK Healthcare Ltd)	Doxazosin mesilate
+1520441000033114	Viazem XL 300mg capsules (Thornton & Ross Ltd)	Diltiazem hydrochloride
+2216241000033110	CoAprovel 300mg/12.5mg tablets (Sanofi)	Hydrochlorothiazide/ Irbesartan
+236141000033110	Celectol 200mg tablets (Neon Healthcare Ltd)	Celiprolol hydrochloride
+818741000033114	Labetalol 400mg tablets	Labetalol hydrochloride
+4213641000033112	Aliskiren 150mg tablets	Aliskiren hemifumarate
+3161541000033113	Valsartan 160mg / Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide/ Valsartan
+3162641000033119	Telmisartan 40mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Telmisartan
+3092141000033118	Furosemide 50mg/5ml oral solution sugar free	Furosemide
+972441000033116	Nifedipine 40mg modified-release tablets	Nifedipine
+3091941000033111	Furosemide 20mg/5ml oral solution sugar free	Furosemide
+3162241000033117	Enalapril 20mg / Hydrochlorothiazide 12.5mg tablets	Enalapril maleate/ Hydrochlorothiazide
+615241000033116	Fru-Co 5mg/40mg tablets (Teva UK Ltd)	Amiloride hydrochloride/ Furosemide
+4899041000033113	Cialis 5mg tablets (Eli Lilly and Company Ltd)	Tadalafil
+891641000033111	Metoprolol 200mg modified-release tablets	Metoprolol tartrate
+10944141000033113	Entresto 97mg/103mg tablets (Novartis Pharmaceuticals UK Ltd)	Sacubitril/ Valsartan
+1489741000033113	Univer 240mg modified-release capsules (Teva UK Ltd)	Verapamil hydrochloride
+59441000033117	Amias 8mg tablets (Neon Healthcare Ltd)	Candesartan cilexetil
+971441000033112	Nicardipine 30mg modified-release capsules	Nicardipine hydrochloride
+74641000033118	Aprinox 5mg tablets (Amdipharm Plc)	Bendroflumethiazide
+452841000033118	Dilzem SR 120 capsules (Teva UK Ltd)	Diltiazem hydrochloride
+10943941000033112	Entresto 24mg/26mg tablets (Novartis Pharmaceuticals UK Ltd)	Sacubitril/ Valsartan
+935341000033118	Moducren tablets (Organon Pharma (UK) Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide/ Timolol maleate
+1550841000033111	Zanidip 10mg tablets (Recordati Pharmaceuticals Ltd)	Lercanidipine hydrochloride
+1745041000033110	Nifedipress MR 10 tablets (Dexcel-Pharma Ltd)	Nifedipine
+1026341000033116	Oxprenolol 80mg tablets	Oxprenolol hydrochloride
+3159941000033114	Lopace 10mg capsules (Discovery Pharmaceuticals)	Ramipril
+1094041000033119	Plendil 10mg modified-release tablets (AstraZeneca UK Ltd)	Felodipine
+808841000033119	Lasilactone 20mg/50mg capsules (Sanofi)	Furosemide/ Spironolactone
+937041000033114	Motens 2mg tablets (GlaxoSmithKline UK Ltd)	Lacidipine
+937141000033113	Motens 4mg tablets (GlaxoSmithKline UK Ltd)	Lacidipine
+818841000033116	Labetalol 50mg tablets	Labetalol hydrochloride
+470541000033117	Diumide-K Continus tablets (Teofarma S.r.l.)	Furosemide/ Potassium chloride
+74541000033119	Aprinox 2.5mg tablets (Advanz Pharma)	Bendroflumethiazide
+216741000033115	Cardura 1mg tablets (Viatris UK Healthcare Ltd)	Doxazosin mesilate
+744941000033110	Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide
+1739741000033112	Imidapril 10mg tablets	Imidapril hydrochloride
+214341000033111	Capoten 50mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+955441000033111	Navidrex 500microgram tablets (Advanz Pharma)	Cyclopenthiazide
+920941000033114	Minoxidil 5mg tablets	Minoxidil
+3141000033116	Acebutolol 200mg capsules	Acebutolol hydrochloride
+1754841000033116	Vertab SR 240 tablets (Chiesi Ltd)	Verapamil hydrochloride
+1570541000033111	Angitil XL 300 capsules (Ethypharm UK Ltd)	Diltiazem hydrochloride
+1450341000033114	Torasemide 5mg tablets	Torasemide
+2920141000033113	Diltiazem 2% cream	Diltiazem hydrochloride
+4454641000033117	Coversyl Arginine Plus 5mg/1.25mg tablets (Servier Laboratories Ltd)	Indapamide/ Perindopril arginine
+1513141000033119	Verapamil 160mg tablets	Verapamil hydrochloride
+377641000033110	Coversyl 4mg tablets (Servier Laboratories Ltd)	Perindopril erbumine
+4424941000033113	Valsartan 320mg tablets	Valsartan
+10944041000033114	Entresto 49mg/51mg tablets (Novartis Pharmaceuticals UK Ltd)	Sacubitril/ Valsartan
+1800341000033113	Diltiazem 360mg modified-release capsules	Diltiazem hydrochloride
+1093941000033116	Plendil 2.5mg modified-release tablets (AstraZeneca UK Ltd)	Felodipine
+1745141000033114	Nifedipress MR 20 tablets (Dexcel-Pharma Ltd)	Nifedipine
+660741000033115	Half Beta-Prograne 80mg modified-release capsules (Tillomed Laboratories Ltd)	Propranolol hydrochloride
+176741000033114	Cardene 20mg capsules (Laboratoire X.O)	Nicardipine hydrochloride
+1833341000033112	Zemtard 300 XL capsules (Galen Ltd)	Diltiazem hydrochloride
+75941000033114	Aprovel 150mg tablets (Sanofi)	Irbesartan
+1570441000033110	Angitil XL 240 capsules (Ethypharm UK Ltd)	Diltiazem hydrochloride
+4454141000033110	Perindopril arginine 10mg tablets	Perindopril arginine
+1454141000033119	Trandolapril 500microgram capsules	Trandolapril
+1421341000033117	Tensipine MR 20 tablets (Genus Pharmaceuticals Ltd)	Nifedipine
+1543941000033111	Xipamide 20mg tablets	Xipamide
+1421241000033110	Tensipine MR 10 tablets (Genus Pharmaceuticals Ltd)	Nifedipine
+19641000033110	Adizem-SR 120mg tablets (Napp Pharmaceuticals Ltd)	Diltiazem hydrochloride
+74341000033114	Apresoline 25mg tablets (Advanz Pharma)	Hydralazine hydrochloride
+59341000033111	Amias 4mg tablets (Neon Healthcare Ltd)	Candesartan cilexetil
+3908941000033112	Olmesartan medoxomil 20mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Olmesartan medoxomil
+376741000033115	Co-amilofruse 10mg/80mg tablets	Amiloride hydrochloride/ Furosemide
+3041000033115	Acebutolol 100mg capsules	Acebutolol hydrochloride
+1091241000033112	Pindolol 5mg tablets	Pindolol
+1796141000033112	Nebilet 5mg tablets (A. Menarini Farmaceutica Internazionale SRL)	Nebivolol hydrochloride
+3995241000033112	Irbesartan 300mg / Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide/ Irbesartan
+171941000033116	Bumetanide K  Tablets  	
+3092741000033119	Triamterene 50mg / Furosemide 40mg tablets	Furosemide/ Triamterene
+2720241000033110	Cozaar 100mg tablets (Organon Pharma (UK) Ltd)	Losartan potassium
+1135141000033118	Propranolol 160mg tablets	Propranolol hydrochloride
+377541000033114	Coversyl 2mg tablets (Servier Laboratories Ltd)	Perindopril erbumine
+59141000033113	Amias 16mg tablets (Neon Healthcare Ltd)	Candesartan cilexetil
+4213741000033115	Aliskiren 300mg tablets	Aliskiren hemifumarate
+3246941000033118	Atenolol 50mg / Nifedipine 20mg modified-release capsules	Atenolol/ Nifedipine
+1387341000033114	Staril 10mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Fosinopril sodium
+4454041000033111	Perindopril arginine 5mg tablets	Perindopril arginine
+920641000033119	Minoxidil 10mg tablets	Minoxidil
+1366141000033111	Sotacor 80mg tablets (Neon Healthcare Ltd)	Sotalol hydrochloride
+2216141000033115	CoAprovel 150mg/12.5mg tablets (Sanofi)	Hydrochlorothiazide/ Irbesartan
+144441000033111	Betaloc 50mg tablets (AstraZeneca UK Ltd)	Metoprolol tartrate
+1469041000033113	Trandate 100mg tablets (RPH Pharmaceuticals AB)	Labetalol hydrochloride
+3201341000033115	Valsartan 40mg tablets	Valsartan
+2724541000033115	"Ramipril  Titration pack  7 x 2.5 mg, 21 x 5 mg, 7 x 10 mg"	
+10741000033112	Acebutolol 400mg tablets	Acebutolol hydrochloride
+3159841000033118	Lopace 5mg capsules (Discovery Pharmaceuticals)	Ramipril
+769141000033117	Innovace 2.5mg tablets (Organon Pharma (UK) Ltd)	Enalapril maleate
+40241000033110	Aldactide 25 tablets (Pfizer Ltd)	Hydroflumethiazide/ Spironolactone
+2958041000033113	Doxadura 2mg tablets (Dexcel-Pharma Ltd)	Doxazosin mesilate
+437841000033117	Diovan 80mg capsules (Novartis Pharmaceuticals UK Ltd)	Valsartan
+1131641000033114	Prazosin 5mg tablets	Prazosin hydrochloride
+605941000033110	Fortipine LA 40 tablets (Advanz Pharma)	Nifedipine
+92541000033118	Atenix 50 tablets (Ashbourne Pharmaceuticals Ltd)	Atenolol
+3163241000033112	Felodipine 5mg modified-release / Ramipril 5mg tablets	Felodipine/ Ramipril
+1132741000033111	Prestim tablets (Meda Pharmaceuticals Ltd)	Bendroflumethiazide/ Timolol maleate
+1450141000033111	Torasemide 10mg tablets	Torasemide
+1469141000033112	Trandate 200mg tablets (RPH Pharmaceuticals AB)	Labetalol hydrochloride
+816141000033114	Lasikal modified-release tablets (Borg Medicare)	Furosemide/ Potassium chloride
+742841000033114	Hygroton 50mg tablets (Alliance Pharmaceuticals Ltd)	Chlortalidone
+1469741000033111	Trasicor 40mg tablets (Amdipharm Plc)	Oxprenolol hydrochloride
+2739541000033117	Coversyl Plus tablets (Servier Laboratories Ltd)	Indapamide/ Perindopril erbumine
+743641000033117	Hypovase 1mg tablets (Pfizer Ltd)	Prazosin hydrochloride
+1026141000033119	Oxprenolol 20mg tablets	Oxprenolol hydrochloride
+4454341000033113	Coversyl Arginine 5mg tablets (Servier Laboratories Ltd)	Perindopril arginine
+76041000033116	Aprovel 300mg tablets (Sanofi)	Irbesartan
+743741000033114	Hypovase 2mg tablets (Pfizer Ltd)	Prazosin hydrochloride
+3034441000033111	Vascalpha 10mg modified-release tablets (Accord-UK Ltd)	Felodipine
+258641000033117	Cilazapril 5mg tablets	Cilazapril monohydrate
+920841000033118	Minoxidil 2.5mg tablets	Minoxidil
+1125341000033118	Propranolol 10mg/5ml oral solution sugar free	Propranolol hydrochloride
+1523941000033114	Viskaldix tablets (Advanz Pharma)	Clopamide/ Pindolol
+4021441000033114	Amlodipine 5mg / Valsartan 80mg tablets	Amlodipine besilate/ Valsartan
+144041000033119	Beta-Cardone 40mg tablets (Focus Pharmaceuticals Ltd)	Sotalol hydrochloride
+8961141000033117	Nebivolol 10mg tablets	Nebivolol hydrochloride
+1455741000033119	Tritace 5mg capsules (Sanofi)	Ramipril
+745741000033113	Hytrin 2mg tablets (Advanz Pharma)	Terazosin hydrochloride
+4021641000033111	Amlodipine 10mg / Valsartan 160mg tablets	Amlodipine besilate/ Valsartan
+1489641000033116	Univer 180mg modified-release capsules (Teva UK Ltd)	Verapamil hydrochloride
+3159741000033111	Lopace 2.5mg capsules (Discovery Pharmaceuticals)	Ramipril
+470741000033113	Diurexan 20mg tablets (Viatris UK Healthcare Ltd)	Xipamide
+370441000033112	Cozaar 25mg tablets (Organon Pharma (UK) Ltd)	Losartan potassium
+743541000033118	Hypovase 500microgram tablets (Pfizer Ltd)	Prazosin hydrochloride
+514141000033116	Emcor 10mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+1128041000033113	Propranolol Hydrochloride  M/R tablets  160 mg	
+1080841000033119	Physiotens 200microgram tablets (Viatris UK Healthcare Ltd)	Moxonidine
+8196441000033118	Metolazone 2.5mg tablets	Metolazone
+768941000033113	Inderal 80mg tablets (AstraZeneca UK Ltd)	Propranolol hydrochloride
+756741000033117	Inderex 160mg/5mg modified-release capsules (AstraZeneca UK Ltd)	Bendroflumethiazide/ Propranolol hydrochloride
+1952241000033119	Cardicor 1.25mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+756641000033114	Inderetic 80mg/2.5mg capsules (AstraZeneca UK Ltd)	Bendroflumethiazide/ Propranolol hydrochloride
+2990241000033112	Tritace 10mg tablets (Sanofi)	Ramipril
+971541000033113	Nicardipine 45mg modified-release capsules	Nicardipine hydrochloride
+1893241000033114	Co-zidocapt 25mg/50mg tablets	Captopril/ Hydrochlorothiazide
+3034341000033117	Vascalpha 5mg modified-release tablets (Accord-UK Ltd)	Felodipine
+144541000033112	Betaloc-SA 200mg tablets (AstraZeneca UK Ltd)	Metoprolol tartrate
+372741000033116	Co-Betaloc tablets (Pfizer Ltd)	Hydrochlorothiazide/ Metoprolol tartrate
+1387441000033115	Staril 20mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Fosinopril sodium
+784641000033112	Isradipine 2.5mg tablets	Isradipine
+2944841000033113	Olmetec 10mg tablets (Daiichi Sankyo UK Ltd)	Olmesartan medoxomil
+2990141000033117	Tritace 5mg tablets (Sanofi)	Ramipril
+377341000033119	Co-prenozide 160mg/0.25mg modified-release tablets	Cyclopenthiazide/ Oxprenolol hydrochloride
+2145841000033114	Imidapril 20mg tablets	Imidapril hydrochloride
+1952541000033117	Cardicor 5mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+615541000033119	Froop 40mg tablets (Ashbourne Pharmaceuticals Ltd)	Furosemide
+1469841000033118	Trasicor 80mg tablets (Amdipharm Plc)	Oxprenolol hydrochloride
+513941000033117	Emcor LS 5mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+215941000033111	Carace 10mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Lisinopril
+4021541000033110	Amlodipine 5mg / Valsartan 160mg tablets	Amlodipine besilate/ Valsartan
+41041000033111	Aldomet 500mg tablets (Aspen Pharma Trading Ltd)	Methyldopa (anhydrous)
+216241000033114	Carace 5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Lisinopril
+1125441000033112	Propranolol 5mg/5ml oral solution sugar free	Propranolol hydrochloride
+151441000033111	Bisoprolol Fumarate  Tablets  10 mg	
+4898741000033119	Tadalafil 2.5mg tablets	Tadalafil
+4454241000033115	Coversyl Arginine 2.5mg tablets (Servier Laboratories Ltd)	Perindopril arginine
+2944941000033117	Olmetec 20mg tablets (Daiichi Sankyo UK Ltd)	Olmesartan medoxomil
+169041000033112	Bumetanide 1mg/5ml oral solution sugar free	Bumetanide
+1739841000033119	Imidapril 5mg tablets	Imidapril hydrochloride
+1455641000033111	Tritace 2.5mg capsules (Sanofi)	Ramipril
+745841000033115	Hytrin 5mg tablets (Advanz Pharma)	Terazosin hydrochloride
+816341000033112	Lasix 20mg tablets (Borg Medicare)	Furosemide
+217041000033116	Carace 20 Plus tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide/ Lisinopril
+648441000033118	Gopten 2mg capsules (Abbott Laboratories Ltd)	Trandolapril
+1470341000033112	Triam-Co 50mg/25mg tablets (IVAX Pharmaceuticals UK Ltd)	Hydrochlorothiazide/ Triamterene
+850941000033119	Lopresor 50mg tablets (Recordati Pharmaceuticals Ltd)	Metoprolol tartrate
+1849741000033114	Micardis 40mg tablets (Boehringer Ingelheim Ltd)	Telmisartan
+1513041000033118	Verapamil Hydrochloride  Tablets  240 mg	
+90541000033117	Atenix 100 tablets (Ashbourne Pharmaceuticals Ltd)	Atenolol
+2957941000033110	Doxadura 1mg tablets (Dexcel-Pharma Ltd)	Doxazosin mesilate
+1268241000033114	Sectral 200mg capsules (Neon Healthcare Ltd)	Acebutolol hydrochloride
+65241000033114	Angiopine MR 20mg tablets (Ashbourne Pharmaceuticals Ltd)	Nifedipine
+5005841000033114	Olmesartan medoxomil 20mg / Amlodipine 5mg tablets	Amlodipine besilate/ Olmesartan medoxomil
+4508041000033119	Amlodipine 5mg/5ml oral solution sugar free	Amlodipine
+965341000033114	Neo-Naclex 5mg tablets (Mercury Pharma Group Ltd)	Bendroflumethiazide
+144341000033117	Betaloc 100mg tablets (AstraZeneca UK Ltd)	Metoprolol tartrate
+234841000033110	Centyl K modified-release tablets (LEO Pharma)	Bendroflumethiazide/ Potassium chloride
+4453941000033114	Perindopril arginine 2.5mg tablets	Perindopril arginine
+1450241000033116	Torasemide 2.5mg tablets	Torasemide
+850841000033110	Lopresor 100mg tablets (Recordati Pharmaceuticals Ltd)	Metoprolol tartrate
+40541000033112	Aldactone 25mg tablets (Pfizer Ltd)	Spironolactone
+437641000033118	Diovan 160mg capsules (Novartis Pharmaceuticals UK Ltd)	Valsartan
+5991841000033116	Diltiazem 2% ointment	Diltiazem hydrochloride
+40441000033111	Aldactone 100mg tablets (Pfizer Ltd)	Spironolactone
+176841000033116	Cardene 30mg capsules (Laboratoire X.O)	Nicardipine hydrochloride
+769841000033111	Indoramin 25mg tablets	Indoramin hydrochloride
+216141000033119	Carace 20mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Lisinopril
+2864341000033117	MicardisPlus 80mg/12.5mg tablets (Boehringer Ingelheim Ltd)	Hydrochlorothiazide/ Telmisartan
+258241000033115	Cilazapril 2.5mg tablets	Cilazapril monohydrate
+956341000033113	Nadolol 40mg tablets	Nadolol
+4429241000033115	Felotens XL 2.5mg tablets (Thornton & Ross Ltd)	Felodipine
+10941000033110	Acepril 25mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+1371341000033114	Spironolactone 50mg/5ml oral suspension	Spironolactone
+1112341000033115	Propranolol Hydrochloride  Capsules  80 mg	
+60341000033110	Amil-Co 5mg/50mg tablets (IVAX Pharmaceuticals UK Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide
+1455341000033115	Triamterene 50mg capsules	Triamterene
+76141000033117	Aprovel 75mg tablets (Sanofi)	Irbesartan
+53841000033117	Amiloride 5mg/5ml oral solution sugar free	Amiloride hydrochloride
+71041000033110	Antipressan 50mg tablets (Teva UK Ltd)	Atenolol
+2990041000033116	Tritace 2.5mg tablets (Sanofi)	Ramipril
+1278241000033118	Sectral 400mg tablets (Neon Healthcare Ltd)	Acebutolol hydrochloride
+258141000033110	Cilazapril 1mg tablets	Cilazapril monohydrate
+2711841000033114	Bedranol SR 80mg capsules (Sandoz Ltd)	Propranolol hydrochloride
+1274641000033111	Secadrex 200mg/12.5mg tablets (Sanofi)	Acebutolol hydrochloride/ Hydrochlorothiazide
+1125541000033113	Propranolol 50mg/5ml oral solution sugar free	Propranolol hydrochloride
+13241000033114	Accupro 10mg tablets (Pfizer Ltd)	Quinapril hydrochloride
+377141000033117	Co-flumactone 50mg/50mg tablets	Hydroflumethiazide/ Spironolactone
+199341000033112	Calcicard CR 90mg tablets (Teva UK Ltd)	Diltiazem hydrochloride
+144141000033115	Beta-Cardone 80mg tablets (Focus Pharmaceuticals Ltd)	Sotalol hydrochloride
+375041000033110	Cordilox 40mg tablets (IVAX Pharmaceuticals UK Ltd)	Verapamil hydrochloride
+13341000033116	Accupro 20mg tablets (Pfizer Ltd)	Quinapril hydrochloride
+198941000033118	Cardene SR 30mg capsules (Astellas Pharma Ltd)	Nicardipine hydrochloride
+1731641000033119	Frusol 40mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Furosemide
+1268141000033119	Sectral 100mg capsules (Neon Healthcare Ltd)	Acebutolol hydrochloride
+3909041000033115	Olmesartan medoxomil 20mg / Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide/ Olmesartan medoxomil
+6517041000033110	Ramipril 2.5mg/5ml oral solution sugar free	Ramipril
+745441000033118	Hydrochlorothiazide 50mg tablets	Hydrochlorothiazide
+3908841000033116	Zanidip 20mg tablets (Recordati Pharmaceuticals Ltd)	Lercanidipine hydrochloride
+3227341000033118	Amias 32mg tablets (Neon Healthcare Ltd)	Candesartan cilexetil
+1455541000033110	Tritace 1.25mg capsules (Aventis Pharma)	Ramipril
+2864241000033110	MicardisPlus 40mg/12.5mg tablets (Boehringer Ingelheim Ltd)	Hydrochlorothiazide/ Telmisartan
+3162541000033115	Spironolactone 50mg / Furosemide 20mg capsules	Furosemide/ Spironolactone
+1469641000033119	Trasicor 20mg tablets (Amdipharm Plc)	Oxprenolol hydrochloride
+59241000033118	Amias 2mg tablets (Neon Healthcare Ltd)	Candesartan cilexetil
+1111441000033118	Propranolol Hydrochloride  Capsules  160 mg	
+648341000033112	Gopten 1mg capsules (Abbott Laboratories Ltd)	Trandolapril
+5006041000033111	Olmesartan medoxomil 40mg / Amlodipine 10mg tablets	Amlodipine besilate/ Olmesartan medoxomil
+13441000033110	Accupro 5mg tablets (Pfizer Ltd)	Quinapril hydrochloride
+1366041000033112	Sotacor 160mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Sotalol hydrochloride
+215341000033112	Catapres 100microgram tablets (Glenwood GmbH)	Clonidine hydrochloride
+873941000033114	Methyldopa  Capsules  250 mg	
+1027241000033112	Oxprenolol Hydrochloride  Tablets  160 mg	
+4955841000033115	Propranolol 40mg/5ml oral solution sugar free	Propranolol hydrochloride
+5005941000033118	Olmesartan medoxomil 40mg / Amlodipine 5mg tablets	Amlodipine besilate/ Olmesartan medoxomil
+40641000033113	Aldactone 50mg tablets (Pfizer Ltd)	Spironolactone
+10841000033119	Acepril 12.5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+1849841000033116	Micardis 80mg tablets (Boehringer Ingelheim Ltd)	Telmisartan
+13141000033119	Acezide 25mg/50mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril/ Hydrochlorothiazide
+1274741000033119	Securon 120mg tablets (Abbott Laboratories Ltd)	Verapamil hydrochloride
+377041000033116	Co-flumactone 25mg/25mg tablets	Hydroflumethiazide/ Spironolactone
+3346941000033113	Cozaar-Comp 100mg/25mg tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide/ Losartan potassium
+1371041000033112	Spironolactone 25mg/5ml oral suspension	Spironolactone
+3160641000033118	Quinapril 10mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Quinapril hydrochloride
+1080941000033110	Physiotens 400microgram tablets (Viatris UK Healthcare Ltd)	Moxonidine
+5566341000033111	Olmesartan medoxomil 40mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Olmesartan medoxomil
+11241000033113	Accuretic 10mg/12.5mg tablets (Pfizer Ltd)	Hydrochlorothiazide/ Quinapril hydrochloride
+233241000033114	Celectol 400mg tablets (Neon Healthcare Ltd)	Celiprolol hydrochloride
+1414241000033117	Tenben 25mg/1.25mg capsules (Galen Ltd)	Atenolol/ Bendroflumethiazide
+4454441000033119	Coversyl Arginine 10mg tablets (Servier Laboratories Ltd)	Perindopril arginine
+437741000033110	Diovan 40mg capsules (Novartis Pharmaceuticals UK Ltd)	Valsartan
+1952741000033113	Cardicor 10mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+4957641000033110	Cozaar 12.5mg tablets (Organon Pharma (UK) Ltd)	Losartan potassium
+2041041000033110	Teveten 600mg tablets (Viatris UK Healthcare Ltd)	Eprosartan mesilate
+216041000033118	Carace 2.5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Lisinopril
+745641000033116	Hytrin 10mg tablets (Advanz Pharma)	Terazosin hydrochloride
+965441000033115	Nephril 1mg tablets (Pfizer Ltd)	Polythiazide
+4548741000033111	Telmisartan 80mg / Hydrochlorothiazide 25mg tablets	Hydrochlorothiazide/ Telmisartan
+1469241000033117	Trandate 400mg tablets (RPH Pharmaceuticals AB)	Labetalol hydrochloride
+768441000033115	Indoramin  Tablets  25 mg	
+3152541000033112	Co-Diovan 160mg/12.5mg tablets (Novartis Pharmaceuticals UK Ltd)	Hydrochlorothiazide/ Valsartan
+1406341000033117	Tarka modified-release capsules (Abbott Laboratories Ltd)	Trandolapril/ Verapamil hydrochloride
+3162841000033118	Bendroflumethiazide 2.5mg / Potassium chloride 630mg (potassium 8.4mmol) modified-release tablets	Bendroflumethiazide/ Potassium chloride
+375141000033114	Cordilox 80mg tablets (IVAX Pharmaceuticals UK Ltd)	Verapamil hydrochloride
+70941000033117	Antipressan 100mg tablets (Teva UK Ltd)	Atenolol
+12684041000033114	Clonidine 50micrograms/5ml oral solution sugar free	Clonidine hydrochloride
+1140241000033117	Prescal 2.5mg tablets (Novartis Pharmaceuticals UK Ltd)	Isradipine
+896841000033116	Metenix 5mg tablets (Sanofi)	Metolazone
+10645041000033114	Lisinopril 5mg/5ml oral solution sugar free	Lisinopril
+71141000033114	Angiozem 60mg modified-release tablets (Ashbourne Pharmaceuticals Ltd)	Diltiazem hydrochloride
+1110141000033119	Polythiazide 1mg tablets	Polythiazide
+66141000033114	Angiopine MR 10mg tablets (Ashbourne Pharmaceuticals Ltd)	Nifedipine
+91841000033113	Atenix 25 tablets (Ashbourne Pharmaceuticals Ltd)	Atenolol
+2989941000033114	Tritace 1.25mg tablets (Sanofi)	Ramipril
+2890641000033116	Vera-Til SR 120mg tablets (Tillomed Laboratories Ltd)	Verapamil hydrochloride
+258441000033119	Cilazapril 500microgram tablets	Cilazapril monohydrate
+9108041000033111	Captopril 25mg/5ml oral solution sugar free	Captopril
+199241000033119	Calcicard CR 120mg tablets (Teva UK Ltd)	Diltiazem hydrochloride
+375341000033112	Corgard 80mg tablets (Neon Healthcare Ltd)	Nadolol
+6515541000033114	Valsartan 160mg tablets	Valsartan
+374841000033119	Cordilox 120mg tablets (IVAX Pharmaceuticals UK Ltd)	Verapamil hydrochloride
+3190841000033119	Co-Diovan 80mg/12.5mg tablets (Novartis Pharmaceuticals UK Ltd)	Hydrochlorothiazide/ Valsartan
+375241000033119	Corgard 40mg tablets (Sanofi-Synthelabo Ltd)	Nadolol
+3151841000033117	Bendroflumethiazide 2.5mg/5ml oral suspension	Bendroflumethiazide
+90741000033113	Atenix Co 100 tablets (Ashbourne Pharmaceuticals Ltd)	Atenolol/ Chlortalidone
+246241000033116	Chlorothiazide 250mg/5ml oral suspension	Chlorothiazide
+1368341000033110	Spironolactone  Capsules  100 mg	
+11041000033117	Acepril 50mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril
+2945041000033117	Olmetec 40mg tablets (Daiichi Sankyo UK Ltd)	Olmesartan medoxomil
+9108141000033110	Captopril 5mg/5ml oral solution sugar free	Captopril
+1952441000033118	Cardicor 3.75mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+209841000033115	Carace 10 Plus tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide/ Lisinopril
+2295741000033113	Calchan MR 20 tablets (Sun Pharma UK Ltd)	Nifedipine
+199141000033114	Cardilate MR 20mg tablets (IVAX Pharmaceuticals UK Ltd)	Nifedipine
+4063741000033112	Doxadura XL 4mg tablets (Dexcel-Pharma Ltd)	Doxazosin mesilate
+615641000033118	Frumil Forte 10mg/80mg tablets (Sanofi)	Amiloride hydrochloride/ Furosemide
+6180641000033112	Sevikar HCT 20mg/5mg/12.5mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Hydrochlorothiazide/ Olmesartan medoxomil
+1371141000033111	Spironolactone 5mg/5ml oral suspension	Spironolactone
+430641000033119	Debrisoquine 10mg tablets	Debrisoquine sulfate
+2272741000033111	Micardis 20mg tablets (Boehringer Ingelheim Ltd)	Telmisartan
+209241000033119	Capozide LS 12.5mg/25mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	Captopril/ Hydrochlorothiazide
+374941000033110	Cordilox 160mg tablets (IVAX Pharmaceuticals UK Ltd)	Verapamil hydrochloride
+3163041000033116	Verapamil 180mg modified-release / Trandolapril 2mg capsules	Trandolapril/ Verapamil hydrochloride
+6515441000033113	Valsartan 80mg tablets	Valsartan
+172841000033115	Burinex 5mg tablets (LEO Pharma)	Bumetanide
+6181041000033110	Sevikar HCT 40mg/10mg/25mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Hydrochlorothiazide/ Olmesartan medoxomil
+1070341000033119	Phenoxybenzamine 10mg capsules	Phenoxybenzamine hydrochloride
+1509841000033114	Verapamil 40mg/5ml oral solution sugar free	Verapamil hydrochloride
+3199041000033116	Inspra 25mg tablets (Viatris UK Healthcare Ltd)	Eplerenone
+1468141000033118	Triamaxco 50mg/25mg tablets (Ashbourne Pharmaceuticals Ltd)	Hydrochlorothiazide/ Triamterene
+3012741000033115	Captopril 25mg/5ml oral solution	Captopril
+1833541000033117	Verapress MR 240mg tablets (Dexcel-Pharma Ltd)	Verapamil hydrochloride
+977441000033119	Nimodipine 30mg tablets	Nimodipine
+4898941000033116	Cialis 2.5mg tablets (Eli Lilly and Company Ltd)	Tadalafil
+1952641000033116	Cardicor 7.5mg tablets (Merck Serono Ltd)	Bisoprolol fumarate
+3963741000033115	Amlodipine 10mg/5ml oral suspension	Amlodipine
+3163341000033119	Felodipine 2.5mg modified-release / Ramipril 2.5mg tablets	Felodipine/ Ramipril
+1371241000033116	Spironolactone 10mg/5ml oral suspension	Spironolactone
+3152641000033113	Co-Diovan 160mg/25mg tablets (Novartis Pharmaceuticals UK Ltd)	Hydrochlorothiazide/ Valsartan
+851041000033112	Lopresor SR 200mg tablets (Recordati Pharmaceuticals Ltd)	Metoprolol tartrate
+247941000033110	Chlorothiazide  Tablets  500 mg	
+1091141000033117	Pindolol 15mg tablets	Pindolol
+4451941000033110	Valni XL 30mg tablets (Zentiva Pharma UK Ltd)	Nifedipine
+1752941000033115	Slofedipine XL 30mg tablets (Zentiva Pharma UK Ltd)	Nifedipine
+2635741000033119	Physiotens 300microgram tablets (Viatris UK Healthcare Ltd)	Moxonidine
+1504641000033112	Vascace 1mg tablets (Roche Products Ltd)	Cilazapril monohydrate
+2040841000033113	Teveten 300mg tablets (Viatris UK Healthcare Ltd)	Eprosartan mesilate
+4213841000033113	Rasilez 150mg tablets (Noden Pharma DAC)	Aliskiren hemifumarate
+375541000033117	Corgaretic 80mg tablets (Sanofi-Synthelabo Ltd)	Bendroflumethiazide/ Nadolol
+6180841000033113	Sevikar HCT 40mg/10mg/12.5mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Hydrochlorothiazide/ Olmesartan medoxomil
+2883341000033118	Ramipril 5mg/5ml oral suspension	Ramipril
+1602441000033110	Dilcardia SR 60mg capsules (Viatris UK Healthcare Ltd)	Diltiazem hydrochloride
+375441000033118	Corgaretic 40mg tablets (Sanofi-Synthelabo Ltd)	Bendroflumethiazide/ Nadolol
+3890641000033111	Sildenafil 20mg tablets	Sildenafil citrate
+1424541000033110	Tenormin 25mg/5ml syrup (AstraZeneca UK Ltd)	Atenolol
+1504741000033115	Vascace 2.5mg tablets (Roche Products Ltd)	Cilazapril monohydrate
+491741000033113	Dytide capsules (Mercury Pharma Group Ltd)	Benzthiazide/ Triamterene
+144741000033116	Betim 10mg tablets (Meda Pharmaceuticals Ltd)	Timolol maleate
+796541000033115	Kalspare tablets (DHP Healthcare Ltd)	Chlortalidone/ Triamterene
+2656341000033110	Captopril 5mg/5ml oral suspension	Captopril
+2846641000033111	Coversyl 8mg tablets (Servier Laboratories Ltd)	Perindopril erbumine
+3346641000033118	Timolol 10mg / Bendroflumethiazide 2.5mg tablets	Bendroflumethiazide/ Timolol maleate
+1731541000033115	Frusol 20mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Furosemide
+1367241000033118	Sotalol 200mg tablets	Sotalol hydrochloride
+57341000033115	Amilmaxco 5mg/50mg tablets (Ashbourne Pharmaceuticals Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide
+133141000033117	Beta-Prograne 160mg modified-release capsules (Tillomed Laboratories Ltd)	Propranolol hydrochloride
+199041000033110	Cardene SR 45mg capsules (Astellas Pharma Ltd)	Nicardipine hydrochloride
+5006141000033110	Sevikar 20mg/5mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Olmesartan medoxomil
+3995341000033119	CoAprovel 300mg/25mg tablets (Sanofi)	Hydrochlorothiazide/ Irbesartan
+1769941000033115	Tritace 10mg capsules (Sanofi)	Ramipril
+1423641000033114	Terazosin 2mg tablets and Terazosin 1mg tablets	
+648541000033117	Gopten 500microgram capsules (Abbott Laboratories Ltd)	Trandolapril
+1834341000033110	Triapin 5mg/5mg modified-release tablets (Sanofi)	Felodipine/ Ramipril
+12682241000033110	Amlodipine 5mg/5ml oral suspension sugar free	Amlodipine
+3909141000033116	Olmetec Plus 20mg/12.5mg tablets (Daiichi Sankyo UK Ltd)	Hydrochlorothiazide/ Olmesartan medoxomil
+4452041000033116	Valni XL 60mg tablets (Zentiva Pharma UK Ltd)	Nifedipine
+1524041000033111	Visken 5mg tablets (Advanz Pharma)	Pindolol
+3152141000033115	Lisinopril 5mg/5ml oral suspension	Lisinopril
+4021941000033116	Exforge 10mg/160mg tablets (Novartis Pharmaceuticals UK Ltd)	Amlodipine besilate/ Valsartan
+5991041000033111	Bisoprolol 2.5mg/5ml oral solution	Bisoprolol fumarate
+1450041000033112	Torem 5mg tablets (Viatris UK Healthcare Ltd)	Torasemide
+1469341000033110	Trandate 50mg tablets (RPH Pharmaceuticals AB)	Labetalol hydrochloride
+10387441000033111	Amlodipine 10mg/5ml oral solution sugar free	Amlodipine
+557041000033117	Eucardic 25mg tablets (Roche Products Ltd)	Carvedilol
+2189541000033117	Nifopress Retard 20mg tablets (Advanz Pharma)	Nifedipine
+4424841000033117	Cozaar-Comp 100mg/12.5mg tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide/ Losartan potassium
+1580841000033116	Cardilate MR 10mg tablets (Teva UK Ltd)	Nifedipine
+65941000033117	Angiozem CR 90mg tablets (Ashbourne Pharmaceuticals Ltd)	Diltiazem hydrochloride
+2616041000033116	Metoprolol 12.5mg/5ml oral solution	Metoprolol tartrate
+5576541000033113	Folpik XL 5mg tablets (Teva UK Ltd)	Felodipine
+3163141000033117	Pindolol 10mg / Clopamide 5mg tablets	Clopamide/ Pindolol
+3161841000033110	Furosemide 40mg / Potassium chloride 600mg (potassium 8mmol) modified-release tablets	Furosemide/ Potassium chloride
+3091841000033115	Furosemide 20mg/2ml solution for injection ampoules	Furosemide
+5888741000033110	Amlodipine 5mg/5ml oral suspension	Amlodipine
+116741000033118	Baratol 25mg tablets (Amdipharm Plc)	Indoramin hydrochloride
+977641000033117	Nifedipine  Tablets  10 mg	
+5490241000033113	Amlodipine 5mg/5ml oral solution	Amlodipine
+4021841000033112	Exforge 5mg/160mg tablets (Novartis Pharmaceuticals UK Ltd)	Amlodipine besilate/ Valsartan
+1503441000033113	Vascace 5mg tablets (Roche Products Ltd)	Cilazapril monohydrate
+4021741000033119	Exforge 5mg/80mg tablets (Novartis Pharmaceuticals UK Ltd)	Amlodipine besilate/ Valsartan
+2295641000033116	Calchan MR 10 tablets (Sun Pharma UK Ltd)	Nifedipine
+5890241000033117	Lisinopril 5mg/5ml oral solution	Lisinopril
+4805941000033114	Ramipril 2.5mg/5ml oral suspension	Ramipril
+556941000033118	Eucardic 12.5mg tablets (Roche Products Ltd)	Carvedilol
+2040941000033117	Teveten 400mg tablets (Abbott Healthcare Products Ltd)	Eprosartan mesilate
+6180741000033115	Sevikar HCT 40mg/5mg/12.5mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Hydrochlorothiazide/ Olmesartan medoxomil
+210741000033117	Captopril  Tablets  2 mg	
+5890441000033116	Spironolactone 50mg/5ml oral solution	Spironolactone
+372841000033114	Co-Betaloc SA tablets (Pfizer Ltd)	Hydrochlorothiazide/ Metoprolol tartrate
+5576341000033118	Folpik XL 10mg tablets (Teva UK Ltd)	Felodipine
+69441000033112	Antipressan 25mg tablets (Teva UK Ltd)	Atenolol
+1750241000033113	Propranolol 40mg/5ml oral solution	Propranolol hydrochloride
+903641000033115	Metoprolol Tartrate  Tablets  200 mg	
+769741000033118	Nindaxa 2.5 tablets (Ashbourne Pharmaceuticals Ltd)	Indapamide hemihydrate
+3162341000033110	Triamterene 50mg / Chlortalidone 50mg tablets	Chlortalidone/ Triamterene
+2890741000033113	Vera-Til SR 240mg tablets (Tillomed Laboratories Ltd)	Verapamil hydrochloride
+8234041000033110	Sildenafil 10mg/ml oral suspension sugar free	Sildenafil citrate
+1602541000033111	Dilcardia SR 90mg capsules (Viatris UK Healthcare Ltd)	Diltiazem hydrochloride
+11641000033111	Accupro 40mg tablets (Pfizer Ltd)	Quinapril hydrochloride
+5891941000033115	Adanif XL 30mg tablets (Advanz Pharma)	Nifedipine
+1731741000033111	Frusol 50mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Furosemide
+3091741000033113	Furosemide 50mg/5ml solution for injection ampoules	Furosemide
+4213941000033117	Rasilez 300mg tablets (Noden Pharma DAC)	Aliskiren hemifumarate
+3984641000033112	Congescor 2.5mg tablets (Tillomed Laboratories Ltd)	Bisoprolol fumarate
+2839941000033114	Rapranol SR 80mg capsules (Sun Pharma UK Ltd)	Propranolol hydrochloride
+1511741000033119	Verapamil Hydrochloride  M/R capsules  240 mg	
+124241000033112	Bedranol SR 160mg capsules (Sandoz Ltd)	Propranolol hydrochloride
+3162441000033116	Furosemide 20mg / Potassium chloride 750mg (potassium 10mmol) modified-release tablets	Furosemide/ Potassium chloride
+61841000033111	Angiopine 10 capsules (Ashbourne Pharmaceuticals Ltd)	Nifedipine
+451741000033117	Diltiazem Hydrochloride  M/R capsules  300 mg	
+5006341000033113	Sevikar 40mg/10mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Olmesartan medoxomil
+2129041000033118	Cordilox MR 240mg tablets (Teva UK Ltd)	Verapamil hydrochloride
+972141000033112	Nisoldipine 10mg modified-release tablets	Nisoldipine
+9121841000033115	Cardide SR 1.5mg tablets (Teva UK Ltd)	Indapamide
+66041000033110	Angiozem CR 120mg tablets (Ashbourne Pharmaceuticals Ltd)	Diltiazem hydrochloride
+615141000033111	Frusid 40mg tablets (Dr Reddy's Laboratories (UK) Ltd)	Furosemide
+5992541000033111	Enalapril 5mg/5ml oral solution	Enalapril maleate
+3924941000033113	Furosemide 5mg/5ml oral solution	Furosemide
+5149941000033118	Losartan 2.5mg/ml oral suspension sugar free	Losartan potassium
+491641000033116	Dytac 50mg capsules (Advanz Pharma)	Triamterene
+3161341000033118	Metoprolol 100mg / Hydrochlorothiazide 12.5mg tablets	Hydrochlorothiazide/ Metoprolol tartrate
+5288741000033116	Carvedilol 5mg/5ml oral suspension	Carvedilol
+742541000033112	Hydrosaluric 25mg tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide
+1753041000033113	Slofedipine XL 60 tablets (Zentiva Pharma UK Ltd)	Nifedipine
+438441000033119	Dibenyline 10mg capsules (Mercury Pharma Group Ltd)	Phenoxybenzamine hydrochloride
+1423841000033110	"Terazosin Hydrochloride  Starter pack  7 x 1 mg, 14 x 2 mg, 7 x 5 mg"	
+3161041000033115	Bendroflumethiazide 2.5mg / Potassium chloride 573mg (potassium 7.7mmol) modified-release tablets	Bendroflumethiazide/ Potassium chloride
+261841000033118	Clonidine 250microgram modified-release capsules	Clonidine hydrochloride
+5900141000033118	Clonidine 50micrograms/5ml oral solution	Clonidine hydrochloride
+3014841000033118	Gopten 4mg capsules (Abbott Laboratories Ltd)	Trandolapril
+5576441000033112	Folpik XL 2.5mg tablets (Teva UK Ltd)	Felodipine
+741141000033111	Hytrin tablets starter pack (Advanz Pharma)	
+1893141000033119	Co-zidocapt 12.5mg/25mg tablets	Captopril/ Hydrochlorothiazide
+92441000033119	Atenix Co 50 tablets (Ashbourne Pharmaceuticals Ltd)	Atenolol/ Chlortalidone
+9121541000033117	Parmid XL 2.5mg tablets (Sandoz Ltd)	Felodipine
+4507941000033117	Bisoprolol 2.5mg/5ml oral suspension	Bisoprolol fumarate
+769941000033115	Indoramin Hydrochloride  Tablets  50 mg	
+5006241000033115	Sevikar 40mg/5mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Olmesartan medoxomil
+6001041000033115	Captopril 5mg/5ml oral solution	Captopril
+1608941000033115	Eucardic 3.125mg tablets (Roche Products Ltd)	Carvedilol
+5132041000033112	Captopril 25mg/5ml oral suspension	Captopril
+1609041000033112	Eucardic 6.25mg tablets (Roche Products Ltd)	Carvedilol
+2675641000033113	Disogram SR 240mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+937341000033111	Monozide 10 tablets (Wyeth Pharmaceuticals)	Bisoprolol fumarate/ Hydrochlorothiazide
+1504941000033117	Vascace 500microgram tablets (Roche Products Ltd)	Cilazapril monohydrate
+1753841000033118	Tanatril 10mg tablets (Northumbria Pharma Ltd)	Imidapril hydrochloride
+1449841000033111	Torem 10mg tablets (Viatris UK Healthcare Ltd)	Torasemide
+938041000033113	Moexipril 15mg tablets	Moexipril hydrochloride
+5991141000033110	Chlorothiazide 250mg/5ml oral solution	Chlorothiazide
+938141000033112	Moexipril 7.5mg tablets	Moexipril hydrochloride
+2623841000033114	Diazoxide 250mg/5ml oral suspension	Diazoxide
+351941000033111	Co-amilozide 5mg/50mg/5ml oral solution	Amiloride hydrochloride/ Hydrochlorothiazide
+248041000033113	Chlorthalidone  Tablets  100 mg	
+1611441000033117	Froop Co 5mg/40mg tablets (Ashbourne Pharmaceuticals Ltd)	Amiloride hydrochloride/ Furosemide
+811841000033111	Lasix 20mg/2ml solution for injection ampoules (Sanofi)	Furosemide
+3279241000033117	Enalapril 5mg/5ml oral suspension sugar free	Enalapril maleate
+738141000033119	Hypolar Retard 20 tablets (Sandoz Ltd)	Nifedipine
+2674941000033119	Disogram SR 90mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+2776441000033110	Clonidine Hydrochloride  Transdermal patches (7 days)  2.5 mg (0.1mg/24 hours)	
+3199141000033117	Inspra 50mg tablets (Viatris UK Healthcare Ltd)	Eplerenone
+6180941000033117	Sevikar HCT 40mg/5mg/25mg tablets (Daiichi Sankyo UK Ltd)	Amlodipine besilate/ Hydrochlorothiazide/ Olmesartan medoxomil
+1425541000033114	Tenchlor 100mg/25mg tablets (Teva UK Ltd)	Atenolol/ Chlortalidone
+2011541000033114	Spironolactone 100mg/5ml oral suspension	Spironolactone
+258341000033113	Cilazapril  Tablets  250 micrograms	
+5053141000033113	Indipam XL 1.5mg tablets (Accord-UK Ltd)	Indapamide
+1449941000033115	Torem 2.5mg tablets (Viatris UK Healthcare Ltd)	Torasemide
+5898241000033115	Bisoprolol 5mg/5ml oral solution	Bisoprolol fumarate
+5890141000033112	Spironolactone 25mg/5ml oral solution	Spironolactone
+3909241000033111	Olmetec Plus 20mg/25mg tablets (Daiichi Sankyo UK Ltd)	Hydrochlorothiazide/ Olmesartan medoxomil
+5892041000033114	Adanif XL 60mg tablets (Advanz Pharma)	Nifedipine
+5999341000033114	Spironolactone 5mg/5ml oral solution	Spironolactone
+972241000033117	Nisoldipine 20mg modified-release tablets	Nisoldipine
+1602341000033116	Dilcardia SR 120mg capsules (Viatris UK Healthcare Ltd)	Diltiazem hydrochloride
+5972041000033112	Losartan 50mg/5ml oral suspension	Losartan potassium
+2955041000033115	Valni 20 Retard tablets (Tillomed Laboratories Ltd)	Nifedipine
+898341000033114	Metolazone  Tablets  500 micrograms	
+1425441000033113	Tenchlor 50mg/12.5mg tablets (Teva UK Ltd)	Atenolol/ Chlortalidone
+5566441000033117	Olmetec Plus 40mg/12.5mg tablets (Daiichi Sankyo UK Ltd)	Hydrochlorothiazide/ Olmesartan medoxomil
+2639341000033117	Nifedipine 20mg/ml oral drops	Nifedipine
+2675041000033119	Disogram SR 120mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+1525141000033111	Visken 15mg tablets (Advanz Pharma)	Pindolol
+89541000033111	Atenolol 5mg/10ml solution for injection ampoules	Atenolol
+5898041000033111	Bisoprolol 1.25mg/5ml oral solution	Bisoprolol fumarate
+9105441000033110	Perindopril erbumine 8mg / Amlodipine 5mg tablets	Amlodipine besilate/ Perindopril erbumine
+1753941000033114	Tanatril 5mg tablets (Northumbria Pharma Ltd)	Imidapril hydrochloride
+215441000033118	Catapres 300microgram tablets (Boehringer Ingelheim Ltd)	Clonidine hydrochloride
+2779141000033112	Bi-Carzem SR 60mg capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+2724641000033119	Tritace titration pack capsules (Sanofi)	
+248141000033112	Chlorthalidone  Tablets  25 mg	
+10495841000033113	Trimetazidine 35mg modified-release tablets	Trimetazidine dihydrochloride
+1128141000033112	Prazosin Hydrochloride  Starter pack  	
+742641000033113	Hydrosaluric 50mg tablets (Organon Pharma (UK) Ltd)	Hydrochlorothiazide
+812041000033114	Lasix 5mg/5ml oral solution (Borg Medicare)	Furosemide
+1622141000033114	Kaplon 25mg tablets (Teva UK Ltd)	Captopril
+7740641000033112	Amlodipine 10mg/5ml oral solution	Amlodipine
+2839841000033118	Rapranol SR 160mg capsules (Sun Pharma UK Ltd)	Propranolol hydrochloride
+5999241000033116	Spironolactone 10mg/5ml oral solution	Spironolactone
+1661641000033116	Optil 60mg modified-release tablets (Opus Pharmaceuticals Ltd)	Diltiazem hydrochloride
+2675341000033117	Disogram SR 180mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+4432941000033119	Doxazosin 1mg/5ml oral suspension	Doxazosin mesilate
+524241000033115	Enalapril Maleate  Wafers  5 mg	
+850441000033112	Loniten 10mg tablets (Pfizer Ltd)	Minoxidil
+7754941000033110	Azilsartan medoxomil 40mg tablets	Azilsartan medoxomil potassium
+5992641000033112	Enalapril 5mg/5ml oral suspension	Enalapril maleate
+12372341000033117	Nidef 30mg modified-release tablets (Morningside Healthcare Ltd)	Nifedipine
+275641000033110	Clonidine 150micrograms/1ml solution for injection ampoules	Clonidine hydrochloride
+5887941000033114	Ramipril 10mg/5ml oral suspension	Ramipril
+9105241000033114	Perindopril erbumine 4mg / Amlodipine 5mg tablets	Amlodipine besilate/ Perindopril erbumine
+892341000033112	Methyldopa 250mg/5ml oral suspension	Methyldopa (anhydrous)
+4548841000033118	MicardisPlus 80mg/25mg tablets (Boehringer Ingelheim Ltd)	Hydrochlorothiazide/ Telmisartan
+5809641000033111	Larbex XL 4mg tablets (Teva UK Ltd)	Doxazosin mesilate
+3984541000033111	Congescor 1.25mg tablets (Tillomed Laboratories Ltd)	Bisoprolol fumarate
+5328841000033110	Sildenafil 10mg/5ml oral suspension	Sildenafil citrate
+2760141000033114	Cascor 4mg tablets (Sun Pharma UK Ltd)	Doxazosin mesilate
+5138341000033111	Doxazosin 4mg/5ml oral suspension	Doxazosin mesilate
+4152241000033113	Ramipril 1.25mg/5ml oral suspension	Ramipril
+5971941000033118	Losartan 50mg/5ml oral solution	Losartan potassium
+8870641000033119	Doxazosin 4mg/5ml oral solution	Doxazosin mesilate
+850641000033114	Loniten 5mg tablets (Pfizer Ltd)	Minoxidil
+3924341000033114	Sildenafil 25mg/5ml oral suspension	Sildenafil citrate
+4153041000033114	Perindopril  Oral suspension  8 mg/5 ml	
+9118241000033117	Kenzem SR 60mg capsules (Kent Pharma (UK) Ltd)	Diltiazem hydrochloride
+2955141000033116	Zemret 180 XL capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+5899441000033112	Chlorothiazide 25mg/5ml oral suspension	Chlorothiazide
+3924141000033111	Chlorothiazide 200mg/5ml oral suspension	Chlorothiazide
+5378241000033112	Nadolol 40mg/5ml oral suspension	Nadolol
+8263641000033112	Perindopril tosilate 5mg / Indapamide 1.25mg tablets	Indapamide/ Perindopril tosilate
+1374541000033116	Spirospare 100 tablets (Ashbourne Pharmaceuticals Ltd)	Spironolactone
+4521541000033113	Neofel XL 2.5mg tablets (Kent Pharma (UK) Ltd)	Felodipine
+8263541000033111	Perindopril tosilate 10mg tablets	Perindopril tosilate
+2674841000033110	Disogram SR 60mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+5973741000033117	Nifedipine 10mg/5ml oral suspension	Nifedipine
+2145741000033116	Tanatril 20mg tablets (Northumbria Pharma Ltd)	Imidapril hydrochloride
+4590741000033116	Retalzem 60 modified-release tablets (Kent Pharma (UK) Ltd)	Diltiazem hydrochloride
+2676041000033111	Disogram SR 300mg capsules (Sun Pharma UK Ltd)	Diltiazem hydrochloride
+5056241000033112	Nifedipine 5mg/5ml oral suspension	Nifedipine
+850541000033113	Loniten 2.5mg tablets (Pfizer Ltd)	Minoxidil
+4953741000033114	Diltiazem 60mg/5ml oral suspension	Diltiazem hydrochloride
+9118341000033110	Kenzem SR 90mg capsules (Kent Pharma (UK) Ltd)	Diltiazem hydrochloride
+9105541000033111	Perindopril erbumine 8mg / Amlodipine 10mg tablets	Amlodipine besilate/ Perindopril erbumine
+5890341000033110	Ramipril 5mg/5ml oral solution	Ramipril
+12106941000033117	Clonidine 100micrograms/24hours transdermal patches	Clonidine
+5972941000033113	Metoprolol 50mg/5ml oral suspension	Metoprolol tartrate
+3953441000033116	Sotalol 25mg/5ml oral solution	Sotalol hydrochloride
+3161941000033119	Triamterene 50mg / Benzthiazide 25mg capsules	Benzthiazide/ Triamterene
+3851341000033117	Captopril 3mg/5ml oral solution	Captopril
+816541000033117	Lasix 500mg tablets (Sanofi)	Furosemide
+12372441000033111	Nidef 60mg modified-release tablets (Morningside Healthcare Ltd)	Nifedipine
+143941000033116	Beta-Cardone 200mg tablets (Advanz Pharma)	Sotalol hydrochloride
+2267441000033110	Syprol 5mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Propranolol hydrochloride
+8276041000033117	Perindopril erbumine 4mg/5ml oral suspension	Perindopril erbumine
+5898341000033113	Bisoprolol 5mg/5ml oral suspension	Bisoprolol fumarate
+2779341000033110	Bi-Carzem SR 120mg capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+2719841000033113	Captopril 20mg/5ml oral suspension	Captopril
+2267541000033111	Syprol 10mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Propranolol hydrochloride
+523741000033111	Enalapril Maleate  Titration pack	
+5898141000033110	Bisoprolol 1.25mg/5ml oral suspension	Bisoprolol fumarate
+5888241000033116	Perindopril  Oral suspension  4 mg/5 ml	
+5376441000033114	Timolol 10mg / Amiloride 2.5mg / Hydrochlorothiazide 25mg tablets (Essential Generics Ltd)	Amiloride hydrochloride/ Hydrochlorothiazide/ Timolol maleate
+7755041000033110	Azilsartan medoxomil 80mg tablets	Azilsartan medoxomil potassium
+524141000033110	Enalapril Maleate  Wafers  20 mg	
+12312641000033118	Alkapamid XL 1.5mg tablets (HBS Healthcare Ltd)	Indapamide
+5900241000033113	Clonidine 50micrograms/5ml oral suspension	Clonidine hydrochloride
+3201441000033114	Diovan 40mg tablets (Novartis Pharmaceuticals UK Ltd)	Valsartan
+167341000033118	Bumetanide  Injection  500 micrograms/ml	
+2955241000033111	Zemret 240 XL capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+12107041000033116	Clonidine 300micrograms/24hours transdermal patches	Clonidine
+9105341000033116	Perindopril erbumine 4mg / Amlodipine 10mg tablets	Amlodipine besilate/ Perindopril erbumine
+5887841000033118	Ramipril 10mg/5ml oral solution	Ramipril
+2846141000033118	Bosentan 125mg tablets	Bosentan monohydrate
+8869441000033119	Perindopril erbumine 4mg/5ml oral solution	Perindopril erbumine
+9173941000033111	Doxazosin 1mg/5ml oral solution	Doxazosin mesilate
+2955341000033118	Zemret 300 XL capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+12682441000033111	Bedranol 40mg tablets (Ennogen Pharma Ltd)	Propranolol hydrochloride
+8962541000033116	Macitentan 10mg tablets	Macitentan
+2760041000033110	Cascor 2mg tablets (Sun Pharma UK Ltd)	Doxazosin mesilate
+977741000033114	Nimotop 30mg tablets (Bayer Plc)	Nimodipine
+3108541000033116	Phentolamine 10mg/1ml solution for injection ampoules	Phentolamine mesilate
+2267641000033112	Syprol 50mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Propranolol hydrochloride
+430741000033111	Debrisoquine  Tablets  20 mg	
+5814141000033119	Nadolol 20mg/5ml oral solution	Nadolol
+7859441000033119	Proglycem 250mg/5ml oral suspension (Imported (United States))	Diazoxide
+5899341000033118	Chlorothiazide 150mg/5ml oral suspension	Chlorothiazide
+1620041000033114	Invicorp 2 solution for injection (Senetek Plc)	Aviptadil/ Phentolamine mesilate
+5991941000033112	Diltiazem 60mg/5ml oral solution	Diltiazem hydrochloride
+2928941000033113	Cabren 5mg modified-release tablets (Teva UK Ltd)	Felodipine
+2779241000033117	Bi-Carzem SR 90mg capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+890741000033112	Metoprolol Fumarate  S/r tablets  95 mg	
+3162941000033114	Acebutolol 200mg / Hydrochlorothiazide 12.5mg tablets	Acebutolol hydrochloride/ Hydrochlorothiazide
+4815641000033117	Metoprolol 12.5mg/5ml oral suspension	Metoprolol tartrate
+6012441000033118	Enalapril 1.25mg/5ml oral solution	Enalapril maleate
+5993341000033112	Furosemide 5mg/5ml oral suspension	Furosemide
+9776441000033119	Sotalol 25mg/5ml oral suspension	Sotalol hydrochloride
+5971341000033117	Lisinopril 2.5mg/5ml oral solution	Lisinopril
+1180941000033115	Rogitine 10mg/1ml solution for injection ampoules (Alliance Pharmaceuticals Ltd)	Phentolamine mesilate
+10650041000033116	Nadolol 20mg/5ml oral suspension	Nadolol
+4954341000033111	Irbesartan 300mg/5ml oral suspension	Irbesartan
+5972841000033117	Metoprolol 50mg/5ml oral solution	Metoprolol tartrate
+4021141000033118	Slocinx XL 4mg tablets (Zentiva Pharma UK Ltd)	Doxazosin mesilate
+3890741000033119	Revatio 20mg tablets (Viatris UK Healthcare Ltd)	Sildenafil citrate
+6044541000033115	Lisinopril 20mg/5ml oral suspension	Lisinopril
+3177441000033110	Felogen XL 5mg tablets (Viatris UK Healthcare Ltd)	Felodipine
+1622041000033110	Kaplon 12.5mg tablets (Teva UK Ltd)	Captopril
+5289041000033110	Clonidine 200micrograms/24hours transdermal patches	Clonidine
+523941000033114	Enalapril Maleate  Wafers  10 mg	
+37941000033115	Alphavase 5 tablets (Ashbourne Pharmaceuticals Ltd)	Prazosin hydrochloride
+972341000033110	Nisoldipine 30mg modified-release tablets	Nisoldipine
+4656741000033119	Tensaid XL 1.5mg tablets (Viatris UK Healthcare Ltd)	Indapamide
+9173841000033115	Diazoxide 50mg/5ml oral suspension	Diazoxide
+210541000033113	Captopril  Tablets  1 mg	
+4955941000033111	Syprol 40mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Propranolol hydrochloride
+5999141000033111	Spironolactone 100mg/5ml oral solution	Spironolactone
+8197041000033112	Indapamide 2.5mg/5ml oral suspension	Indapamide
+6044641000033119	Lisinopril 20mg/5ml oral solution	Lisinopril
+5971741000033116	Losartan 100mg/5ml oral solution	Losartan potassium
+7871341000033114	Nadolol 30mg/5ml oral solution	Nadolol
+5402541000033112	Nifedipine 2.5mg/5ml oral suspension	Nifedipine
+3092541000033110	Furosemide 80mg/8ml solution for injection pre-filled syringes	Furosemide
+2101641000033119	Amilamont 5mg/5ml oral solution sugar free (Rosemont Pharmaceuticals Ltd)	Amiloride hydrochloride
+12988441000033113	Lorvacs XL 1.5mg tablets (Torrent Pharma (UK) Ltd)	Indapamide
+4520941000033113	Ambrisentan 5mg tablets	Ambrisentan
+6036141000033119	Raporsin XL 4mg tablets (Accord-UK Ltd)	Doxazosin mesilate
+5150041000033110	Cozaar 2.5mg/ml oral suspension (Organon Pharma (UK) Ltd)	Losartan potassium
+3177541000033111	Felogen XL 10mg tablets (Viatris UK Healthcare Ltd)	Felodipine
+2776541000033111	Hypolar XL 30 tablets (Sandoz Ltd)	Nifedipine
+4456241000033111	Hydralazine 10mg/5ml oral suspension	Hydralazine hydrochloride
+2746441000033111	Hydrochlorothiazide 50mg/5ml oral solution	Hydrochlorothiazide
+5817441000033119	Neozipine XL 30mg tablets (Kent Pharma (UK) Ltd)	Nifedipine
+37741000033118	Alphavase 1 tablets (Ashbourne Pharmaceuticals Ltd)	Prazosin hydrochloride
+1619941000033111	Invicorp 1 solution for injection (Senetek Plc)	Aviptadil/ Phentolamine mesilate
+4425041000033113	Diovan 320mg tablets (Novartis Pharmaceuticals UK Ltd)	Valsartan
+4267141000033111	Bisoprolol 7.5mg/5ml oral suspension	Bisoprolol fumarate
+8263441000033110	Perindopril tosilate 5mg tablets	Perindopril tosilate
+8264941000033119	Triapin 2.5mg/2.5mg modified-release tablets (Sanofi)	Felodipine/ Ramipril
+7747541000033112	Trimetazidine 20mg tablets	Trimetazidine dihydrochloride
+9118441000033116	Kenzem SR 120mg capsules (Kent Pharma (UK) Ltd)	Diltiazem hydrochloride
+5566041000033114	Rawel XL 1.5mg tablets (Krka UK Ltd)	Indapamide
+5816741000033112	Varbim XL 1.5mg tablets (Teva UK Ltd)	Indapamide
+5008141000033111	Captopril 10mg/5ml oral suspension	Captopril
+2928841000033117	Cabren 2.5mg modified-release tablets (Teva UK Ltd)	Felodipine
+2845941000033110	Bosentan 62.5mg tablets	Bosentan monohydrate
+1401341000033110	Syscor MR 10 tablets (Forest Laboratories UK Ltd)	Nisoldipine
+8961341000033119	Noyada 25mg/5ml oral solution (Martindale Pharmaceuticals Ltd)	Captopril
+5093641000033110	Chlorothiazide 250mg tablets	Chlorothiazide
+4119841000033113	Diazoxide  Oral Suspension (Sugar-Free)  50 mg/5 ml	
+4521641000033114	Neofel XL 5mg tablets (Kent Pharma (UK) Ltd)	Felodipine
+5998341000033119	Sildenafil 25mg/5ml oral solution	Sildenafil citrate
+37841000033111	Alphavase 2 tablets (Ashbourne Pharmaceuticals Ltd)	Prazosin hydrochloride
+1420741000033114	Tenormin 5mg/10ml solution for injection ampoules (Atnahs Pharma UK Ltd)	Atenolol
+759641000033116	Inderal 1mg/1ml solution for injection ampoules (AstraZeneca UK Ltd)	Propranolol hydrochloride
+5890541000033115	Ramipril 2.5mg/5ml oral solution	Ramipril
+550041000033116	Ethacrynic Acid  Tablets  50 mg	
+4521041000033115	Ambrisentan 10mg tablets	Ambrisentan
+524041000033111	Enalapril Maleate  Wafers  2.5 mg	
+5817541000033118	Neozipine XL 60mg tablets (Kent Pharma (UK) Ltd)	Nifedipine
+3890141000033118	Amlodipine  Powder For Oral Suspension With Diluent (Kit)  10 mg/5 ml	
+7754841000033119	Azilsartan medoxomil 20mg tablets	Azilsartan medoxomil potassium
+5575541000033119	Metoprolol 25mg/5ml oral solution	Metoprolol tartrate
+5998241000033112	Ramipril 1.25mg/5ml oral solution	Ramipril
+2929041000033116	Cabren 10mg modified-release tablets (Teva UK Ltd)	Felodipine
+1423741000033117	"Terazosin Hydrochloride  Starter pack  7 x 1 mg, 7 x 2 mg"	
+6012541000033117	Enalapril 1.25mg/5ml oral suspension	Enalapril maleate
+5971441000033111	Lisinopril 2.5mg/5ml oral suspension	Lisinopril
+8961241000033112	Noyada 5mg/5ml oral solution (Martindale Pharmaceuticals Ltd)	Captopril
+5967141000033118	Enalapril 10mg/5ml oral suspension	Enalapril maleate
+1066041000033113	Perdix 7.5mg tablets (UCB Pharma Ltd)	Moexipril hydrochloride
+2845841000033119	Ranvera MR 240mg tablets (Sun Pharma UK Ltd)	Verapamil hydrochloride
+4936841000033112	Cardozin XL 4mg tablets (Almus Pharmaceuticals Ltd)	Doxazosin mesilate
+4897741000033118	Amlodipine 1.5mg/5ml oral suspension	Amlodipine
+8234141000033114	Revatio 10mg/ml oral suspension (Viatris UK Healthcare Ltd)	Sildenafil citrate
+8536441000033115	Bisoprolol 10mg/5ml oral suspension	Bisoprolol fumarate
+8196541000033117	Zaroxolyn 2.5mg tablets (Imported (Canada))	Metolazone
+5453941000033119	Bendroflumethiazide 1.25mg/5ml oral suspension	Bendroflumethiazide
+2051241000033116	Coroday MR 20mg tablets (Viatris UK Healthcare Ltd)	Nifedipine
+3940841000033110	Captopril 2mg capsules	Captopril
+3940641000033114	Hydralazine Hydrochloride  Dispersible tablets  10 mg	
+1622241000033119	Kaplon 50mg tablets (Teva UK Ltd)	Captopril
+6046741000033119	Adcirca 20mg tablets (Eli Lilly and Company Ltd)	Tadalafil
+1023841000033116	Oxprenolol Hydrochloride  Injection  2 mg/amp	
+12682341000033117	Bedranol 10mg tablets (Ennogen Pharma Ltd)	Propranolol hydrochloride
+7755341000033112	Edarbi 80mg tablets (Takeda UK Ltd)	Azilsartan medoxomil potassium
+5970641000033117	Irbesartan 150mg/5ml oral suspension	Irbesartan
+2638041000033110	Bipranix 5mg tablets (Ashbourne Pharmaceuticals Ltd)	Bisoprolol fumarate
+11826141000033119	Sildenafil 5mg/5ml oral solution	Sildenafil citrate
+1401441000033116	Syscor MR 20 tablets (Forest Laboratories UK Ltd)	Nisoldipine
+6528441000033113	Valsartan 3mg/ml oral solution	Valsartan
+5710441000033117	Co-amilofruse 5mg/40mg/5ml oral suspension	Amiloride hydrochloride/ Furosemide
+1065941000033115	Perdix 15mg tablets (UCB Pharma Ltd)	Moexipril hydrochloride
+4957141000033117	Propranolol 80mg/5ml oral solution	Propranolol hydrochloride
+3890041000033117	Ramipril  Powder For Oral Suspension With Diluent (Kit)  10 mg/5 ml	
+12569041000033115	Clonidine 100micrograms/5ml oral suspension	Clonidine hydrochloride
+5971641000033113	Lisinopril 7.5mg/5ml oral suspension	Lisinopril
+5975441000033113	Spironolactone 15mg/5ml oral suspension	Spironolactone
+5966941000033118	Diazoxide 10mg/5ml oral solution	Diazoxide
+524341000033113	Enalapril Maleate  Wafers  10 mg	
+5568741000033113	Lisinopril 40mg/5ml oral suspension	Lisinopril
+6487941000033119	Labetalol 50mg/5ml oral solution	Labetalol hydrochloride
+3954441000033119	Furosemide 250mg/25ml solution for injection ampoules	Furosemide
+210141000033116	Carvedilol  Tablets  50 mg	
+10650141000033117	Nadolol 30mg/5ml oral suspension	Nadolol
+1918741000033115	Pralenal 5 tablets (Opus Pharmaceuticals Ltd)	Enalapril maleate
+8275941000033110	Perindopril erbumine 8mg/5ml oral solution	Perindopril erbumine
+5969841000033119	Hydrochlorothiazide 5mg/5ml oral solution	Hydrochlorothiazide
+5971841000033114	Losartan 100mg/5ml oral suspension	Losartan potassium
+5967041000033117	Enalapril 10mg/5ml oral solution	Enalapril maleate
+1918841000033113	Pralenal 10 tablets (Opus Pharmaceuticals Ltd)	Enalapril maleate
+7681541000033117	Spironolactone 4mg / Chlorothiazide 40mg capsules	Chlorothiazide/ Spironolactone
+5899041000033115	Captopril 6.25mg/5ml oral suspension	Captopril
+9278541000033112	Spironolactone 3mg / Chlorothiazide 30mg capsules	Chlorothiazide/ Spironolactone
+3333941000033117	Captopril 8mg/5ml oral suspension	Captopril
+5898441000033119	Bisoprolol 625micrograms/5ml oral solution	Bisoprolol fumarate
+1358641000033114	Sotalol Hydrochloride  Injection  10 mg/ml	
+4521741000033117	Neofel XL 10mg tablets (Kent Pharma (UK) Ltd)	Felodipine
+1697641000033111	Slofedipine 20mg tablets (Sterwin Medicines)	Nifedipine
+5898741000033114	Captopril 12.5mg/5ml oral solution	Captopril
+8276141000033118	Perindopril erbumine 8mg/5ml oral suspension	Perindopril erbumine
+1918941000033117	Pralenal 20 tablets (Opus Pharmaceuticals Ltd)	Enalapril maleate
+6045641000033115	Neo-Naclex 2.5mg tablets (Advanz Pharma)	Bendroflumethiazide
+3858741000033112	Bumetanide 2mg/4ml solution for injection ampoules	Bumetanide
+2757941000033118	Phenoxybenzamine 25mg/5ml oral suspension	Phenoxybenzamine hydrochloride
+7755241000033119	Edarbi 40mg tablets (Takeda UK Ltd)	Azilsartan medoxomil potassium
+4273241000033118	Olmesartan medoxomil 10mg/5ml oral suspension	Olmesartan medoxomil
+12682641000033113	Bedranol 80mg tablets (Ennogen Pharma Ltd)	Propranolol hydrochloride
+2517541000033116	*Rauwolfia Serpentina  Liquid  	
+998641000033111	Odrik 2mg capsules (Aventis Pharma)	Trandolapril
+5898841000033116	Captopril 12.5mg/5ml oral suspension	Captopril
+9687241000033116	Sildenafil 12.5mg/5ml oral suspension	Sildenafil citrate
+524641000033117	Enalapril Maleate  Wafers  5 mg	
+12107141000033117	Catapres TTS 1 patches (Imported (Germany))	Clonidine
+1508641000033116	Verapamil Hydrochloride  Injection  2.5 mg/ml	
+5401741000033110	Bendroflumethiazide 5mg/5ml oral suspension	Bendroflumethiazide
+5969941000033110	Hydrochlorothiazide 5mg/5ml oral suspension	Hydrochlorothiazide
+2928441000033115	Tensopril 25mg tablets (Teva UK Ltd)	Captopril
+8263341000033116	Perindopril tosilate 2.5mg tablets	Perindopril tosilate
+5998141000033117	Propranolol 40mg/5ml oral suspension	Propranolol hydrochloride
+5966841000033114	Diazoxide 10mg/5ml oral suspension	Diazoxide
+3952641000033110	Nimodrel XL 30mg tablets (Zurich Pharmaceuticals)	Nifedipine
+5971541000033112	Lisinopril 7.5mg/5ml oral solution	Lisinopril
+12877141000033119	Hydralazine 10mg tablets	Hydralazine hydrochloride
+902441000033114	Methoserpidine  Tablets  10 mg	
+4575941000033115	Doxzogen XL 4mg tablets (Viatris UK Healthcare Ltd)	Doxazosin mesilate
+5401641000033118	Captopril 15mg/5ml oral suspension	Captopril
+1165041000033114	Reserpine  Tablets  0.25 mg	
+2908541000033114	Sotalol 40mg/4ml solution for injection ampoules	Sotalol hydrochloride
+9157641000033112	Riociguat 2.5mg tablets	Riociguat
+13127941000033115	Iloprost 50micrograms/0.5ml solution for infusion ampoules	Iloprost trometamol
+11734641000033115	Selexipag 200microgram tablets	Selexipag
+2641041000033116	Zolvera 40mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)	Verapamil hydrochloride
+2638141000033114	Bipranix 10mg tablets (Ashbourne Pharmaceuticals Ltd)	Bisoprolol fumarate
+5492841000033111	Vastarel MR 35mg tablets (Imported (France))	Trimetazidine dihydrochloride
+5898941000033112	Captopril 6.25mg/5ml oral solution	Captopril
+196241000033111	Catapres 150micrograms/1ml solution for injection ampoules (Glenwood GmbH)	Clonidine hydrochloride
+1918641000033112	Pralenal 2.5 tablets (Opus Pharmaceuticals Ltd)	Enalapril maleate
+2928341000033114	Tensopril 12.5mg tablets (Teva UK Ltd)	Captopril
+9157341000033116	Riociguat 1mg tablets	Riociguat
+5816941000033110	Bi-Carzem XL 300mg capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+1618441000033111	Hydralazine Hydrochloride  Tablets  12.5 mg	
+12118541000033113	Catapres TTS 3 patches (Imported (Germany))	Clonidine
+5816841000033119	Bi-Carzem XL 240mg capsules (Tillomed Laboratories Ltd)	Diltiazem hydrochloride
+10217641000033116	Molap 4mg tablets (Rivopharm (UK) Ltd)	Lacidipine
+6435741000033117	Irbesartan 37.5mg oral powder sachets	Irbesartan
+887141000033113	Metoprolol 5mg/5ml solution for injection ampoules	Metoprolol tartrate
+1357141000033115	Sodium nitroprusside 50mg powder for solution for infusion vials	Sodium nitroprusside dihydrate
+8554141000033116	Ifirmasta 75mg tablets (Krka UK Ltd)	Irbesartan
+4156341000033119	Sitaxentan 100mg tablets	Sitaxentan sodium
+811341000033119	Labetalol 100mg/20ml solution for injection ampoules	Labetalol hydrochloride
+2928541000033119	Tensopril 50mg tablets (Teva UK Ltd)	Captopril
+524541000033118	Enalapril Maleate  Wafers  20 mg	
+5997541000033113	Perindopril  Oral solution  8 mg/5 ml	
+1119641000033117	Propranolol 1mg/1ml solution for injection ampoules	Propranolol hydrochloride
+9157241000033114	Riociguat 500microgram tablets	Riociguat
+7755141000033114	Edarbi 20mg tablets (Takeda UK Ltd)	Azilsartan medoxomil potassium
+8554341000033118	Ifirmasta 300mg tablets (Krka UK Ltd)	Irbesartan
+998541000033110	Odrik 1mg capsules (Aventis Pharma)	Trandolapril
+11072741000033116	Hydralazine 25mg/5ml oral solution	Hydralazine hydrochloride
+9157441000033110	Riociguat 1.5mg tablets	Riociguat
+4260341000033110	Verapamil 5mg/2ml solution for injection ampoules	Verapamil hydrochloride
+3279541000033115	Lisicostad 10mg/12.5mg tablets (Genus Pharmaceuticals Ltd)	Hydrochlorothiazide/ Lisinopril
+8196641000033116	Zaroxolyn 5mg tablets (Imported (Canada))	Metolazone
+12117941000033118	Catapres TTS 2 patches (Imported (Germany))	Clonidine
+8182141000033114	Diazoxide 12.5mg/5ml oral suspension	Diazoxide
+11734741000033112	Selexipag 400microgram tablets	Selexipag
+10713941000033113	Bumetanide 5mg/5ml oral suspension	Bumetanide
+6468341000033117	Diazoxide 100mg/5ml oral solution	Diazoxide
+5898541000033118	Bisoprolol 625micrograms/5ml oral suspension	Bisoprolol fumarate
+5595341000033117	Captopril  Oral Suspension Sugar Free  2 mg/ml	
+2956041000033112	Amoride 5mg tablets (Dr Reddy's Laboratories (UK) Ltd)	Amiloride hydrochloride
+3952741000033118	Nimodrel XL 60mg tablets (Zurich Pharmaceuticals)	Nifedipine
+12682741000033116	Bedranol 160mg tablets (Ennogen Pharma Ltd)	Propranolol hydrochloride
+9159541000033117	Actelsar HCT 80mg/25mg tablets (Accord-UK Ltd)	Hydrochlorothiazide/ Telmisartan
+2866041000033110	Vivacor 5mg tablets (Lexon (UK) Ltd)	Bisoprolol fumarate
+448841000033117	Diazoxide 300mg/20ml solution for injection ampoules	Diazoxide
+8554241000033111	Ifirmasta 150mg tablets (Krka UK Ltd)	Irbesartan
+8962641000033115	Opsumit 10mg tablets (Janssen-Cilag Ltd)	Macitentan
+11735041000033110	Selexipag 1mg tablets	Selexipag
+6139041000033116	Revatio 10mg/12.5ml solution for injection vials (Viatris UK Healthcare Ltd)	Sildenafil citrate
+2866141000033114	Vivacor 10mg tablets (Lexon (UK) Ltd)	Bisoprolol fumarate
+5454041000033117	Captopril 4mg capsules	Captopril
+9121641000033116	Parmid XL 5mg tablets (Sandoz Ltd)	Felodipine
+734141000033114	Hydralazine 20mg powder for solution for injection ampoules	Hydralazine hydrochloride
+11735341000033112	Selexipag 1.6mg tablets	Selexipag
+524441000033119	Enalapril Maleate  Wafers  2.5 mg	
+6468441000033111	Diazoxide 100mg/5ml oral suspension	Diazoxide
+1461441000033115	Trandate 100mg/20ml solution for injection ampoules (Focus Pharmaceuticals Ltd)	Labetalol hydrochloride
+11734841000033119	Selexipag 600microgram tablets	Selexipag
+9121741000033113	Parmid XL 10mg tablets (Sandoz Ltd)	Felodipine
+9159341000033112	Actelsar HCT 40mg/12.5mg tablets (Actavis UK Ltd)	Hydrochlorothiazide/ Telmisartan
+1401541000033115	Syscor MR 30 tablets (Forest Laboratories UK Ltd)	Nisoldipine
+8946341000033115	Vizarsin 50mg tablets (Krka UK Ltd)	Sildenafil citrate
+2846241000033113	Tracleer 125mg tablets (Janssen-Cilag Ltd)	Bosentan monohydrate
+8946141000033118	Vizarsin 100mg tablets (Krka UK Ltd)	Sildenafil citrate
+4288341000033111	Oxandosin XL 4mg tablets (Ratiopharm UK Ltd)	Doxazosin mesilate
+9159441000033118	Actelsar HCT 80mg/12.5mg tablets (Actavis UK Ltd)	Hydrochlorothiazide/ Telmisartan
+4571241000033110	Ethibide XL 1.5mg tablets (Genus Pharmaceuticals Ltd)	Indapamide
+5128741000033110	Mapemid XL 1.5mg tablets (Teva UK Ltd)	Indapamide
+11567441000033119	Prazosin 500micrograms/5ml oral solution	Prazosin hydrochloride
+11735141000033114	Selexipag 1.2mg tablets	Selexipag
+11734941000033110	Selexipag 800microgram tablets	Selexipag
+10024941000033116	Bisoprolol 5mg / Aspirin 75mg capsules	Aspirin/ Bisoprolol fumarate
+2945941000033116	Ecopace 25mg tablets (Advanz Pharma)	Captopril
+9292641000033116	Tolucombi 40mg/12.5mg tablets (Krka UK Ltd)	Hydrochlorothiazide/ Telmisartan
+6138941000033113	Sildenafil 10mg/12.5ml solution for injection vials	Sildenafil citrate
+3136041000033117	Caralpha 10mg/12.5mg tablets (Actavis UK Ltd)	Hydrochlorothiazide/ Lisinopril
+3136141000033118	Caralpha 20mg/12.5mg tablets (Actavis UK Ltd)	Hydrochlorothiazide/ Lisinopril
+5975541000033114	Spironolactone 250mg/5ml oral solution	Spironolactone
+998741000033119	Odrik 500microgram capsules (Aventis Pharma)	Trandolapril
+10025241000033112	Bisoprolol 10mg / Aspirin 100mg capsules	Aspirin/ Bisoprolol fumarate
+2952241000033115	Zildil SR 60mg capsules (Healthcare Pharma Ltd)	Diltiazem hydrochloride
+131141000033116	Betaloc I.V. 5mg/5ml solution for injection ampoules (Recordati Pharmaceuticals Ltd)	Metoprolol tartrate
+5975641000033110	Spironolactone 250mg/5ml oral suspension	Spironolactone
+903941000033110	Methoserpidine  Tablets  5 mg	
+10025041000033116	Bisoprolol 5mg / Aspirin 100mg capsules	Aspirin/ Bisoprolol fumarate
+2945841000033112	Ecopace 12.5mg tablets (Advanz Pharma)	Captopril
+9157541000033111	Riociguat 2mg tablets	Riociguat
+9209341000033116	Tolura 20mg tablets (Krka UK Ltd)	Telmisartan
+902741000033119	Methyclothiazide  Tablets  5 mg	
+1128241000033117	Prazosin Hydrochloride  Starter pack  	
+4521141000033116	Volibris 5mg tablets (GlaxoSmithKline UK Ltd)	Ambrisentan
+2955941000033119	Urizide 2.5mg tablets (Dr Reddy's Laboratories (UK) Ltd)	Bendroflumethiazide
+2846041000033117	Tracleer 62.5mg tablets (Janssen-Cilag Ltd)	Bosentan monohydrate
+555141000033110	Eudemine 300mg/20ml solution for injection ampoules (Mercury Pharma Group Ltd)	Diazoxide
+3092641000033111	Furosemide 80mg/8ml solution for injection Minijet pre-filled syringes (UCB Pharma Ltd)	Furosemide
+3279641000033119	Lisicostad 20mg/12.5mg tablets (Genus Pharmaceuticals Ltd)	Hydrochlorothiazide/ Lisinopril
+1358541000033113	Sotacor 40mg/4ml solution for injection ampoules (Bristol-Myers Squibb Pharmaceuticals Ltd)	Sotalol hydrochloride
+1271741000033116	Securon IV 5mg/2ml solution for injection ampoules (Viatris UK Healthcare Ltd)	Verapamil hydrochloride
+4502341000033119	Doxazosin  Oral suspension  1 mg/5 ml	
+12427241000033119	Stayveer 125mg tablets (Advanz Pharma)	Bosentan monohydrate
+9292741000033113	Tolucombi 80mg/12.5mg tablets (Krka UK Ltd)	Hydrochlorothiazide/ Telmisartan
+970741000033110	Nimodipine 10mg/50ml solution for infusion vials	Nimodipine
+6528541000033114	Diovan 3mg/1ml oral solution (Novartis Pharmaceuticals UK Ltd)	Valsartan
+1154141000033118	Rauwolfia Alkaloids  Tablets  2 mg	
+878541000033112	Methyldopa  Injection  50 mg/ml	
+3940141000033116	Phenoxybenzamine Hydrochloride  Capsules  8 mg	
+4521241000033111	Volibris 10mg tablets (GlaxoSmithKline UK Ltd)	Ambrisentan
+2952441000033119	Zildil SR 120mg capsules (Healthcare Pharma Ltd)	Diltiazem hydrochloride
+73441000033117	Apresoline 20mg powder for solution for injection ampoules (Advanz Pharma)	Hydralazine hydrochloride
+13132041000033117	Labetalol 50mg/10ml solution for injection ampoules	Labetalol hydrochloride
+2929141000033117	Slo-Pro 160mg capsules (Viatris UK Healthcare Ltd)	Propranolol hydrochloride
+9209441000033110	Tolura 40mg tablets (Krka UK Ltd)	Telmisartan
+5393041000033115	Chlorothiazide And Spironolactone  Capsules  250 mg + 25 mg	
+6041000033113	Acebutolol  Injection  5 mg/1 ml	
+547841000033110	Ethacrynic Acid  Injection  50 mg	
+1495441000033116	Urizide 5mg tablets (Dr Reddy's Laboratories (UK) Ltd)	Bendroflumethiazide
+2802041000033113	Soloc 10mg tablets (Mercury Pharma Group Ltd)	Bisoprolol fumarate
+2946041000033114	Ecopace 50mg tablets (Advanz Pharma)	Captopril
+2952341000033113	Zildil 90mg modified-release capsules (Healthcare Pharma Ltd)	Diltiazem hydrochloride
+5403641000033117	Colixil XL 4mg tablets (Sandoz Ltd)	Doxazosin mesilate
+5655241000033110	Brevibloc Premixed 100mg/10ml solution for injection vials (Baxter Healthcare Ltd)	Esmolol hydrochloride
+9292841000033115	Tolucombi 80mg/25mg tablets (Krka UK Ltd)	Hydrochlorothiazide/ Telmisartan
+6167841000033112	Irbesartan 20mg oral powder sachets	Irbesartan
+3283141000033118	Quinil 5mg tablets (Tillomed Laboratories Ltd)	Quinapril hydrochloride
+9157841000033113	Adempas 0.5mg tablets (Merck Sharp & Dohme (UK) Ltd)	Riociguat
+9158041000033119	Adempas 1.5mg tablets (Merck Sharp & Dohme (UK) Ltd)	Riociguat
+9157941000033117	Adempas 1mg tablets (Merck Sharp & Dohme (UK) Ltd)	Riociguat
+11735241000033119	Selexipag 1.4mg tablets	Selexipag
+11735541000033117	Uptravi 400microgram tablets (Janssen-Cilag Ltd)	Selexipag
+9209541000033111	Tolura 80mg tablets (Krka UK Ltd)	Telmisartan
+11807841000033119	Benph 5mg tablets (Viatris UK Healthcare Ltd)	Terazosin hydrochloride

@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# R
+.Rhistory
+.Rproj.user/
+.RData
+.Ruserdata
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Exclude the locally built embeddings
+02 - Model Building/artefacts/snomed_embeddings.npy
+02 - Model Building/artefacts/snomed_faiss.index
+04 - Experiments/artefacts/sapbert_embeddings.npy
+04 - Experiments/artefacts/sapbert_faiss.index
+
+# NHS raw data (large)
+00 - Data/01 - Raw/nhs/
+
+# Large data files (uncomment if you don't want to track these)
+# *.rda
+# *.txt
+
+# New model-building notebooks (work in progress — not ready for GitHub)
+02 - Model Building/05_bm25_retrieval.ipynb
+02 - Model Building/06_supervised_ml.ipynb
+02 - Model Building/07_rule_based_clinical.ipynb
+02 - Model Building/08_recommender_system.ipynb
+02 - Model Building/artefacts/bm25_metrics.csv
+
+# New deployment / UI / governance folders
+05 - User Interface/
+06 - Governance/
+07 - Deployment/

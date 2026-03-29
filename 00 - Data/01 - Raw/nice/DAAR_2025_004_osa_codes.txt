@@ -1,0 +1,55 @@
+MedCodeId	Term
+136581000006114	Sleep apnoea
+267911000006119	Obstructive sleep apnoea
+219501000000111	Obstructive sleep apnoea
+457106016	[D]Sleep apnoea syndrome
+1230483018	CPAP - Continuous positive airways pressure
+200354014	Sleep apnoea
+317387017	Apnoea
+3773271000006117	OSA - Obstructive sleep apnoea
+405691012	Hypersomnia with sleep apnoea
+3773251000006110	Obstructive sleep apnoea syndrome
+3268881000006111	Continuous positive airway pressure ventilation treatment
+303181000006112	[D]Syndrome sleep apnoea
+981761000006114	Sleep apnea
+317034011	Insomnia with sleep apnoea
+363635011	Bi-level positive airways pressure therapy
+14613061000006115	CPAP (continuous positive airway pressure) therapy
+1772651000006110	Central sleep apnoea
+3268911000006111	CPAP - Continuous positive airways pressure therapy
+3773291000006116	Obstructive sleep apnea
+3773281000006119	OSA - Obstructive sleep apnea
+7967601000006114	Obstructive sleep apnoea of adult
+12702791000006116	Sleep apnoea syndrome
+3693961000006118	Sleep apnea
+6899711000006118	Recurrent apnoea
+3268921000006115	Continuous positive airways pressure therapy
+3773261000006112	Obstructive sleep apnea syndrome
+7280391000006110	Sleep apnea clinic
+5008651000006115	Mixed sleep apnoea
+1763701000006116	Single-level positive airway pressure therapy
+2939251000006112	Central sleep apnoea syndrome
+7104081000006119	Dependence on continuous positive airway pressure ventilation
+7967611000006112	Obstructive sleep apnea of adult
+12106341000006115	CPAP (continuous positive airway pressure) at home
+9902181000006117	Severe pediatric obstructive sleep apnea
+7967591000006118	Obstructive sleep apnea of child
+7350381000006112	Continuous positive airway pressure to nonventilated lung
+13983781000006110	Nocturnal CPAP (continuous positive airway pressure)
+1760851000006116	Bi-level positive airway pressure therapy
+7098151000006111	Dependence on biphasic positive airway pressure ventilation
+7098161000006113	Dependence on biphasic positive airway pressure (BIPAP) ventilation
+7555751000006110	Home bilevel positive airway pressure unit
+7606721000006111	Continuous positive airway pressure/Bilevel positive airway pressure mask
+3693991000006114	Sleep apnea syndrome
+7576201000006114	PAP-NAP - Positive airway pressure nap therapy
+3110111000006114	Continuing positive airway pressure unit
+3110121000006118	"Continuing positive airway pressure unit, device"
+7010031000006118	CPAP (continuous positive airway pressure) ventilation weaning protocol
+12106321000006110	Home CPAP (continuous positive airway pressure) supply
+2939301000006117	Central sleep apnea
+3176551000006111	Insomnia with sleep apnea
+3974051000006111	Secondary apnea
+5008671000006113	Complex sleep apnea
+6349081000006118	Gastroesophageal reflux disease with apnea
+11905291000006112	Apnea
