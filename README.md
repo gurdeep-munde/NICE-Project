@@ -95,4 +95,4 @@ Run the Stage 2 notebooks in order: `01_data_ingestion → 02_knowledge_base →
 
 ---
 
-**Author:** Gurdeep Munde · Manufacturing Engineer & Cambridge-trained Data Scientist · [LinkedIn](https://linkedin.com/in/gurdeepmunde) · [GitHub](https://github.com/gurdeep-munde)
+**Author:** Gurdeep Munde · Manufacturing Engineer & Cambridge-trained Data Scientist · [GitHub](https://github.com/gurdeep-munde)
